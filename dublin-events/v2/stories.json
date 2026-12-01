@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T15:30:38.676788+00:00",
- "count": 216,
+ "generated_at": "2026-11-30T16:38:24.913115+00:00",
+ "count": 236,
  "stories": [
   {
    "id": "abbey-theatre",
@@ -1781,6 +1781,87 @@
     {
      "title": "Close, listed first under 52 (attributed to the world body; a listing, not a ratification). IAAF,…",
      "url": "https://web.archive.org/web/20120819164545/http://www2.iaaf.org/TheSport/Sport/400h/MenLandmarks.html"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "bog-bodies",
+   "title": "Bog Bodies",
+   "hook": "A County Down bog gave up plaited hair.",
+   "summary": "A County Down bog gave up plaited hair. In autumn 1780, a tenant was cutting turf below Drumkeragh, near Slieve Croob.",
+   "body": "In autumn 1780, a tenant was cutting turf below Drumkeragh, near Slieve Croob. Under four and a half feet of bog, he said, lay a small woman's bones, clothed.\n\nHe buried the bones again in the moss. Others took her best clothes. But the bog lay on Lord Moira's estate. Next spring, his surveyor brought Lady Moira the plait.\n\nShe bought what scraps were left. Her letter reached the antiquaries in London. Nearly 84 years later, her great-grandson gave the plait and cloth to Dublin. The bog kept the woman herself. What it gave up was her plait, fourteen inches long.",
+   "series": "Irish Stories",
+   "county": "Down",
+   "region": "North",
+   "category": "History",
+   "lat": 54.3528,
+   "lon": -5.9388,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elizabeth_Hastings,_by_Joshua_Reynolds.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/bog-bodies-plait.jpg",
+     "caption": "1864 · Plait, woodcut No. 1",
+     "license": "Public domain",
+     "author": "W. R. Wilde, 'On the Antiquities and Human Remains found in the County of Down, in 1780', Proceedings of the Royal Irish Academy, vol. 9…",
+     "source_url": "https://archive.org/details/proceedingsofroy9186roya/page/n115/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/bog-bodies-title.jpg",
+     "caption": "1785 · Lady Moira's account",
+     "license": "Public domain",
+     "author": "Countess of Moira, 'Particulars relative to a Human Skeleton, and the Garments that were found thereon, when dug out of a Bog at the Foot…",
+     "source_url": "https://archive.org/details/archaeologiaormi0007jnic/page/n119/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/bog-bodies-p91.jpg",
+     "caption": "1785 · Lady Moira, page 91",
+     "license": "Public domain",
+     "author": "Countess of Moira, 'Particulars relative to a Human Skeleton, and the Garments that were found thereon, when dug out of a Bog at the Foot…",
+     "source_url": "https://archive.org/details/archaeologiaormi0007jnic/page/n120/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/bog-bodies-cloth.jpg",
+     "caption": "1864 · Cloth from the bog",
+     "license": "Public domain",
+     "author": "W. R. Wilde, 'On the Antiquities and Human Remains found in the County of Down, in 1780', Proceedings of the Royal Irish Academy, vol. 9…",
+     "source_url": "https://archive.org/details/proceedingsofroy9186roya/page/n116/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elizabeth_Hastings,_by_Joshua_Reynolds.jpg?width=1280",
+     "caption": "18th c. · Countess of Moira",
+     "license": "Public domain",
+     "author": "Attributed to Sir Joshua Reynolds (1723-1792), portrait of Lady Elizabeth Hastings, later Countess of Moira, 18th century",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Hastings,_by_Joshua_Reynolds.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/bog-bodies-wilde.jpg",
+     "caption": "1864 · Royal Irish Academy",
+     "license": "Public domain",
+     "author": "W. R. Wilde, 'On the Antiquities and Human Remains found in the County of Down, in 1780', Proceedings of the Royal Irish Academy, vol. 9…",
+     "source_url": "https://archive.org/details/proceedingsofroy9186roya/page/n114/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook. Countess of Moira, Archaeologia vol. 7 (1785), p. 90",
+     "url": "https://archive.org/details/archaeologiaormi0007jnic/page/n119/mode/1up"
+    },
+    {
+     "title": "Hook, second source. Archaeology Magazine (Archaeological Institute of America), 'Bog Bodies",
+     "url": "https://archive.archaeology.org/online/features/bog/clothing2.html"
+    },
+    {
+     "title": "Beat 2. Moira (1785), p. 91",
+     "url": "https://archive.org/details/proceedingsofroy9186roya/page/n114/mode/1up"
+    },
+    {
+     "title": "Background, second modern source. Oxbow Books blog, 'The Dos and Don'ts of Digging a Bog Body",
+     "url": "https://www.oxbowbooks.com/?p=8015"
     }
    ],
    "featured": false,
@@ -5391,6 +5472,107 @@
    "booking_url": null
   },
   {
+   "id": "dubh-linn-name",
+   "title": "Dubh Linn Name",
+   "hook": "Why does Dublin have two names?",
+   "summary": "Why does Dublin have two names? In Irish it is Baile Átha Cliath, town of the hurdle ford.",
+   "body": "In Irish it is Baile Átha Cliath, town of the hurdle ford. P. W. Joyce placed that ford at Bridge Street.\n\nA bridge still crosses the Liffey there. But Dublin comes from Dubh Linn, the black pool, just downstream.\n\nThat tidal pool lay where the Poddle met the Liffey. Viking ships sheltered there. Their town took the pool's name. Irish speakers kept the ford's.\n\nThe pool was filled in. By 1756, Rocque's map shows a garden. That garden became a lawn behind Dublin Castle, thought to cover the pool. One is a bridge, one is a lawn. Two names, two places.",
+   "series": "Irish Stories",
+   "county": "Dublin",
+   "region": "Dublin",
+   "category": "History",
+   "lat": 53.3427,
+   "lon": -6.2676,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dublin_in_1610_-_reprint_of_1896.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dublin_in_1610_-_reprint_of_1896.jpg?width=1280",
+     "caption": "1610 · Speed's Dubline",
+     "license": "Public domain",
+     "author": "John Speed, 'Dubline', from The Theatre of the Empire of Great Britaine (1610/1611)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Dublin_in_1610_-_reprint_of_1896.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/dubh-linn-name-joyce333.jpg",
+     "caption": "1869 · Joyce, page 333",
+     "license": "Public domain",
+     "author": "P. W. Joyce, The Origin and History of Irish Names of Places (Dublin, 1869)",
+     "source_url": "https://archive.org/details/originhistoryofi00joyc_0/page/n350/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/dubh-linn-name-joyce43.jpg",
+     "caption": "1869 · Joyce, page 43",
+     "license": "Public domain",
+     "author": "P. W. Joyce, The Origin and History of Irish Names of Places (Dublin, 1869)",
+     "source_url": "https://archive.org/details/originhistoryofi00joyc_0/page/n60/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/An_Exact_Survey_of_the_City_and_Suburbs_of_Dublin_in_Which_is_Express%27d_the_Ground_Plot_of_all_Publick_Buildings_Dwelling_Houses,_Ware_Houses,_Stables,_Court_Yards,_and_c_-_by_John_Rocque..._%3B_A._Dury_sculp.t..._-_btv1b530571173.jpg?width=1280",
+     "caption": "1756 · Rocque, Old Bridge",
+     "license": "Public domain",
+     "author": "John Rocque, An Exact Survey of the City and Suburbs of Dublin (1756), engraved by A. Dury",
+     "source_url": "https://commons.wikimedia.org/wiki/File:An_Exact_Survey_of_the_City_and_Suburbs_of_Dublin_in_Which_is_Express'd_the_Ground_Plot_of_all_Publick_Buildings_Dwelling_Houses,_Ware_Houses,_Stables,_Court_Yards,_and_c_-_by_John_Rocque..._;_A._Dury_sculp.t..._-_btv1b530571173.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/dubh-linn-name-joyce334.jpg",
+     "caption": "1869 · Joyce, page 334",
+     "license": "Public domain",
+     "author": "P. W. Joyce, The Origin and History of Irish Names of Places (Dublin, 1869)",
+     "source_url": "https://archive.org/details/originhistoryofi00joyc_0/page/n351/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dublin_Castle_and_the_State_Apartments_from_the_lawn_(37578340172).jpg?width=1280",
+     "caption": "c. 1865-1914 · Castle lawn",
+     "license": "No known copyright restrictions",
+     "author": "Robert French, Lawrence Collection, National Library of Ireland",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Dublin_Castle_and_the_State_Apartments_from_the_lawn_(37578340172).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beat 1 (two names; Baile Átha Cliath = town of the hurdle ford). Joyce (1869) p. 333 (IA n350)",
+     "url": "https://archive.org/details/originhistoryofi00joyc_0/page/n350/mode/1up"
+    },
+    {
+     "title": "Second source for beat 1. logainm.ie (Placenames Database of Ireland)",
+     "url": "https://www.logainm.ie/en/67/"
+    },
+    {
+     "title": "Beats 2-3 (Joyce placed the ford at Bridge Street; a bridge still crosses there). Joyce (1869) p. 43 (IA n60)",
+     "url": "https://archive.org/details/originhistoryofi00joyc_0/page/n60/mode/1up"
+    },
+    {
+     "title": "Beat 4 (Dublin from Dubh Linn, black pool; downstream of the ford). Joyce (1869) p. 333",
+     "url": "https://en.wikipedia.org/wiki/Dublin"
+    },
+    {
+     "title": "Beat 5 (tidal pool where the Poddle met the Liffey; Viking ships). Linzi Simpson, excavations.ie 2009",
+     "url": "https://excavations.ie/report/2009/Dublin/0020645/"
+    },
+    {
+     "title": "Beat 6 (the Viking town took the pool's name; Irish speakers kept the ford's). Wikipedia, Dublin",
+     "url": "https://archive.org/details/originhistoryofi00joyc_0/page/n351/mode/1up"
+    },
+    {
+     "title": "Beat 7 (pool filled in; Rocque's 1756 map shows a garden). Simpson, excavations.ie 2009",
+     "url": "https://commons.wikimedia.org/wiki/File:An_Exact_Survey_of_the_City_and_Suburbs_of_Dublin_in_Which_is_Express%27d_the_Ground_Plot_of_all_Publick_Buildings_Dwelling_Houses,_Ware_Houses,_Stables,_Court_Yards,_and_c_-_by_John_Rocque..._%3B_A._Dury_sculp.t..._-_btv1b530571173.jpg"
+    },
+    {
+     "title": "Beat 8 (that garden became a lawn behind Dublin Castle, thought to cover the pool; 'became' since…",
+     "url": "https://dublincastle.ie/?p=870"
+    },
+    {
+     "title": "Close (one place is a bridge, one is a lawn). Pays off the hook's 'two places",
+     "url": "https://en.wikipedia.org/wiki/Father_Mathew_Bridge"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "dublin-castle",
    "title": "Dublin Castle",
    "hook": "Britain governed Ireland from this castle until 1922.",
@@ -6535,6 +6717,98 @@
    "booking_url": null
   },
   {
+   "id": "ernest-walton",
+   "title": "Ernest Walton",
+   "hook": "Why did a Dungarvan man see little stars?",
+   "summary": "Why did a Dungarvan man see little stars? Ernest Walton, a Methodist minister's son, was born in Dungarvan, Co Waterford.",
+   "body": "Ernest Walton, a Methodist minister's son, was born in Dungarvan, Co Waterford. He went to Cambridge, to the Cavendish Laboratory, to study the atom.\n\nThere, with John Cockcroft, he built a machine to fire protons at lithium. In April 1932, he crawled into a little hut beneath the machine.\n\nThrough a microscope, he saw tiny flashes. He called them little stars. Each flash was a piece of a lithium atom, broken apart by the machine.\n\nThat work won him and Cockcroft the Nobel Prize in Physics in 1951. At Trinity in Dublin, where he taught, steel spheres honour those little stars.",
+   "series": "Irish Stories",
+   "county": "Waterford",
+   "region": "South",
+   "category": "History",
+   "lat": 52.0884,
+   "lon": -7.6253,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dungarven_Bridge_and_Harbor_(i.e._Dungarvan)._County_Waterford,_Ireland-LCCN2002717301.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dungarven_Bridge_and_Harbor_(i.e._Dungarvan)._County_Waterford,_Ireland-LCCN2002717301.jpg?width=1280",
+     "caption": "c. 1895 · Dungarvan harbour",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:Dungarven_Bridge_and_Harbor_(i.e._Dungarvan)._County_Waterford,_Ireland-LCCN2002717301.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Walton,_signature.jpg?width=960",
+     "caption": "c. 1951 · Ernest Walton",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:Walton,_signature.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PSM_V78_D528_Cavendish_laboratory_entrance.png?width=1280",
+     "caption": "1911 · Cavendish Laboratory",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:PSM_V78_D528_Cavendish_laboratory_entrance.png"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cockcroft-Walton_generator_pic1.JPG?width=1280",
+     "caption": "1950s · Later Cockcroft-Walton",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:Cockcroft-Walton_generator_pic1.JPG"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernest_Walton_Memorial,_Dublin.jpg?width=1280",
+     "caption": "2013 · Apples and Atoms, TCD",
+     "license": "CC BY 4.0",
+     "author": "Martinvl",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Ernest_Walton_Memorial,_Dublin.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cockcroft-Walton_generator_pic2.JPG?width=1280",
+     "caption": "1950s · Later Cockcroft-Walton",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:Cockcroft-Walton_generator_pic2.JPG"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Walton-Memorial-Dublin.jpg?width=1280",
+     "caption": "2013 · Apples and Atoms sphere",
+     "license": "CC BY 3.0",
+     "author": "Matthias v.d. Elbe",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Walton-Memorial-Dublin.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and close question/answer (the 'little stars'). Walton's own account, quoted in V. McBrierty…",
+     "url": "https://www.tcd.ie/media/tcd/secretary/pdfs/discourses/2012_V-McBrierty-on-ETS-Walton.pdf"
+    },
+    {
+     "title": "Beat 1. McBrierty (TCD 2012)",
+     "url": "https://en.wikipedia.org/wiki/Ernest_Walton"
+    },
+    {
+     "title": "Beat 2. Wikipedia",
+     "url": "https://www.tcd.ie/physics/300/history/exhibition-gallery/walton-nobel-laureate/"
+    },
+    {
+     "title": "Beat 3. McBrierty",
+     "url": "https://www.irishtimes.com/news/making-his-name-with-a-bang-1.355277"
+    },
+    {
+     "title": "Close. TCD Art Collections, 'Apples and Atoms by Eilís O'Connell RHA' (2013), at the FitzGerald B…",
+     "url": "https://www.tcd.ie/artcollections/engage/art-on-campus/apples-and-atoms-by-eilis-oconnell-rha/"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "eurovision-ireland",
    "title": "Ireland's Eurovision dynasty",
    "hook": "Only one country won Eurovision three times running.",
@@ -6749,6 +7023,92 @@
     {
      "title": "Close, 'a farmer's home'. Heritage Council",
      "url": "https://www.farmersjournal.ie/life/features/from-ringforts-to-fairies-the-influence-of-irish-folklore-on-farming-260605"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "fanad-head",
+   "title": "Fanad Head",
+   "hook": "Fanad Head's light began with one lost frigate.",
+   "summary": "Fanad Head's light began with one lost frigate. The frigate Saldanha patrolled out of Lough Swilly, Donegal, in 1811.",
+   "body": "The frigate Saldanha patrolled out of Lough Swilly, Donegal, in 1811. A December gale blew straight onto the coast. Running for the lough, she struck a rock, papers said.\n\nTimber marked Saldanha washed ashore. None of the men aboard survived. So a navy captain in Derry, Captain Hill, wrote to Dublin's lighthouse board.\n\nA light on Fanad, he argued, would have saved the Saldanha. The board agreed, and on St Patrick's Day, 1817, Fanad's first light was lit. It shone red out to sea and bright into the lough. It was the light that frigate never had.",
+   "series": "Irish Stories",
+   "county": "Donegal",
+   "region": "North",
+   "category": "History",
+   "lat": 55.2762,
+   "lon": -7.632,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Admiralty_Chart_No_46_Ailsa_Craig_to_Bloody_Foreland,_Published_1861.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Admiralty_Chart_No_46_Ailsa_Craig_to_Bloody_Foreland,_Published_1861.jpg?width=1280",
+     "caption": "1952 print · 1861 chart",
+     "license": "Public domain",
+     "author": "United Kingdom Hydrographic Office (survey by Capt. G. A. Bedford, 1853-1859)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_46_Ailsa_Craig_to_Bloody_Foreland,_Published_1861.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/fanad-head-chronicle.jpg",
+     "caption": "1812 · Naval Chronicle, p. 42",
+     "license": "Public domain",
+     "author": "The Naval Chronicle, vol. 27 (1812), p. 42",
+     "source_url": "https://archive.org/details/navalchroniclefounse/page/n63/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/fanad-head-timber.jpg",
+     "caption": "1812 · Naval Chronicle, p. 43",
+     "license": "Public domain",
+     "author": "The Naval Chronicle, vol. 27 (1812), p. 43",
+     "source_url": "https://archive.org/details/navalchroniclefounse/page/n64/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fanad_lighthouse.jpg?width=1280",
+     "caption": "pre-2006 · Fanad Head light",
+     "license": "CC BY 2.0",
+     "author": "moonrising (Flickr, flickr.com/photos/moonrising)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Fanad_lighthouse.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/fanad-head-lights.jpg",
+     "caption": "1835 · Purdy's list of lights",
+     "license": "No known copyright restrictions",
+     "author": "John Purdy, Memoir, Descriptive and Explanatory (1835), p. 15",
+     "source_url": "https://archive.org/details/memoirdescriptiv00purd_1/page/n30/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beat 6 (the light began with the frigate's loss; Captain Hill's argument)",
+     "url": "https://irishlights.ie/tourism/our-lighthouses/fanad-head.aspx"
+    },
+    {
+     "title": "Hook and beat 7 (second source for the link and the date)",
+     "url": "https://www.rte.ie/news/ulster/2026/0406/1566625-donegal-shipwreck/"
+    },
+    {
+     "title": "Beat 2 (patrolling from Lough Swilly in 1811)",
+     "url": "https://archive.org/details/navalchroniclefounse/page/n63/mode/1up"
+    },
+    {
+     "title": "Beat 3 (December gale onto the coast; struck a rock running for the lough)",
+     "url": "https://archive.org/details/navalchroniclefounse/page/n64/mode/1up"
+    },
+    {
+     "title": "Beat 4 (timber marked Saldanha; no man aboard survived)",
+     "url": "https://irishwrecksonline.net/details/SaldahnaHMS682.htm"
+    },
+    {
+     "title": "Close (red to sea, bright into the lough)",
+     "url": "https://archive.org/details/memoirdescriptiv00purd_1/page/n30/mode/1up"
+    },
+    {
+     "title": "Second source on the Saldanha's loss and the lighthouse context",
+     "url": "https://www.irishexaminer.com/news/arid-30575548.html"
     }
    ],
    "featured": false,
@@ -7451,6 +7811,100 @@
     {
      "title": "Close, the Connemara Greenway. The Irish Times, '6km section of Connemara greenway opens to cyclists",
      "url": "https://www.irishtimes.com/news/environment/6km-section-of-connemara-greenway-opens-to-cyclists-1.3511274"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "gearoid-iarla-lough-gur",
+   "title": "Gearoid Iarla Lough Gur",
+   "hook": "Lough Gur's legend hangs on a silver shoe.",
+   "summary": "Lough Gur's legend hangs on a silver shoe. Behind it stands a real man: Gerald, Earl of Desmond, a poet in Irish.",
+   "body": "Behind it stands a real man: Gerald, Earl of Desmond, a poet in Irish. The annals recorded his death in 1398, after penance.\n\nBut around Lough Gur, in Limerick, tradition said he never left. Once in seven years, the story goes, he rides across the lake.\n\nHis white horse is shod with silver. The spell on him holds until those shoes wear through. Centuries later, Charles Dickens's magazine printed a local smith's story.\n\nOne moonlit night, a silent rider on a white horse showed him a hoof. The smith lifted it. The silver shoe, he said, was worn thin as a shilling.",
+   "series": "Irish Stories",
+   "county": "Limerick",
+   "region": "South",
+   "category": "History",
+   "lat": 52.5164,
+   "lon": -8.5333,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/LoughGur_2002.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LoughGur_2002.jpg?width=1280",
+     "caption": "c. 2002 · Lough Gur, Limerick",
+     "license": "Public domain",
+     "author": "Christian1965 (Wikimedia Commons user), own work (PD-self)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:LoughGur_2002.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/gearoid-iarla-lough-gur-irish.jpg",
+     "caption": "1856 · Four Masters, p. 760",
+     "license": "Public domain",
+     "author": "Annala Rioghachta Eireann: Annals of the Kingdom of Ireland by the Four Masters, ed. and tr. John O'Donovan, vol. 4 (1856), p. 760",
+     "source_url": "https://archive.org/details/annalsofkingdomo04ocle/page/n111/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/gearoid-iarla-lough-gur-annal.jpg",
+     "caption": "1856 · Four Masters, p. 761",
+     "license": "Public domain",
+     "author": "Annals of the Kingdom of Ireland by the Four Masters, ed. and tr. John O'Donovan, vol. 4 (1856), p. 761",
+     "source_url": "https://archive.org/details/annalsofkingdomo04ocle/page/n112/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/gearoid-iarla-lough-gur-silver.jpg",
+     "caption": "1870 · Lough Guir, p. 495",
+     "license": "Public domain",
+     "author": "'Stories of Lough Guir', All the Year Round, 23 April 1870, p. 495",
+     "source_url": "https://archive.org/details/sim_all-the-year-round_1870-04-23_3_73/page/n14/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/gearoid-iarla-lough-gur-magazine.jpg",
+     "caption": "1870 · All the Year Round",
+     "license": "Public domain",
+     "author": "'Stories of Lough Guir', All the Year Round, 23 April 1870, p. 493",
+     "source_url": "https://archive.org/details/sim_all-the-year-round_1870-04-23_3_73/page/n12/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Framing and thread. Question the hook opens",
+     "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Fitzgerald,_Gerald_(d.1398)"
+    },
+    {
+     "title": "Beat 1, the real earl and his Irish poetry. Four Masters, M1398.9, O'Donovan's translation (vol.…",
+     "url": "https://celt.ucc.ie/published/T100005D/text003.html"
+    },
+    {
+     "title": "Beat 1, second source. DNB (1889, T. F. Tout), 'FITZGERALD, GERALD, fourth Earl of Desmond (d. 13…",
+     "url": "https://en.wikipedia.org/wiki/Gerald_FitzGerald,_3rd_Earl_of_Desmond"
+    },
+    {
+     "title": "Beat 2, death in 1398 (tone solemn). Four Masters M1398.9",
+     "url": "https://celt.ucc.ie/published/T100001C/text021.html"
+    },
+    {
+     "title": "Beat 3, the turn",
+     "url": "https://archive.org/details/annalsofkingdomo04ocle/page/n112/mode/1up"
+    },
+    {
+     "title": "Beats 4-5, the seven-year ride and the silver shoes (attributed",
+     "url": "https://archive.org/details/sim_all-the-year-round_1870-04-23_3_73/page/n14/mode/1up"
+    },
+    {
+     "title": "Second source for beats 4-5 and the Grange school record",
+     "url": "https://www.duchas.ie/en/cbes/4922068/4849541"
+    },
+    {
+     "title": "Beat 6, the 1870 magazine. Page 493 running head (on screen)",
+     "url": "https://archive.org/details/sim_all-the-year-round_1870-04-23_3_73/page/n12/mode/1up"
+    },
+    {
+     "title": "Beats 7 and close, the smith's story (attributed",
+     "url": "https://standardebooks.org/ebooks/j-sheridan-le-fanu/short-fiction/text/stories-of-lough-guir"
     }
    ],
    "featured": false,
@@ -9437,6 +9891,85 @@
    "booking_url": null
   },
   {
+   "id": "holycross-abbey",
+   "title": "Holycross Abbey",
+   "hook": "Holycross Abbey lost its roof and its relic.",
+   "summary": "Holycross Abbey lost its roof and its relic. It stands by the Suir in Tipperary, named for that relic.",
+   "body": "It stands by the Suir in Tipperary, named for that relic. Tradition says the relic was a splinter of the True Cross, sent by a pope.\n\nA king, Donal Mór O'Brien, gave the monks land, honouring the Holy Cross. But the Crown closed the abbey, and after Cromwell's wars the monks were gone.\n\nThe nave's roof fell in. By 1833, trees grew inside it. Meanwhile the relic passed through many hands to nuns.\n\nThen the abbey was rebuilt, and in 1975 it opened under a new roof. The nuns sent part of the relic home. The splinter had a roof again.",
+   "series": "Irish Stories",
+   "county": "Tipperary",
+   "region": "South",
+   "category": "History",
+   "lat": 52.6392,
+   "lon": -7.8681,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/HolyCrossAbbey.JPG?width=1280",
+   "gallery": [
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/holycross-abbey-nave.jpg",
+     "caption": "1833 · Dublin Penny Journal",
+     "license": "Public domain",
+     "author": "The Dublin Penny Journal, vol. 1, no. 50 (18 May 1833), p. 373, engraving 'Nave of the Abbey of Holy-Cross' after H. Hill, engraved by…",
+     "source_url": "https://archive.org/details/jstor-30003418/page/n1/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/holycross-abbey-suir.jpg",
+     "caption": "1841 · Irish Penny Journal",
+     "license": "Public domain",
+     "author": "The Irish Penny Journal, vol. 1, no. 38 (20 March 1841), front-page engraving",
+     "source_url": "https://archive.org/details/jstor-30001335/page/n1/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/holycross-abbey-charter.jpg",
+     "caption": "1891 · Charter facsimile",
+     "license": "Public domain",
+     "author": "Facsimile plate 'Charter of Holy Cross Abbey' in Denis Murphy (ed.), Triumphalia Chronologica Monasterii Sanctae Crucis in Hibernia…",
+     "source_url": "https://archive.org/details/triumphaliachron00hart/page/n56/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HolyCrossAbbey.JPG?width=1280",
+     "caption": "2009 · Holycross Abbey",
+     "license": "Public domain",
+     "author": "JohnArmagh (Wikimedia Commons user), own work, 5 May 2009, released into the public domain",
+     "source_url": "https://commons.wikimedia.org/wiki/File:HolyCrossAbbey.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beat 5 (nave roofless for about three centuries; roof fell in; monks gone after Cromwell's wars)",
+     "url": "https://www.rte.ie/archives/2020/0907/1163727-holy"
+    },
+    {
+     "title": "Beat 1 (by the Suir in Tipperary, named for a relic)",
+     "url": "https://www.thurles.info/?p=96831"
+    },
+    {
+     "title": "Beat 2 (tradition",
+     "url": "https://archive.org/details/jstor-30003418/page/n1/mode/1up"
+    },
+    {
+     "title": "Beat 3 (Donal Mor O'Brien gave the monks land, honouring the Holy Cross)",
+     "url": "https://archive.org/details/triumphaliachron00hart/page/n55/mode/1up"
+    },
+    {
+     "title": "Beat 4 (the Crown closed the abbey)",
+     "url": "https://www.newadvent.org/cathen/07406a.htm"
+    },
+    {
+     "title": "Beat 6 (the relic passed through many hands and ended with nuns)",
+     "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/holy-cross-abbey"
+    },
+    {
+     "title": "Beat 7 (the abbey was rebuilt; opened in 1975 under a new roof)",
+     "url": "https://www.hiddenhistory.ie/on-this-day-in-tipperary/october-5"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "hook-head",
    "title": "Hook Head Lighthouse",
    "hook": "Monks kept this Wexford lighthouse lit for centuries.",
@@ -10658,6 +11191,99 @@
    "booking_url": null
   },
   {
+   "id": "james-martin-ejection-seat",
+   "title": "James Martin Ejection Seat",
+   "hook": "Why does a Crossgar plaque show a parachute?",
+   "summary": "Why does a Crossgar plaque show a parachute? It honours James Martin. He left County Down and built planes in England.",
+   "body": "It honours James Martin. He left County Down and built planes in England. But in 1942, his test pilot partner, Valentine Baker, died in a crash.\n\nHis company says that loss turned Martin to saving pilots. When the ministry asked how pilots could escape fast fighters, he built a seat.\n\nThe pilot pulled a blind over his face. A gun fired the seat out. In July 1946, fitter Bernard Lynch rode it out of a Meteor at 8,000 feet.\n\nHe landed safely. The company now counts over 7,800 lives saved. That parachute on the Crossgar plaque stands for every one of them.",
+   "series": "Irish Stories",
+   "county": "Down",
+   "region": "North",
+   "category": "History",
+   "lat": 54.3981,
+   "lon": -5.7647,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_James_Martin_plaque_Crossgar.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_James_Martin_plaque_Crossgar.jpg?width=1280",
+     "caption": "2007 · Plaque, Crossgar",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:Sir_James_Martin_plaque_Crossgar.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Samoloty_mysliwskie._1945_(73569854).jpg?width=1280",
+     "caption": "1945 · Martin-Baker M.B.5 sheet",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:Samoloty_mysliwskie._1945_(73569854).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Martin-Baker_MB1.jpg?width=1280",
+     "caption": "1935 · Martin-Baker MB 1",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:Martin-Baker_MB1.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SYAM_Martin-Baker_Mk_1_Canberra.jpg?width=1280",
+     "caption": "Mk 1 ejection seat, Doncaster",
+     "license": "CC0",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:SYAM_Martin-Baker_Mk_1_Canberra.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SYAM_Martin-Baker_Mk_2_Meteor.jpg?width=1280",
+     "caption": "Mk 2 seat from a Meteor",
+     "license": "CC0",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:SYAM_Martin-Baker_Mk_2_Meteor.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Martin-Baker_ejection_seat_test_for_Pilatus_PC-9_Mk_2_c1993.jpg?width=1280",
+     "caption": "c. 1993 · Martin-Baker seat test",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:Martin-Baker_ejection_seat_test_for_Pilatus_PC-9_Mk_2_c1993.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and close object. The plaque itself (Commons photo, 2007) reads",
+     "url": "https://commons.wikimedia.org/wiki/File:Sir_James_Martin_plaque_Crossgar.jpg"
+    },
+    {
+     "title": "Beat 1. Dictionary of Ulster Biography (Ulster History Circle, Kate Newmann)",
+     "url": "https://www.newulsterbiography.co.uk/index.php/home/viewPerson/1132"
+    },
+    {
+     "title": "Beat 2 (solemn). Martin-Baker history",
+     "url": "https://martin-baker.com/about/history/"
+    },
+    {
+     "title": "Beat 4. Martin-Baker",
+     "url": "https://en.wikipedia.org/wiki/Martin-Baker_Mk.1"
+    },
+    {
+     "title": "Beat 6. Martin-Baker",
+     "url": "https://aerossurance.com/news/70-years-martin-baker-ejection/"
+    },
+    {
+     "title": "Beat 7. 'He landed safely",
+     "url": "https://martin-baker.com/"
+    },
+    {
+     "title": "Close. Interpretive line tying the plaque's engraved parachute (see hook) to the company count in…",
+     "url": "https://en.wikipedia.org/wiki/Ejection_seat"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "jameson-bow-street",
    "title": "Jameson Distillery Bow Street",
    "hook": "This distillery made a million gallons a year.",
@@ -11618,6 +12244,110 @@
    "booking_url": null
   },
   {
+   "id": "kilmacduagh-round-tower",
+   "title": "Kilmacduagh Round Tower",
+   "hook": "Why hasn't this leaning Galway tower fallen?",
+   "summary": "Why hasn't this leaning Galway tower fallen? At Kilmacduagh stands Ireland's tallest round tower.",
+   "body": "At Kilmacduagh stands Ireland's tallest round tower. Tradition says the Gobán Saor, the master builder, raised it.\n\nYet it leans about two feet out of true. Board of Works men dug out its base in 1878.\n\nThe foundation went only two feet deep, onto bare earth. Beneath lay an older graveyard, skeletons reaching under the stones.\n\nSo the footing sank, a local historian reasoned, and the tower tipped. Its cone had already fallen, with part of the south wall.\n\nMasons rebuilt both. The OPW restored it again in 1971. It still leans. It hasn't fallen because people mended it.",
+   "series": "Irish Stories",
+   "county": "Galway",
+   "region": "West Coast",
+   "category": "History",
+   "lat": 53.0503,
+   "lon": -8.8888,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/2007_Kilmacduagh_Cathedral_(1).jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2007_Kilmacduagh_Cathedral_(1).jpg?width=1280",
+     "caption": "2007 · Kilmacduagh, Co Galway",
+     "license": "Public domain",
+     "author": "Chris06 (German Wikipedia user), own work, June 2007",
+     "source_url": "https://commons.wikimedia.org/wiki/File:2007_Kilmacduagh_Cathedral_(1).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kilmacdough_Round_Tower.jpg?width=1280",
+     "caption": "2010 · Kilmacduagh round tower",
+     "license": "Public domain",
+     "author": "Osioni (Wikimedia Commons user), own work, June 2010",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Kilmacdough_Round_Tower.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/kilmacduagh-round-tower-petrie405.jpg",
+     "caption": "1845 · Petrie, p. 405",
+     "license": "Public domain",
+     "author": "George Petrie, The Ecclesiastical Architecture of Ireland (Dublin, 1845), p. 405",
+     "source_url": "https://archive.org/details/ecclesiasticalar00petruoft/page/n432/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/kilmacduagh-round-tower-fahey84.jpg",
+     "caption": "1893 · Fahey, p. 84",
+     "license": "Public domain",
+     "author": "Jerome Fahey, The History and Antiquities of the Diocese of Kilmacduagh (Dublin, 1893), p. 84",
+     "source_url": "https://archive.org/details/historyandantiq00fahegoog/page/n114/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/kilmacduagh-round-tower-fahey85.jpg",
+     "caption": "1893 · Fahey, p. 85",
+     "license": "Public domain",
+     "author": "Jerome Fahey, The History and Antiquities of the Diocese of Kilmacduagh (Dublin, 1893), p. 85",
+     "source_url": "https://archive.org/details/historyandantiq00fahegoog/page/n115/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/kilmacduagh-round-tower-fahey86.jpg",
+     "caption": "1893 · Fahey, p. 86",
+     "license": "Public domain",
+     "author": "Jerome Fahey, The History and Antiquities of the Diocese of Kilmacduagh (Dublin, 1893), p. 86",
+     "source_url": "https://archive.org/details/historyandantiq00fahegoog/page/n116/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kilmacduagh_Round_Tower_and_Churches_-_May_15,_2012.jpg?width=1280",
+     "caption": "2012 · Kilmacduagh round tower",
+     "license": "CC BY 2.0",
+     "author": "Jennifer Boyer",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Kilmacduagh_Round_Tower_and_Churches_-_May_15,_2012.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beat 1, place and 'Ireland's tallest round tower'. Megalithic Ireland, 'Kilmacduagh Roun…",
+     "url": "https://www.megalithicireland.com/Kilmacduagh%20Round%20Tower,%20Galway.html"
+    },
+    {
+     "title": "Second source for tallest and lean (beat 1, beat 3). The Irish Aesthete",
+     "url": "https://theirishaesthete.com/2016/01/11/the-leaning-tower/"
+    },
+    {
+     "title": "Beat 2, Gobán Saor (attributed",
+     "url": "https://archive.org/details/ecclesiasticalar00petruoft/page/n432/mode/1up"
+    },
+    {
+     "title": "Beat 3, 'about two feet out of true'. Fahey (1893) p. 84",
+     "url": "https://archive.org/details/historyandantiq00fahegoog/page/n114/mode/1up"
+    },
+    {
+     "title": "Beat 4, Board of Works dug out the base in 1878 (no motive is claimed). Fahey (1893) p. 84",
+     "url": "https://archive.org/details/historyandantiq00fahegoog/page/n115/mode/1up"
+    },
+    {
+     "title": "Beat 5, foundation only two feet deep on bare earth. Fahey (1893) p. 86",
+     "url": "https://archive.org/details/historyandantiq00fahegoog/page/n116/mode/1up"
+    },
+    {
+     "title": "Beat 8, the cone and part of the south wall had fallen. Fahey (1893) p. 85",
+     "url": "https://www.buildingsofireland.ie/?p=829"
+    },
+    {
+     "title": "Beat 9, rebuilt, and restored again in 1971. Fahey (1893) p. 85",
+     "url": "https://heritageireland.ie/unguided-sites/kilmacduagh-monastic-site/"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "kilmainham-chapel-ceiling",
    "title": "Royal Hospital Kilmainham ceiling",
    "hook": "This Dublin ceiling is now a papier-mâché copy.",
@@ -12210,6 +12940,95 @@
    "booking_url": null
   },
   {
+   "id": "lismore-castle",
+   "title": "Lismore Castle",
+   "hook": "What did Lismore Castle's wall hide?",
+   "summary": "What did Lismore Castle's wall hide? In 1814, workmen repairing the castle opened a walled-up doorway.",
+   "body": "In 1814, workmen repairing the castle opened a walled-up doorway. Inside, a wooden box held a bishop's staff and a book.\n\nThe staff was a crozier, made for Lismore's bishop seven centuries before. But the book was the prize, written for a MacCarthy lord.\n\nIn 1642, the son of Lismore's owner seized a manuscript in a siege. In a letter to his father, he wrote:\n\n\"I present your lordship a manuscript.\" Then it vanished. Nobody knows when it was walled up.\n\nAfter the find, an editor printed that line, adding: \"The MS. not preserved.\" Historians think it was this book, preserved inside the wall.",
+   "series": "Irish Stories",
+   "county": "Waterford",
+   "region": "South",
+   "category": "History",
+   "lat": 52.1385,
+   "lon": -7.9327,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lismore_Castle_LACMA_M.2008.40.872.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lismore_Castle_LACMA_M.2008.40.872.jpg?width=1280",
+     "caption": "c. 1865 · Lismore Castle",
+     "license": "Public domain",
+     "author": "Robert French (1841-1917), albumen print, Los Angeles County Museum of Art M.2008.40.872 (dated by LACMA 'circa 1865'",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Lismore_Castle_LACMA_M.2008.40.872.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Francis_Wheatley_-_Lismore_Castle,_Ireland_-_Google_Art_Project.jpg?width=1280",
+     "caption": "1783 · Lismore Castle",
+     "license": "Public domain",
+     "author": "Francis Wheatley (1747-1801), 'Lismore Castle, Ireland', 1783, watercolour",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Francis_Wheatley_-_Lismore_Castle,_Ireland_-_Google_Art_Project.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/lismore-castle-preface.jpg",
+     "caption": "1890 · Stokes, Book of Lismore",
+     "license": "Public domain",
+     "author": "Whitley Stokes, Lives of Saints from the Book of Lismore (Oxford, Clarendon Press, 1890), Preface p. v",
+     "source_url": "https://archive.org/details/livesofsaintsfro00stok/page/n10/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bastone_pastorale_di_lismore,_1100_ca._01.jpg?width=1280",
+     "caption": "2020 · Lismore Crozier",
+     "license": "CC BY 3.0",
+     "author": "Sailko · Wikimedia Commons",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Bastone_pastorale_di_lismore,_1100_ca._01.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/lismore-castle-folio.jpg",
+     "caption": "1890 · Book of Lismore photo",
+     "license": "Public domain",
+     "author": "Collotype frontispiece 'Specimen page of the Book of Lismore (fo. 30 a 1)', in Whitley Stokes, Lives of Saints from the Book of Lismore…",
+     "source_url": "https://archive.org/details/livesofsaintsfro00stok/page/n5/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/lismore-castle-letter.jpg",
+     "caption": "1888 · The Lismore Papers",
+     "license": "Public domain",
+     "author": "A. B. Grosart (ed.), The Lismore Papers, second series, vol. 5 (1888), p. 96, letter DLVII",
+     "source_url": "https://archive.org/details/lismorepapersri04corkgoog/page/n106/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beat 1 (1814, workmen, walled-up doorway). Eugene O'Curry, Lectures on the MS. Materials…",
+     "url": "https://celt.ucc.ie/ocurry_lismore.html"
+    },
+    {
+     "title": "Beats 1-2, second source. Whitley Stokes, Lives of Saints from the Book of Lismore (1890), Preface p. v",
+     "url": "https://archive.org/details/livesofsaintsfro00stok/page/n10/mode/1up"
+    },
+    {
+     "title": "Beat 3 (crozier made for Lismore's bishop). Wikipedia, Lismore Crozier, inscriptions",
+     "url": "https://en.wikipedia.org/wiki/Lismore_Crozier"
+    },
+    {
+     "title": "Beat 4 (written for a MacCarthy lord). CELT, The Book of Lismore",
+     "url": "https://celt.ucc.ie/book_lismore.html"
+    },
+    {
+     "title": "Beat 5 (1642, son of Lismore's owner, siege). Wikipedia, Book of Lismore",
+     "url": "https://en.wikipedia.org/wiki/Book_of_Lismore"
+    },
+    {
+     "title": "Beats 6-7 (the note). The Lismore Papers, 2nd series, vol. 5 (ed. Grosart, 1888), p. 96, letter o…",
+     "url": "https://archive.org/details/lismorepapersri04corkgoog/page/n106/mode/1up"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "lord-kelvin-belfast",
    "title": "Lord Kelvin of Belfast",
    "hook": "Cold is measured in a Belfast man's name.",
@@ -12388,6 +13207,92 @@
     {
      "title": "Beat 6 (1497; CONTESTED, attributed to the Annals of Ulster). Seymour 1918, p. 79",
      "url": "https://www.newadvent.org/cathen/12580a.htm"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "lough-hyne",
+   "title": "Lough Hyne",
+   "hook": "Sea urchins turned up in this Cork lake.",
+   "summary": "Sea urchins turned up in this Cork lake. In July 1886, a science cruise called at Lough Hyne, near Skibbereen.",
+   "body": "In July 1886, a science cruise called at Lough Hyne, near Skibbereen. Its scientists rowed through a gorge where the tide ran like a mill-race.\n\nInside, purple urchins rested on rocks below the surface. That gorge, called the Rapids, lets the Atlantic in.\n\nSeawater floods in for four hours and ebbs for over eight. Leaving, the crew hauled their boat by rope against the tide.\n\nTheir scientist called the lough worthy of a detailed investigation. Decades later, scientists came to stay. In 1981, the lough became Ireland's first marine nature reserve. Those purple urchins became one of its most studied animals.",
+   "series": "Irish Stories",
+   "county": "Cork",
+   "region": "South",
+   "category": "History",
+   "lat": 51.5007,
+   "lon": -9.3009,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_From_The_Hilltop_at_Lough_Hyne_-_Ed_Fitzgerald.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_From_The_Hilltop_at_Lough_Hyne_-_Ed_Fitzgerald.jpg?width=1280",
+     "caption": "2013 · Lough Hyne from above",
+     "license": "CC BY 3.0",
+     "author": "Ed Fitzgerald (edward982)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:View_From_The_Hilltop_at_Lough_Hyne_-_Ed_Fitzgerald.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/lough-hyne-ria33.jpg",
+     "caption": "1888 · Royal Irish Academy",
+     "license": "Public domain",
+     "author": "A. C. Haddon and W. S. Green, 'Second Report on the Marine Fauna of the South-West of Ireland', Proceedings of the Royal Irish Academy…",
+     "source_url": "https://archive.org/details/proceedingsofthe3117roya/page/n46/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oursins_violets_(Paracentrotus_lividus)_(Ifremer_00561-67283_-_22525).jpg?width=1280",
+     "caption": "c. 2004 · Purple sea urchins",
+     "license": "CC BY 4.0",
+     "author": "Marie-Noelle de Casamajor, Ifremer",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Oursins_violets_(Paracentrotus_lividus)_(Ifremer_00561-67283_-_22525).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fond_%C3%A0_oursins_(Paracentrotus_lividus)_(Ifremer_00690-80168).jpg?width=1280",
+     "caption": "c. 2008 · Urchins on a seabed",
+     "license": "CC BY 4.0",
+     "author": "Marie-Noelle de Casamajor, Ifremer",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Fond_%C3%A0_oursins_(Paracentrotus_lividus)_(Ifremer_00690-80168).jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/lough-hyne-ria34.jpg",
+     "caption": "1888 · Haddon on Lough Hyne",
+     "license": "Public domain",
+     "author": "A. C. Haddon and W. S. Green, 'Second Report on the Marine Fauna of the South-West of Ireland', Proceedings of the Royal Irish Academy…",
+     "source_url": "https://archive.org/details/proceedingsofthe3117roya/page/n47/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Thread (one question)",
+     "url": "https://archive.org/details/proceedingsofthe3117roya/page/n46/mode/1up"
+    },
+    {
+     "title": "Beats 1 and 2, second source (date, rowing boat, Haddon's verdict). Lough Hyne history page (Juli…",
+     "url": "https://c6134350.myzen.co.uk/lough_hyne/history.htm"
+    },
+    {
+     "title": "Beats 3, 4, 5, 8 and close. UCC School of Biological, Earth and Environmental Sciences, Lough Hyne",
+     "url": "https://www.ucc.ie/en/bees/research/loughhyne/"
+    },
+    {
+     "title": "Beats 4, 5, 8, second source. Lough Hyne introduction page (Julia Nunn)",
+     "url": "https://c6134350.myzen.co.uk/lough_hyne/introduction.htm"
+    },
+    {
+     "title": "Beats 4, 8, third source. Wikipedia, Lough Hyne",
+     "url": "https://en.wikipedia.org/wiki/Lough_Hyne"
+    },
+    {
+     "title": "NPWS nature reserve record (1981, 65 ha, sea lough).",
+     "url": "https://www.npws.ie/nature-reserves/cork/lough-hyne-nature-reserve"
+    },
+    {
+     "title": "Close, context and what was deliberately left out. Barnes, Verling, Crook, Davidson and O'Mahoney…",
+     "url": "https://research.ucc.ie/en/publications/local-population-disappearance-follows-20-yr-after-cycle-collapse/"
     }
    ],
    "featured": false,
@@ -13818,6 +14723,106 @@
    "booking_url": null
   },
   {
+   "id": "mizen-head",
+   "title": "Mizen Head",
+   "hook": "Who saved a crew under a silent signal?",
+   "summary": "Who saved a crew under a silent signal? On Mizen Head, Cork, Ireland's south-west tip, men were building a fog signal.",
+   "body": "On Mizen Head, Cork, Ireland's south-west tip, men were building a fog signal. It stood on an island beyond a chasm. In fog, it would fire explosive charges.\n\nBut in December 1908, the signal was unfinished and silent. Then, in thick fog, the cotton steamer Irada ran onto the Mizen cliffs.\n\nHer captain was among those drowned. Survivors clung to the cliff all night. At dawn, the men building the station took more than sixty off the cliff face. The signal went into service in May 1909. Its builders had already saved a crew.",
+   "series": "Irish Stories",
+   "county": "Cork",
+   "region": "South",
+   "category": "History",
+   "lat": 51.4497,
+   "lon": -9.8186,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Admiralty_Chart_No_2424_Valencia_to_Cork,_Published_1908.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Admiralty_Chart_No_2424_Valencia_to_Cork,_Published_1908.jpg?width=1280",
+     "caption": "1908 chart · reprinted 1941",
+     "license": "Public domain",
+     "author": "United Kingdom Hydrographic Office, Admiralty Chart No 2424 'Valencia to Cork', published 1908",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_2424_Valencia_to_Cork,_Published_1908.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Feb1987._Mizen_Head_Bridge_aka_Droichead_Cheann_Mizen,_County_Cork,_Ireland_01.jpg?width=1280",
+     "caption": "1987 · Mizen bridge of 1909",
+     "license": "CC0",
+     "author": "Ridiculopathy (photographed February 1987)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Feb1987._Mizen_Head_Bridge_aka_Droichead_Cheann_Mizen,_County_Cork,_Ireland_01.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Admiralty_Chart_No_2184_Ireland_south_west_coast_including_Crook_Haven,_Published_1853.jpg?width=1280",
+     "caption": "1853 · Admiralty chart",
+     "license": "Public domain",
+     "author": "United Kingdom Hydrographic Office, Admiralty Chart No 2184, survey 1848 by Cdr Wolfe and Lt Church, published 1853 (later corrections)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_2184_Ireland_south_west_coast_including_Crook_Haven,_Published_1853.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Feb1987._Mizen_Head_Bridge_aka_Droichead_Cheann_Mizen,_County_Cork,_Ireland_09.jpg?width=1280",
+     "caption": "1987 · Fog in the Mizen chasm",
+     "license": "CC0",
+     "author": "Ridiculopathy (photographed February 1987)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Feb1987._Mizen_Head_Bridge_aka_Droichead_Cheann_Mizen,_County_Cork,_Ireland_09.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/County_Cork_Mizen_Head_023.jpg?width=1280",
+     "caption": "2022 · Mizen Head cliffs",
+     "license": "CC BY 4.0",
+     "author": "Zairon · Wikimedia Commons",
+     "source_url": "https://commons.wikimedia.org/wiki/File:County_Cork_Mizen_Head_023.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Feb1987._Mizen_Head_Bridge_aka_Droichead_Cheann_Mizen,_County_Cork,_Ireland_04.jpg?width=1280",
+     "caption": "1987 · Mizen station in fog",
+     "license": "CC0",
+     "author": "Ridiculopathy (photographed February 1987)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Feb1987._Mizen_Head_Bridge_aka_Droichead_Cheann_Mizen,_County_Cork,_Ireland_04.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/County_Cork_Mizen_Head_Signal_Station_1.jpg?width=1280",
+     "caption": "2022 · Mizen signal station",
+     "license": "CC BY 4.0",
+     "author": "Zairon · Wikimedia Commons",
+     "source_url": "https://commons.wikimedia.org/wiki/File:County_Cork_Mizen_Head_Signal_Station_1.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and close (the thread). The hook's 'silent fog signal saved a crew' is a figure of speech th…",
+     "url": "https://irishlighthouses.blogspot.com/2012/08/mizen-head-revisited.html"
+    },
+    {
+     "title": "Beat 1. Mizen Head Visitor Centre",
+     "url": "https://mizenhead.ie/"
+    },
+    {
+     "title": "Beat 2. Mizen Head co-op history (About us)",
+     "url": "https://mizenhead.ie/about-mizen/"
+    },
+    {
+     "title": "Beat 3. Irish Lights",
+     "url": "https://www.irishlights.ie/tourism/our-lighthouses/mizen-head.aspx"
+    },
+    {
+     "title": "Beat 4. Wikipedia, List of shipwrecks in 1908 (21 December)",
+     "url": "https://www.irishtimes.com/news/all-at-sea-1.287090"
+    },
+    {
+     "title": "Beat 5. Wikipedia, List of shipwrecks in 1908",
+     "url": "https://en.wikipedia.org/wiki/List_of_shipwrecks_in_1908"
+    },
+    {
+     "title": "Close. Irish Lights",
+     "url": "https://api.parliament.uk/historic-hansard/commons/1910/mar/01/lighthouses-west-coast-of-ireland"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "molly-malone",
    "title": "Molly Malone",
    "hook": "Molly Malone may never have existed.",
@@ -13859,6 +14864,225 @@
     {
      "title": "Song not recorded earlier than 1876 (Boston); 1884 London edition credits James Yorkston of Edinb…",
      "url": "https://en.wikipedia.org/wiki/Molly_Malone"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "morrigan",
+   "title": "Morrigan",
+   "hook": "Why did an army wait for one crow?",
+   "summary": "Why did an army wait for one crow? Tales say the Morrígan, goddess of battle, flew over armies as a crow.",
+   "body": "Tales say the Morrígan, goddess of battle, flew over armies as a crow. She came to Cú Chulainn as a young woman, offering love.\n\nRefused, she vowed to trip him in the ford, as an eel. She kept her word: eel, grey wolf, red-eared heifer.\n\nBefore his last battle, she came as a crow, croaking of war. Mortally wounded, Cú Chulainn tied himself to a pillar stone. His enemies waited, afraid to approach.\n\nThen a crow settled on his shoulder. Only then did they believe him dead. Many say that crow was the Morrígan. The GPO statue keeps it on his shoulder.",
+   "series": "Irish Stories",
+   "county": "Dublin",
+   "region": "Dublin",
+   "category": "History",
+   "lat": 53.3494,
+   "lon": -6.2603,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Myths_and_legends%3B_the_Celtic_race_(1910)_(14780316811).jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Myths_and_legends%3B_the_Celtic_race_(1910)_(14780316811).jpg?width=1280",
+     "caption": "1911 · Leyendecker's Cuchulain",
+     "license": "No known copyright restrictions",
+     "author": "J. C. Leyendecker (1874-1951), 'Cuchulain in Battle', colour plate facing p. 208 of Rolleston, Myths & Legends of the Celtic Race (1911)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Myths_and_legends;_the_Celtic_race_(1910)_(14780316811).jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/morrigan-crowpage.jpg",
+     "caption": "1911 · Rolleston, p. 126",
+     "license": "Public domain",
+     "author": "T. W. Rolleston, Myths & Legends of the Celtic Race (1911), p. 126",
+     "source_url": "https://archive.org/details/mythslegendscelt00roll/page/n155/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/morrigan-eel.jpg",
+     "caption": "1911 · Rolleston, p. 212",
+     "license": "Public domain",
+     "author": "T. W. Rolleston, Myths & Legends of the Celtic Race (1911), p. 212",
+     "source_url": "https://archive.org/details/mythslegendscelt00roll/page/n265/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/morrigan-heifer.jpg",
+     "caption": "1911 · Rolleston, p. 213",
+     "license": "Public domain",
+     "author": "T. W. Rolleston, Myths & Legends of the Celtic Race (1911), p. 213",
+     "source_url": "https://archive.org/details/mythslegendscelt00roll/page/n266/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/morrigan-croak.jpg",
+     "caption": "1911 · Rolleston, p. 230",
+     "license": "Public domain",
+     "author": "T. W. Rolleston, Myths & Legends of the Celtic Race (1911), p. 230",
+     "source_url": "https://archive.org/details/mythslegendscelt00roll/page/n291/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/morrigan-death.jpg",
+     "caption": "1911 · Reid, Cuchulain's death",
+     "license": "Public domain",
+     "author": "Stephen Reid (1873-1948), 'The Death of Cuchulain', plate facing p. 232 of Rolleston, Myths & Legends of the Celtic Race (1911)",
+     "source_url": "https://archive.org/details/mythslegendscelt00roll/page/n294/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/morrigan-shoulder.jpg",
+     "caption": "1911 · Rolleston, p. 233",
+     "license": "Public domain",
+     "author": "T. W. Rolleston, Myths & Legends of the Celtic Race (1911), p. 233",
+     "source_url": "https://archive.org/details/mythslegendscelt00roll/page/n296/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/C%C3%BAchulainn_statue.jpg?width=1280",
+     "caption": "1911-12 · Sheppard bronze, GPO",
+     "license": "CC BY 2.0",
+     "author": "Jennifer Boyer · Flickr",
+     "source_url": "https://commons.wikimedia.org/wiki/File:C%C3%BAchulainn_statue.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Framing. The whole story is told as myth",
+     "url": "https://archive.org/details/mythslegendscelt00roll"
+    },
+    {
+     "title": "Beat 1, the Morrígan as a crow over armies. Rolleston (1911) p. 126",
+     "url": "https://archive.org/details/mythslegendscelt00roll/page/n155/mode/1up"
+    },
+    {
+     "title": "Beats 2-3, the offer and the warning. Rolleston p. 212",
+     "url": "https://archive.org/details/mythslegendscelt00roll/page/n265/mode/1up"
+    },
+    {
+     "title": "Beat 4, she kept her word. Rolleston p. 212-213",
+     "url": "https://archive.org/details/mythslegendscelt00roll/page/n266/mode/1up"
+    },
+    {
+     "title": "Beat 5, the crow before his last battle. Rolleston p. 230",
+     "url": "https://archive.org/details/mythslegendscelt00roll/page/n291/mode/1up"
+    },
+    {
+     "title": "Beat 6, the pillar stone and the waiting enemies. Rolleston p. 233",
+     "url": "https://archive.org/details/mythslegendscelt00roll/page/n296/mode/1up"
+    },
+    {
+     "title": "Beat 7, the crow on his shoulder. Rolleston p. 233",
+     "url": "https://en.wikipedia.org/wiki/Morr%C3%ADgan"
+    },
+    {
+     "title": "Close, the identification and the statue. RIA, 'Halloween special",
+     "url": "https://web.archive.org/web/2024/https://www.ria.ie/node/98398"
+    },
+    {
+     "title": "Close, the statue's date and place. Irish Times, 'Modern Ireland in 100 Artworks",
+     "url": "https://www.irishtimes.com/culture/books/modern-ireland-in-100-artworks-1935-the-death-of-cuchulainn-by-oliver-sheppard-1.2154483"
+    },
+    {
+     "title": "Second source for the death and Morrígan episodes",
+     "url": "https://archive.org/details/cuchulainofmuirt00gregrich"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "mother-jones-cork",
+   "title": "Mother Jones Cork",
+   "hook": "How did a Cork girl become so dangerous?",
+   "summary": "How did a Cork girl become so dangerous? Mary Harris was baptised in Cork. Famine years sent her family abroad.",
+   "body": "Mary Harris was baptised in Cork. Famine years sent her family abroad. She married in Memphis. In 1867, yellow fever came.\n\nHer four little children died, one by one, she later wrote. Then the fever took her husband.\n\nBack in Chicago, she sewed dresses. The Great Fire took it all. With nothing left, she became Mother Jones, organising miners.\n\nIn court, prosecutor Reese Blizzard reportedly gave her a title. \"The most dangerous woman in America.\"\n\nA year later, in 1903, she marched mill children, some maimed, to the President. She fought for other mothers' children, with nothing to lose. That made a Cork girl so dangerous.",
+   "series": "Irish Stories",
+   "county": "Cork",
+   "region": "South",
+   "category": "History",
+   "lat": 51.9032,
+   "lon": -8.477,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Patrick_Street_(i.e.,_St._Patrick_Street),_Cork._County_Cork,_Ireland-LCCN2002717373.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Patrick_Street_(i.e.,_St._Patrick_Street),_Cork._County_Cork,_Ireland-LCCN2002717373.jpg?width=1280",
+     "caption": "c. 1895 · Patrick Street, Cork",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:Patrick_Street_(i.e.,_St._Patrick_Street),_Cork._County_Cork,_Ireland-LCCN2002717373.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Mother%22_Jones_-_-1_LCCN2004672082.jpg?width=1280",
+     "caption": "1902 · Mary Harris Jones",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:%22Mother%22_Jones_-_-1_LCCN2004672082.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bird%27s_eye_view_of_the_city_of_Memphis,_Tennessee_1870._LOC_73694530.jpg?width=1280",
+     "caption": "1870 · Memphis, Tennessee",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:Bird%27s_eye_view_of_the_city_of_Memphis,_Tennessee_1870._LOC_73694530.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chicago_in_Flames_by_Currier_%26_Ives,_1871.jpg?width=1280",
+     "caption": "1871 · Chicago in Flames",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:Chicago_in_Flames_by_Currier_%26_Ives,_1871.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Mother%22_Jones_-_-2_LCCN2005688160.jpg?width=1280",
+     "caption": "1902 · \"Mother\" Jones",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:%22Mother%22_Jones_-_-2_LCCN2005688160.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Mother%22_Jones_and_her_army_of_striking_textile_workers_starting_out_for_their_descent_on_New_York_The_textile_workers_of_Philadelphia_say_they_intend_to_show_the_people_of_the_country_their_LCCN2015649893.jpg?width=1280",
+     "caption": "1903 · Mill children's march",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:%22Mother%22_Jones_and_her_army_of_striking_textile_workers_starting_out_for_their_descent_on_New_York_The_textile_workers_of_Philadelphia_say_they_intend_to_show_the_people_of_the_country_their_LCCN2015649893.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mother_Jones,_5-1-29_LCCN2016843688.jpg?width=1280",
+     "caption": "1929 · Mother Jones",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:Mother_Jones,_5-1-29_LCCN2016843688.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Thread. Question (hook)",
+     "url": "https://en.wikipedia.org/wiki/Mother_Jones"
+    },
+    {
+     "title": "Baptism in Cork. Wikipedia",
+     "url": "https://motherjonescork.com/the-story-of-mother-jones/mary-harris-part-1"
+    },
+    {
+     "title": "Famine emigration. Wikipedia",
+     "url": "https://www.irishtimes.com/life-and-style/abroad/mary-harris-who-became-mother-jones-the-united-states-fiercest-union-organiser-1.3017717"
+    },
+    {
+     "title": "Memphis marriage and 1867 fever. LoC blog 'Inside Adams' (2020)",
+     "url": "https://blogs.loc.gov/inside_adams/2020/03/mother-jones/"
+    },
+    {
+     "title": "'Four little children ... one by one' is her own wording, so the beat says 'she later wrote'. Aut…",
+     "url": "https://digital.library.upenn.edu/women/jones/autobiography/autobiography.html"
+    },
+    {
+     "title": "Nickname, ATTRIBUTED and softened ('reportedly'). LoC blog",
+     "url": "https://weneverforget.org/?p=4422"
+    },
+    {
+     "title": "1903 March of the Mill Children. Autobiography ch. 10",
+     "url": "https://philadelphiaencyclopedia.org/?p=7861"
     }
    ],
    "featured": false,
@@ -15673,6 +16897,92 @@
    "booking_url": null
   },
   {
+   "id": "puck-fair-killorglin",
+   "title": "Puck Fair Killorglin",
+   "hook": "Every August, Killorglin crowns a wild goat king.",
+   "summary": "Every August, Killorglin crowns a wild goat king. He is caught in the Kerry mountains.",
+   "body": "He is caught in the Kerry mountains. Then a schoolgirl, the Queen of Puck, sets the crown on his head.\n\nOver a century ago, JM Synge saw him twenty feet up, chained by each horn. But why a goat? An 1837 gazetteer only says one was ornamented and paraded about.\n\nTradition says the fair began for a goat that warned of Cromwell's soldiers. Yet the fair already had legal standing decades before Cromwell came.\n\nSynge mused that the goat may have been exalted since early Greek festivals. Whatever the reason, he still wears the crown, then goes home to the mountains.",
+   "series": "Irish Stories",
+   "county": "Kerry",
+   "region": "South",
+   "category": "History",
+   "lat": 52.1065,
+   "lon": -9.785,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Puck_Fair,_Killorglin,_Co._Kerry.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Puck_Fair,_Killorglin,_Co._Kerry.jpg?width=1280",
+     "caption": "c. 1900 · Puck Fair, Killorglin",
+     "license": "Public domain",
+     "author": "Lawrence Collection (William Lawrence studio",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Puck_Fair,_Killorglin,_Co._Kerry.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Puck_Fair_Memorial.jpg?width=1280",
+     "caption": "2010 · King Puck statue",
+     "license": "CC BY 2.0",
+     "author": "IrishFireside",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Puck_Fair_Memorial.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/puck-fair-killorglin-synge.jpg",
+     "caption": "1912 · Synge, In West Kerry",
+     "license": "Public domain",
+     "author": "J. M. Synge, In Wicklow and West Kerry (1912), 'In West Kerry', p. 108",
+     "source_url": "https://archive.org/details/inwicklowwestker00syng/page/n119/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/puck-fair-killorglin-lewis.jpg",
+     "caption": "1837 · Lewis, Killorglin",
+     "license": "Public domain",
+     "author": "Samuel Lewis, A Topographical Dictionary of Ireland, vol. 2 (1837), p. 117",
+     "source_url": "https://archive.org/details/topographicaldic02inlewi/page/n124/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/puck-fair-killorglin-ballad.jpg",
+     "caption": "1912 · Synge, Puck Fair song",
+     "license": "Public domain",
+     "author": "J. M. Synge, In Wicklow and West Kerry (1912), 'In West Kerry', p. 109",
+     "source_url": "https://archive.org/details/inwicklowwestker00syng/page/n120/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook. Wikipedia, Puck Fair",
+     "url": "https://www.rte.ie/radio/doconone/646827-radio-documentary-puck-fair-killorglin"
+    },
+    {
+     "title": "Beat 1. Wikipedia, Puck Fair (citing the Irish Times, 2011)",
+     "url": "https://en.wikipedia.org/wiki/Puck_Fair"
+    },
+    {
+     "title": "Beat 2. Wikipedia, Puck Fair (citing Irish America, 2011)",
+     "url": "https://puckfair.ie/history/"
+    },
+    {
+     "title": "Beat 3. J. M. Synge, In Wicklow and West Kerry (Maunsel, 1912), 'In West Kerry', p. 108",
+     "url": "https://archive.org/details/inwicklowwestker00syng/page/n119/mode/1up"
+    },
+    {
+     "title": "Beat 4. Samuel Lewis, A Topographical Dictionary of Ireland, vol. 2 (1837), Killorglin, p. 117",
+     "url": "https://archive.org/details/topographicaldic02inlewi/page/n124/mode/1up"
+    },
+    {
+     "title": "Beat 5 (tradition, attributed). National Folklore Collection, Schools' Collection, vol. 0434, p.…",
+     "url": "https://www.duchas.ie/en/cbes/4687714/4686550/4690026"
+    },
+    {
+     "title": "Beat 7. J. M. Synge, In Wicklow and West Kerry (1912), p. 108-109",
+     "url": "https://archive.org/details/inwicklowwestker00syng/page/n120/mode/1up"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "puffins-skelligs",
    "title": "The puffins of Skellig Michael",
    "hook": "Each August, Skellig's puffins vanish from the rock.",
@@ -15898,6 +17208,129 @@
     {
      "title": "Creators Syndicate, 'Relive The Quiet Man in Cong, County Mayo, Ireland",
      "url": "https://www.creators.com/read/travel-and-adventure/04/17/relive-the-quiet-man-in-cong-county-mayo-ireland"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "rath-lis-dun-placenames",
+   "title": "Rath Lis Dun Placenames",
+   "hook": "A 1748 book called a Louth fort Danish.",
+   "summary": "A 1748 book called a Louth fort Danish. Its author, Thomas Wright, drew a ring of banks near Dunleer. He titled it a Danish fort, or rath.",
+   "body": "Its author, Thomas Wright, drew a ring of banks near Dunleer. He titled it a Danish fort, or rath. He quoted Edmund Spenser: round forts were Danes' raths, as the name showed.\n\nBut rath is Irish, like lios and dún. All three mean a fort. A century later, P. W. Joyce found about 1,400 townlands beginning with Lis.\n\nSome 700 begin with Rath. Over 600 begin with Dún, like Dungarvan. And Joyce noted the forts were thickest where the Danes never settled. So the name held the answer after all. Rath was Irish, not Danish.",
+   "series": "Irish Stories",
+   "county": "Louth",
+   "region": "East & Midlands",
+   "category": "History",
+   "lat": 54.0037,
+   "lon": -6.4059,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://dublinevents-75714.web.app/img/archive/rath-lis-dun-placenames-title.jpg",
+   "gallery": [
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/rath-lis-dun-placenames-title.jpg",
+     "caption": "1748 · Louthiana, title page",
+     "license": "Public domain",
+     "author": "Thomas Wright, Louthiana (London, 1748), engraved by Paul Fourdrinier",
+     "source_url": "https://archive.org/details/b30417995/page/n6/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/rath-lis-dun-placenames-plate7.jpg",
+     "caption": "1748 · Rath near Dunleer",
+     "license": "Public domain",
+     "author": "Thomas Wright, Louthiana (London, 1748), engraved by Paul Fourdrinier",
+     "source_url": "https://archive.org/details/b30417995/page/n44/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/rath-lis-dun-placenames-spenser.jpg",
+     "caption": "1748 · Louthiana, page 8",
+     "license": "Public domain",
+     "author": "Thomas Wright, Louthiana (London, 1748), engraved by Paul Fourdrinier",
+     "source_url": "https://archive.org/details/b30417995/page/n23/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/rath-lis-dun-placenames-contents.jpg",
+     "caption": "1748 · Louthiana, contents",
+     "license": "Public domain",
+     "author": "Thomas Wright, Louthiana (London, 1748), engraved by Paul Fourdrinier",
+     "source_url": "https://archive.org/details/b30417995/page/n18/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/rath-lis-dun-placenames-joyce250.jpg",
+     "caption": "1869 · Joyce, page 250",
+     "license": "Public domain",
+     "author": "P. W. Joyce, The Origin and History of Irish Names of Places (Dublin, 1869)",
+     "source_url": "https://archive.org/details/originhistoryofi00joyc_0/page/n267/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/rath-lis-dun-placenames-joyce252.jpg",
+     "caption": "1869 · Joyce, page 252",
+     "license": "Public domain",
+     "author": "P. W. Joyce, The Origin and History of Irish Names of Places (Dublin, 1869)",
+     "source_url": "https://archive.org/details/originhistoryofi00joyc_0/page/n269/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/rath-lis-dun-placenames-joyce246.jpg",
+     "caption": "1869 · Joyce, page 246",
+     "license": "Public domain",
+     "author": "P. W. Joyce, The Origin and History of Irish Names of Places (Dublin, 1869)",
+     "source_url": "https://archive.org/details/originhistoryofi00joyc_0/page/n263/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/rath-lis-dun-placenames-joyce256.jpg",
+     "caption": "1869 · Joyce, page 256",
+     "license": "Public domain",
+     "author": "P. W. Joyce, The Origin and History of Irish Names of Places (Dublin, 1869)",
+     "source_url": "https://archive.org/details/originhistoryofi00joyc_0/page/n273/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beat 1 (the 1748 book, Louth, Wright, 'Louth forts' not 'Louth's forts' because Plates I…",
+     "url": "https://archive.org/details/b30417995/page/n18/mode/1up"
+    },
+    {
+     "title": "Second source for Wright and Louthiana as a 1748 survey of Louth antiquities",
+     "url": "https://archive.org/details/b30417995"
+    },
+    {
+     "title": "Beat 2 (Spenser, 'Danes' raths', the name as proof). Louthiana p. 8 (n23), Wright quoting Spenser…",
+     "url": "https://archive.org/details/b30417995/page/n23/mode/1up"
+    },
+    {
+     "title": "Second source that ringforts were long labelled Danish, wrongly. Lady Wilde, Ancient Legends, Mys…",
+     "url": "https://www.libraryireland.com/AncientLegendsSuperstitions/Ancient-Races-Ireland-7.php"
+    },
+    {
+     "title": "Beat 3 (rath, lios, dún are Irish words for a fort). Wikipedia, Ringfort (citing Ó Ríordáin and D…",
+     "url": "https://en.wikipedia.org/wiki/Ringfort"
+    },
+    {
+     "title": "Beats 4-5 (Joyce's counts). Joyce (1869) p. 250 (n267)",
+     "url": "https://archive.org/details/originhistoryofi00joyc_0/page/n267/mode/1up"
+    },
+    {
+     "title": "Beat 5 (Dungarvan is a dún name). logainm.ie",
+     "url": "https://www.logainm.ie/en/2432"
+    },
+    {
+     "title": "Beat 6 (thickest where the Danes never settled). Joyce (1869) p. 246 (n263)",
+     "url": "https://archive.org/details/originhistoryofi00joyc_0/page/n263/mode/1up"
+    },
+    {
+     "title": "Second source for beat 6 and the close (ringforts native, early medieval). James W. Boyle, 'Raths…",
+     "url": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/raths-crannogs-and-cashels"
+    },
+    {
+     "title": "Beat 7 (Joyce",
+     "url": "https://archive.org/details/originhistoryofi00joyc_0/page/n273/mode/1up"
+    },
+    {
+     "title": "Second source for beat 7. Heritage Ireland, Dún Dealgan",
+     "url": "https://heritageireland.ie/unguided-sites/dun-dealgan/"
     }
    ],
    "featured": false,
@@ -17852,6 +19285,117 @@
    "booking_url": null
   },
   {
+   "id": "snakes-st-patrick",
+   "title": "Snakes St Patrick",
+   "hook": "Why has Ireland no snakes?",
+   "summary": "Why has Ireland no snakes? A later legend says Saint Patrick drove them into the sea.",
+   "body": "A later legend says Saint Patrick drove them into the sea. Yet Patrick's own writings never claim it.\n\nBefore he came, the Roman writer Solinus noted there were none. The monk Bede agreed. No snake, he wrote, can live there.\n\nLater, the cleric Gerald called the Patrick tale a flattering fiction. The real answer is ice. Glaciers left no home for reptiles.\n\nAs the ice melted, snakes crept back north across Europe. But meltwater cut Ireland off from Britain before they arrived.\n\nOnly one land reptile made it: the common lizard. Patrick had no snakes to banish. The sea got there first.",
+   "series": "Irish Stories",
+   "county": "Down",
+   "region": "North",
+   "category": "History",
+   "lat": 54.3283,
+   "lon": -5.7153,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sediment_in_the_Irish_Sea_(MODIS_2022-03-22).jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sediment_in_the_Irish_Sea_(MODIS_2022-03-22).jpg?width=1280",
+     "caption": "2022 · The Irish Sea, NASA",
+     "license": "Public domain",
+     "author": "MODIS Land Rapid Response Team, NASA GSFC",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Sediment_in_the_Irish_Sea_(MODIS_2022-03-22).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Apostle_of_Ireland_St._Patrick-_born_A.D._372,_died_A.D._464._Serpentes_et_omnia_venenata_animalia_ex_Hibernia_baculo_Jesu_expulit_LCCN90708659.jpg?width=1280",
+     "caption": "1857-72 · St Patrick print",
+     "license": "Public domain",
+     "author": "Currier & Ives, New York, hand-coloured lithograph, between 1857 and 1872",
+     "source_url": "https://commons.wikimedia.org/wiki/File:The_Apostle_of_Ireland_St._Patrick-_born_A.D._372,_died_A.D._464._Serpentes_et_omnia_venenata_animalia_ex_Hibernia_baculo_Jesu_expulit_LCCN90708659.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/snakes-st-patrick-solinus.jpg",
+     "caption": "1895 · Solinus, ed. Mommsen",
+     "license": "Public domain",
+     "author": "Solinus, Collectanea rerum memorabilium, ed. Th. Mommsen (1895), p. 100",
+     "source_url": "https://archive.org/details/collectanearerum00soliuoft/page/n211/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/snakes-st-patrick-bede.jpg",
+     "caption": "1840 · Bede, tr. Giles",
+     "license": "Public domain",
+     "author": "Bede, The Ecclesiastical History of the English Nation, tr. J. A. Giles (1840), Book I ch. 1, p. 8",
+     "source_url": "https://archive.org/details/ecclesiastical00bede/page/n33/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/snakes-st-patrick-gerald.jpg",
+     "caption": "1863 · Giraldus, Topography",
+     "license": "Public domain",
+     "author": "Giraldus Cambrensis (Gerald of Wales), The Topography of Ireland, Dist. I ch. XXIII (Forester numbering), tr. Forester (1863), p. 48",
+     "source_url": "https://archive.org/details/historicalworkso00gira/page/n71/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Last_British-Irish_Ice_Sheet_maximum_extent_(BRITICE-CHRONO),_no_text.png?width=1280",
+     "caption": "2026 · Last ice sheet map",
+     "license": "CC BY 4.0",
+     "author": "Tim Daw · from BRITICE-CHRONO data (Clark et al. 2022)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Last_British-Irish_Ice_Sheet_maximum_extent_(BRITICE-CHRONO),_no_text.png"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Britain_and_Ireland_(MODIS_2025-04-08).jpg?width=1280",
+     "caption": "2025 · Ireland and Britain",
+     "license": "Public domain",
+     "author": "MODIS Land Rapid Response Team, NASA GSFC",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Great_Britain_and_Ireland_(MODIS_2025-04-08).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_life-history_of_British_lizards_-_and_their_local_distribution_in_the_British_Isles_(1903)_(14759969756).jpg?width=1280",
+     "caption": "1903 · Common lizard",
+     "license": "Public domain",
+     "author": "Gerald R. Leighton, The Life-History of British Lizards (1903), plate facing p. 52",
+     "source_url": "https://commons.wikimedia.org/wiki/File:The_life-history_of_British_lizards_-_and_their_local_distribution_in_the_British_Isles_(1903)_(14759969756).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and thread. National Geographic (St Patrick's Day article, 15 March 2014, URL slug 140315-sa…",
+     "url": "https://www.nationalgeographic.com/animals/article/140315-saint-patricks-day-2014-snakes-ireland-nation"
+    },
+    {
+     "title": "Beat 1, the legend, framed as 'a later legend says'. Jocelin of Furness, Life of St Patrick, ch.…",
+     "url": "https://archive.org/details/TheLifeAndActsOfStPatrick"
+    },
+    {
+     "title": "Beat 2. JSTOR Daily (Terry O'Hagan, 'The Real St. Patrick', 17 March 2015)",
+     "url": "https://www.confessio.ie/etexts/confessio_english"
+    },
+    {
+     "title": "Beat 3, Solinus. Solinus, Collectanea rerum memorabilium 22.3, ed. Mommsen (1895), p. 100",
+     "url": "https://celt.ucc.ie/published/T100076/text028.html"
+    },
+    {
+     "title": "Beat 4, Bede. Bede, Ecclesiastical History, Book I ch. 1, tr. Giles (1840), p. 8",
+     "url": "https://archive.org/details/ecclesiastical00bede/page/n33/mode/1up"
+    },
+    {
+     "title": "Beat 5, Gerald. Giraldus Cambrensis, Topography of Ireland, Distinction I, ch. XXIII in Forester'…",
+     "url": "https://archive.org/details/historicalworkso00gira/page/n71/mode/1up"
+    },
+    {
+     "title": "Beats 7 and 8. National Geographic (2014)",
+     "url": "https://www.irishtimes.com/news/environment/another-life-st-patrick-and-the-puzzle-of-ireland-s-snakes-1.1725685"
+    },
+    {
+     "title": "Beat 9, lizard. National Museum of Ireland, specimen page 'Three Young Lizards from Cappagh, Co W…",
+     "url": "https://museum.ie/en-IE/Collections-Research/Collection/Documentation-Discoveries/Artefact/Three-Young-Lizards-from-Cappagh,-Co-Waterford/15aed62f-992a-45f5-9a8f-d861806d4120"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "spike-island-cork",
    "title": "Spike Island, Cork",
    "hook": "A Cork fort took one prisoner's name.",
@@ -18617,6 +20161,113 @@
    "booking_url": null
   },
   {
+   "id": "tayleur-lambay-1854",
+   "title": "Tayleur Lambay 1854",
+   "hook": "How did a brand-new ship hit Lambay Island?",
+   "summary": "How did a brand-new ship hit Lambay Island? The Tayleur was an iron clipper. In January 1854, she left on her maiden voyage.",
+   "body": "The Tayleur was an iron clipper. In January 1854, she left on her maiden voyage. On an iron ship, the iron itself can pull a compass off true.\n\nTwo days out, in thick haze, her compasses disagreed. The captain could not tell which was right. Near midday, a lookout cried breakers.\n\nTwenty minutes later, she struck Lambay. Some reached the rocks on a spar and a rope.\n\nAbout 370 people died. Only three women survived, the papers said. The inquest blamed the owners. The brand-new ship had sailed without her compasses properly adjusted.",
+   "series": "Irish Stories",
+   "county": "Dublin",
+   "region": "Dublin",
+   "category": "History",
+   "lat": 53.4917,
+   "lon": -6.0167,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lambay_Island,_Co._Dublin.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/tayleur-lambay-1854-wreck.jpg",
+     "caption": "1854 · Wreck of the Tayleur",
+     "license": "Public domain",
+     "author": "Illustrated London News staff, after a correspondent",
+     "source_url": "https://archive.org/details/sim_illustrated-london-news_1854-01-28_24_665/page/n18/"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/tayleur-lambay-1854-clipper.jpg",
+     "caption": "1853 · The new Tayleur",
+     "license": "Public domain",
+     "author": "Illustrated London News staff",
+     "source_url": "https://archive.org/details/sim_illustrated-london-news_1853-11-26_23_655/page/n16/"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/tayleur-lambay-1854-iron.jpg",
+     "caption": "1853 · ILN on her iron hull",
+     "license": "Public domain",
+     "author": "Illustrated London News",
+     "source_url": "https://archive.org/details/sim_illustrated-london-news_1853-11-26_23_655/page/n16/"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/tayleur-lambay-1854-report.jpg",
+     "caption": "1854 · ILN wreck report",
+     "license": "Public domain",
+     "author": "Illustrated London News",
+     "source_url": "https://archive.org/details/sim_illustrated-london-news_1854-01-28_24_665/page/n18/"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lambay_Island,_Co._Dublin.jpg?width=1280",
+     "caption": "2007 · Lambay Island, Dublin",
+     "license": "CC BY 2.0",
+     "author": "Михал Орела (Mihal Orela), Flickr",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Lambay_Island,_Co._Dublin.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/tayleur-lambay-1854-rocks.jpg",
+     "caption": "1854 · Wreck of the Tayleur",
+     "license": "Public domain",
+     "author": "Illustrated London News staff, after a correspondent",
+     "source_url": "https://archive.org/details/sim_illustrated-london-news_1854-01-28_24_665/page/n18/"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/tayleur-lambay-1854-mainland.jpg",
+     "caption": "1854 · Wreck seen from shore",
+     "license": "Public domain",
+     "author": "Illustrated London News staff, after a correspondent",
+     "source_url": "https://archive.org/details/sim_illustrated-london-news_1854-01-28_24_665/page/n18/"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/tayleur-lambay-1854-clipper-close.jpg",
+     "caption": "1853 · The new Tayleur",
+     "license": "Public domain",
+     "author": "Illustrated London News staff",
+     "source_url": "https://archive.org/details/sim_illustrated-london-news_1853-11-26_23_655/page/n16/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and close, a brand-new ship ran onto Lambay. Illustrated London News, 28 Jan 1854, p. 83 (IA…",
+     "url": "https://archive.org/details/sim_illustrated-london-news_1854-01-28_24_665/page/n18/"
+    },
+    {
+     "title": "Beat 1, iron clipper, January 1854, maiden voyage. ILN, 26 Nov 1853, p. 453",
+     "url": "https://www.liverpool.ac.uk/~cmi/books/emigrant/tayleur.html"
+    },
+    {
+     "title": "Beat 2, iron pulls a compass off true; and (for the close) the compasses were swung before the ca…",
+     "url": "https://old-merseytimes.co.uk/tayleursnippets.html"
+    },
+    {
+     "title": "Beat 3, two days out, thick haze, compasses disagreed, captain could not tell which was right. ILN 28 Jan 1854",
+     "url": "https://www.djo.org.uk/household-narrative-of-current-events/year-1854/page-42.html"
+    },
+    {
+     "title": "Beat 6, spar and rope. ILN 28 Jan 1854",
+     "url": "https://en.wikipedia.org/wiki/RMS_Tayleur"
+    },
+    {
+     "title": "Beat 7, about 370 died; three women survived (attributed",
+     "url": "https://www.irishtimes.com/opinion/an-irishman-s-diary-1.1131545"
+    },
+    {
+     "title": "Close, the answer",
+     "url": "https://www.djo.org.uk/household-narrative-of-current-events/year-1854/page-43.html"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "temple-bar",
    "title": "Temple Bar",
    "hook": "Temple Bar was almost a bus station.",
@@ -18864,6 +20515,77 @@
     {
      "title": "Scott Polar Research Institute, biography of Thomas Crean",
      "url": "https://www.thejournal.ie/south-pole-inn-annascul-3963061-Apr2018/"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "tom-kiely-1904",
+   "title": "Tom Kiely 1904",
+   "hook": "His rivals had clubs. Kiely had a country.",
+   "summary": "His rivals had clubs. Kiely had a country. Tom Kiely of Ballyneale, Tipperary, was Irish champion in hammer and weight.",
+   "body": "Tom Kiely of Ballyneale, Tipperary, was Irish champion in hammer and weight. Tradition says he refused a British offer and paid his own way to the Olympics.\n\nYet a historian found his ship's list says a friend paid. In America, clubs offered him money to join. Olympedia says he declined.\n\nOn the fourth of July 1904, the all-around packed ten events into one rainy day. His throws pulled him ahead, and he won with 6036 points.\n\nOlympic records list him under Great Britain. Ireland was not yet independent. But the champions' roll gave him no club. It printed Ireland.",
+   "series": "Irish Stories",
+   "county": "Tipperary",
+   "region": "South",
+   "category": "History",
+   "lat": 52.3748,
+   "lon": -7.4676,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Louis_1904-The_Olympic_stadium.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/tom-kiely-1904-roll.jpg",
+     "caption": "1908 · All-around champions",
+     "license": "Public domain",
+     "author": "Spalding's Official Athletic Almanac 1908, ed. J. E. Sullivan",
+     "source_url": "https://archive.org/details/spaldingsofficia05sull/page/n70/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/tom-kiely-1904-gaa.jpg",
+     "caption": "1904 · Championships of Ireland",
+     "license": "Public domain",
+     "author": "Spalding's Official Athletic Almanac 1904, ed. J. E. Sullivan",
+     "source_url": "https://archive.org/details/spaldingsofficia02sull/page/n172/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/tom-kiely-1904-kiely.jpg",
+     "caption": "1916 · Tom Kiely",
+     "license": "Public domain",
+     "author": "James S. Mitchel, How to Become a Weight Thrower (Spalding, 1916)",
+     "source_url": "https://archive.org/details/howtobecomeweigh00mitc/page/n52/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Louis_1904-The_Olympic_stadium.jpg?width=1280",
+     "caption": "1904 · Olympic field, St Louis",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Louis_1904-The_Olympic_stadium.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and close, primary source",
+     "url": "https://archive.org/details/spaldingsofficia05sull/page/n70/mode/1up"
+    },
+    {
+     "title": "Beat 1. Olympedia, Tom Kiely",
+     "url": "https://www.olympedia.org/athletes/69218"
+    },
+    {
+     "title": "Beat 3, the counter-evidence. GAA.ie, 'Tom Kiely triumphed 120 years ago in St Louis', Dr Tom Hun…",
+     "url": "https://www.gaa.ie/article/tom-kiely-triumphed-120-years-ago-in-st-louis"
+    },
+    {
+     "title": "Beat 5. Olympedia, Athletics 1904 All-Around Championship, Men (results 56152)",
+     "url": "https://www.olympedia.org/results/56152"
+    },
+    {
+     "title": "Beat 7. Wikipedia, Tom Kiely",
+     "url": "https://en.wikipedia.org/wiki/Tom_Kiely"
     }
    ],
    "featured": false,
@@ -19779,6 +21501,95 @@
    "booking_url": null
   },
   {
+   "id": "wellington-monument",
+   "title": "Wellington Monument",
+   "hook": "Dublin's great obelisk never got its horse.",
+   "summary": "Dublin's great obelisk never got its horse. Its first stone went down in the Phoenix Park in 1817, for Wellington.",
+   "body": "Its first stone went down in the Phoenix Park in 1817, for Wellington. The design put him out front, on horseback, between two lions.\n\nBut the granite swallowed nearly all the twenty thousand pounds. So the obelisk rose beside an empty pedestal.\n\nA Dublin journal said the horseman would come after the Duke's death. He died, and still the money would not stretch to a horse.\n\nBronze came at last in 1861: three sculpted panels and a plaque. Its metal, many accounts say, came from Waterloo cannon. The plaque says only cannon taken in battle. The Duke got the cannon. Never the horse.",
+   "series": "Irish Stories",
+   "county": "Dublin",
+   "region": "Dublin",
+   "category": "History",
+   "lat": 53.349,
+   "lon": -6.3031,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meyers_Universum_Band_04_21.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/wellington-monument-dpj.jpg",
+     "caption": "1835 · Dublin Penny Journal",
+     "license": "Public domain",
+     "author": "The Dublin Penny Journal, vol. III, no. 154, 13 June 1835, p. 393",
+     "source_url": "https://archive.org/details/jstor-30003252/page/n1/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meyers_Universum_Band_04_21.jpg?width=1280",
+     "caption": "1837 · Meyer's Universum",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:Meyers_Universum_Band_04_21.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Thomas_Lawrence_-_Arthur_Wellesley,_1st_Duke_of_Wellington_-_WM.1567-1948_-_Apsley_House.jpg?width=1280",
+     "caption": "c. 1815 · Duke of Wellington",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:Sir_Thomas_Lawrence_-_Arthur_Wellesley,_1st_Duke_of_Wellington_-_WM.1567-1948_-_Apsley_House.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_the_Duke_of_Wellington,_1844.jpg?width=1280",
+     "caption": "1844 · Duke of Wellington",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_the_Duke_of_Wellington,_1844.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellington_Monument_-_DPLA_-_65f94cdbec4a5255ccd79a8b35155c1b.jpg?width=1280",
+     "caption": "1913 · Wellington Testimonial",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:Wellington_Monument_-_DPLA_-_65f94cdbec4a5255ccd79a8b35155c1b.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wellington_Monument_(11286553343).jpg?width=1280",
+     "caption": "2013 · The pedestal today",
+     "license": "CC BY 2.0",
+     "author": "Miguel Mendez (Flickr, 7 Dec 2013)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Wellington_Monument_(11286553343).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Thread question/answer. Q",
+     "url": "https://buildingsofireland.ie/buildings-search/building/50060116/wellington-monument-chapelizod-dublin-city"
+    },
+    {
+     "title": "Beat 1. NIAH Building of the Month",
+     "url": "https://www.buildingsofireland.ie/building-of-the-month/wellington-testimonial-phoenix-park-st-james-td-dublin/"
+    },
+    {
+     "title": "Beat 4. NIAH BOTM",
+     "url": "https://archive.org/details/jstor-30003252/page/n1/mode/1up"
+    },
+    {
+     "title": "Beat 6 (solemn). NIAH BOTM",
+     "url": "https://www.irishtimes.com/opinion/glory-and-folly-an-irishman-s-diary-on-the-wellington-monument-1.3117105"
+    },
+    {
+     "title": "Beat 8, contested and attributed. 'Many accounts say' Waterloo",
+     "url": "https://libraryireland.com/irishartists/sir-thomas-farrell.php"
+    },
+    {
+     "title": "Close. Pays off 'horse' from the hook. 'The Duke got the cannon",
+     "url": "https://victorianweb.org/victorian/art/architecture/smirke/1.html"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "william-rowan-hamilton",
    "title": "William Rowan Hamilton's bridge",
    "hook": "He cut his answer into a Dublin bridge.",
@@ -19865,6 +21676,92 @@
     {
      "title": "Close. NIAH 50060126, Broome Bridge",
      "url": "https://www.buildingsofireland.ie/buildings-search/building/50060126/broome-bridge-royal-canal-broombridge-road-ballyboggan-south-dublin-7-dublin-city"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "wren-boys",
+   "title": "Wren Boys",
+   "hook": "Why did boys hunt the king of birds?",
+   "summary": "Why did boys hunt the king of birds? In Cork, travel writers watched boys search the hedges for a wren.",
+   "body": "In Cork, travel writers watched boys search the hedges for a wren. On St Stephen's Day, 26 December, they paraded the wrens on a holly bush.\n\nDoor to door they sang: the wren, the wren, the king of all birds. Why hunt a king? Locals told the writers an old tradition.\n\nLong ago, it went, an Irish army crept up on sleeping Danish enemies. A wren landed on a drum and woke their sentries just in time.\n\nSo the little bird was named a traitor, fair game wherever found. The king of birds, the old story says, had woken the wrong army.",
+   "series": "Irish Stories",
+   "county": "Cork",
+   "region": "South",
+   "category": "History",
+   "lat": 51.8985,
+   "lon": -8.4756,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://dublinevents-75714.web.app/img/archive/wren-boys-wren.jpg",
+   "gallery": [
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/wren-boys-wren.jpg",
+     "caption": "1847 · The Wren, Bewick",
+     "license": "Public domain",
+     "author": "Thomas Bewick, wood engraving 'The Wren', History of British Birds vol. 1 (1847 ed.), p. 171",
+     "source_url": "https://archive.org/details/b29333131_0001/page/n216/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/wren-boys-cork.jpg",
+     "caption": "1846 · Hall's Ireland, Cork",
+     "license": "Public domain",
+     "author": "Mr and Mrs S. C. Hall, Ireland: its scenery, character, &c., vol. 1 (1846 printing), p. 23, 'Cork', with the wren boys' tune noted by…",
+     "source_url": "https://archive.org/details/b22012709_0001/page/n54/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/wren-boys-procession.jpg",
+     "caption": "1846 · The Wren Boys, Cork",
+     "license": "Public domain",
+     "author": "Daniel Maclise (drawing) and Ebenezer Landells (wood engraving), 'The Wren Boys', in Hall, Ireland vol. 1 (1846 printing), p. 24",
+     "source_url": "https://archive.org/details/b22012709_0001/page/n55/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/wren-boys-song.jpg",
+     "caption": "1846 · The wren boys' song",
+     "license": "Public domain",
+     "author": "Mr and Mrs S. C. Hall, Ireland vol. 1 (1846 printing), p. 24, the wren boys' song as printed",
+     "source_url": "https://archive.org/details/b22012709_0001/page/n55/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/wren-boys-legend.jpg",
+     "caption": "1846 · The wren and the drum",
+     "license": "Public domain",
+     "author": "Mr and Mrs S. C. Hall, Ireland vol. 1 (1846 printing), p. 25, the legends of the wren",
+     "source_url": "https://archive.org/details/b22012709_0001/page/n56/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beat 3 ('king of all birds'). Hall, Ireland vol. 1, p. 24, the song as printed",
+     "url": "https://archive.org/details/b22012709_0001/page/n55/mode/1up"
+    },
+    {
+     "title": "Hook, second source. Wikipedia, Wren Day",
+     "url": "https://en.wikipedia.org/wiki/Wren_Day"
+    },
+    {
+     "title": "Beat 1. Hall, Ireland vol. 1, p. 23 (running head 'CORK.')",
+     "url": "https://archive.org/details/b22012709_0001/page/n54/mode/1up"
+    },
+    {
+     "title": "Beat 1, second source. Viney, Irish Times, 21 Dec 2013",
+     "url": "https://www.irishtimes.com/news/environment/another-life-wren-boys-herald-tales-of-the-tiny-king-of-birds-1.1631979"
+    },
+    {
+     "title": "Beat 4. Hall p. 25",
+     "url": "https://archive.org/details/b22012709_0001/page/n56/mode/1up"
+    },
+    {
+     "title": "Beat 5-6, second source (web). Smithsonian Magazine",
+     "url": "https://www.smithsonianmag.com/smart-news/the-irish-used-to-celebrate-the-day-after-christmas-by-killing-wrens-172713515/"
+    },
+    {
+     "title": "Beat 7. Hall p. 25",
+     "url": "https://www.rte.ie/brainstorm/2025/1221/1185007-wren-st-stephens-day-ireland-folklore-traditions-bad-luck"
     }
    ],
    "featured": false,
