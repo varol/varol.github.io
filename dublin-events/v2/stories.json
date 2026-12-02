@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T16:38:24.913115+00:00",
- "count": 236,
+ "generated_at": "2026-12-01T13:27:48.495427+00:00",
+ "count": 246,
  "stories": [
   {
    "id": "abbey-theatre",
@@ -861,6 +861,72 @@
     {
      "title": "Caption engagement line ('Which Bally or Kil is yours?') makes no factual claim.",
      "url": "https://archive.org/details/originhistoryofi00joyc_0"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "ballycotton-lifeboat-1936",
+   "title": "Ballycotton Lifeboat 1936",
+   "hook": "Eight men had one second to jump.",
+   "summary": "Eight men had one second to jump. A hurricane hit Ballycotton, east Cork, in February 1936.",
+   "body": "A hurricane hit Ballycotton, east Cork, in February 1936. Then word came: the Daunt Rock lightship was adrift, eight aboard.\n\nCoxswain Patrick Sliney took the lifeboat Mary Stanford out without orders. The lightship's crew would not leave her. The tow lines parted.\n\nSo the lifeboat stood by for three days, calling at Cobh for fuel. On the third night, the lightship was 60 yards from the rock.\n\nSix times Sliney raced alongside, pausing one second. Six men jumped. His crew seized the last two.\n\nAll eight lived. Sliney won the RNLI's gold medal. Sixty-three hours of storm came down to those seconds.",
+   "series": "Irish Stories",
+   "county": "Cork",
+   "region": "South",
+   "category": "History",
+   "lat": 51.8269,
+   "lon": -8.0031,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Admiralty_Chart_No_1765_Ireland_south_coast_Cork_Harbour_and_approaches,_Published_1891.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Admiralty_Chart_No_1765_Ireland_south_coast_Cork_Harbour_and_approaches,_Published_1891.jpg?width=1280",
+     "caption": "1891 · Cork Harbour chart",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_1765_Ireland_south_coast_Cork_Harbour_and_approaches,_Published_1891.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ballycotton_Lighthouse_Aerial_View.jpg?width=1280",
+     "caption": "2025 · Ballycotton Island",
+     "license": "CC0",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:Ballycotton_Lighthouse_Aerial_View.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ballycotton.jpg?width=1280",
+     "caption": "2025 · Ballycotton harbour",
+     "license": "CC BY 4.0",
+     "author": "Gsher1 · Wikimedia Commons",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Ballycotton.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Roches_Point_Lighthouse_(14795673452).jpg?width=1280",
+     "caption": "2014 · Roches Point, Cork",
+     "license": "CC BY 2.0",
+     "author": "Rennett Stowe · Flickr via Wikimedia Commons",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Roches_Point_Lighthouse_(14795673452).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Be_unique.jpg?width=1280",
+     "caption": "2025 · Cobh, Co. Cork",
+     "license": "CC BY 4.0",
+     "author": "Rob Oo · Flickr via Wikimedia Commons",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Be_unique.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook. Primary source",
+     "url": "https://lifeboatmagazinearchive.rnli.org/volume/30/326/a-gold-medal-service-at-ballycotton"
+    },
+    {
+     "title": "Beat 2. The Life-boat 1936",
+     "url": "https://rnli.org/magazine/magazine-featured-list/2016/february/danger-at-daunt-rock"
     }
    ],
    "featured": false,
@@ -2621,6 +2687,122 @@
     {
      "title": "Caption engagement line 'Tag an O'Brien.' TCD exhibition, world page",
      "url": "https://www.tcd.ie/library/exhibitions/boru/world.php"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "brogue-word",
+   "title": "Brogue Word",
+   "hook": "Is the Irish brogue named after a shoe?",
+   "summary": "Is the Irish brogue named after a shoe? On Aran in Galway, Synge wore rawhide shoes, hair outside.",
+   "body": "On Aran in Galway, Synge wore rawhide shoes, hair outside. In Irish, a shoe is a bróg. English borrowed the word for rough hide shoes.\n\nTradition says the holes punched in brogues first let bog water out. The word also named an accent. Oxford's dictionary cites a London paper of 1705.\n\nThe dictionary passes on a guess: the speech of those who wear brogues. But it adds: of this there is no evidence.\n\nFather Dinneen heard another word: barróg, a grip, a stiff way of speaking. Shoe or grip, nobody has proved it. In Irish, a bróg is still a shoe.",
+   "series": "Irish Stories",
+   "county": "Galway",
+   "region": "West Coast",
+   "category": "History",
+   "lat": 53.2707,
+   "lon": -9.0568,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Derby_of_box_calf_leather_with_brogues.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Derby_of_box_calf_leather_with_brogues.jpg?width=1280",
+     "caption": "2019 · Brogue, punched holes",
+     "license": "CC0",
+     "author": "Wikipedia-ce, 'A Derby of box calf leather with brogues' (2019), via Wikimedia Commons",
+     "source_url": "https://commons.wikimedia.org/wiki/File:A_Derby_of_box_calf_leather_with_brogues.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/brogue-word-synge.jpg",
+     "caption": "1911 · Synge, The Aran Islands",
+     "license": "Public domain",
+     "author": "J. M. Synge, The Aran Islands (library ed., 1911), p. 28",
+     "source_url": "https://archive.org/details/aranislands12syng/page/n37/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/brogue-word-nedshoe.jpg",
+     "caption": "1888 · Brogue, the shoe",
+     "license": "Public domain",
+     "author": "James A. H. Murray (ed.), A New English Dictionary on Historical Principles, vol. I (Oxford, 1888), p. 1121",
+     "source_url": "https://archive.org/details/oed01arch/page/n1144/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/brogue-word-nedproof.jpg",
+     "caption": "1888 · Brogue, the accent",
+     "license": "Public domain",
+     "author": "James A. H. Murray (ed.), A New English Dictionary on Historical Principles, vol. I (Oxford, 1888), p. 1121",
+     "source_url": "https://archive.org/details/oed01arch/page/n1144/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/brogue-word-nedguess.jpg",
+     "caption": "1888 · Brogue: deriv. unknown",
+     "license": "Public domain",
+     "author": "James A. H. Murray (ed.), A New English Dictionary on Historical Principles, vol. I (Oxford, 1888), p. 1121",
+     "source_url": "https://archive.org/details/oed01arch/page/n1144/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/brogue-word-barrog.jpg",
+     "caption": "1904 · Dinneen: barróg, a grip",
+     "license": "Public domain",
+     "author": "Patrick S. Dinneen, Foclóir Gaedhilge agus Béarla (1904), p. 56",
+     "source_url": "https://archive.org/details/folclirgaedhil00dinnuoft/page/n75/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/brogue-word-dinneen.jpg",
+     "caption": "1904 · Dinneen: bróg, a shoe",
+     "license": "Public domain",
+     "author": "Patrick S. Dinneen, Foclóir Gaedhilge agus Béarla (1904), p. 89",
+     "source_url": "https://archive.org/details/folclirgaedhil00dinnuoft/page/n108/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beat 2, bróg = shoe. Dinneen, Foclóir Gaedhilge agus Béarla (1904), p. 89, checked on the scan",
+     "url": "https://archive.org/details/folclirgaedhil00dinnuoft/page/n108/mode/1up"
+    },
+    {
+     "title": "Beat 2, second source. teanglann.ie (Ó Dónaill)",
+     "url": "https://www.teanglann.ie/en/fgb/bróg"
+    },
+    {
+     "title": "Beat 2, 'English borrowed the word for rough hide shoes'. New English Dictionary (1888), p. 1121, Brogue sb.2",
+     "url": "https://archive.org/details/oed01arch/page/n1144/mode/1up"
+    },
+    {
+     "title": "Beat 1, Aran (place named in the first beat after the hook). J. M. Synge, The Aran Islands (libra…",
+     "url": "https://archive.org/details/aranislands12syng/page/n37/mode/1up"
+    },
+    {
+     "title": "Beat 1, second source for rawhide shoes on Aran. Æ. J. G. Mackay, 'Notes on a pair of Pampooties,…",
+     "url": "https://journals.socantscot.org/index.php/psas/article/view/6548"
+    },
+    {
+     "title": "Beat 3, the holes ('Tradition says the first holes let bog water out'), framed as tradition. Wiki…",
+     "url": "https://en.wikipedia.org/wiki/Brogue_shoe"
+    },
+    {
+     "title": "Beat 3, second source. Gentleman's Gazette",
+     "url": "https://www.gentlemansgazette.com/brogues-shoe-guide-men/"
+    },
+    {
+     "title": "Beat 4, second source for the date. Dictionary.com, brogue (accent)",
+     "url": "https://www.dictionary.com/browse/brogue"
+    },
+    {
+     "title": "Beat 7, Dinneen and barróg. Dinneen (1904), p. 56, checked on the scan",
+     "url": "https://archive.org/details/folclirgaedhil00dinnuoft/page/n75/mode/1up"
+    },
+    {
+     "title": "Beat 7, second source and the counter-view. Merriam-Webster, brogue (accent), quoted on Language…",
+     "url": "https://historyireland.com/from-the-files-of-the-dib-our-great-comic-lexicographer/"
+    },
+    {
+     "title": "Close. 'Shoe or grip, nobody has proved it",
+     "url": "https://languagelog.ldc.upenn.edu/nll/?p=44956"
     }
    ],
    "featured": false,
@@ -5364,6 +5546,110 @@
    "booking_url": null
   },
   {
+   "id": "derrynane-house",
+   "title": "Derrynane House",
+   "hook": "Derrynane's harbour was hidden from the sea.",
+   "summary": "Derrynane's harbour was hidden from the sea. A family history calls it a blind harbour, near Caherdaniel in Kerry.",
+   "body": "A family history calls it a blind harbour, near Caherdaniel in Kerry. From there, Maurice O'Connell smuggled butter and hides to his agent in France.\n\nHis letter of 1754 asks for the proceeds in 'Teas, half Green and half Bohea'. Maurice even refused a tax on beaver hats, and wore a hunting cap instead.\n\nThey called him Hunting Cap, and the trade helped make him rich. But he had no children, so he raised his nephew Daniel at Derrynane.\n\nHunting Cap died in 1825, aged ninety-seven, and left Derrynane to Daniel. Four years on, supporters called the hidden harbour's heir the Liberator.",
+   "series": "Irish Stories",
+   "county": "Kerry",
+   "region": "South",
+   "category": "History",
+   "lat": 51.7636,
+   "lon": -10.1289,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Darrynane_Harbour,_Ring_of_Kerry_(506576)_(27488018693).jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Darrynane_Harbour,_Ring_of_Kerry_(506576)_(27488018693).jpg?width=1280",
+     "caption": "2015 · Derrynane Harbour",
+     "license": "CC BY 2.0",
+     "author": "Robert Linsdell",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Darrynane_Harbour,_Ring_of_Kerry_(506576)_(27488018693).jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/derrynane-house-blind.jpg",
+     "caption": "1892 · Family history, p. 45",
+     "license": "Public domain",
+     "author": "Mrs M. J. O'Connell, The Last Colonel of the Irish Brigade, vol. 1 (1892)",
+     "source_url": "https://archive.org/details/lastcolonelofiri01oconuoft/page/n70/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/derrynane-house-letter.jpg",
+     "caption": "1892 · Letter of 1754, printed",
+     "license": "Public domain",
+     "author": "Mrs M. J. O'Connell, The Last Colonel of the Irish Brigade, vol. 1 (1892)",
+     "source_url": "https://archive.org/details/lastcolonelofiri01oconuoft/page/n71/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/derrynane-house-cap.jpg",
+     "caption": "1892 · Family history, p. 157",
+     "license": "Public domain",
+     "author": "Mrs M. J. O'Connell, The Last Colonel of the Irish Brigade, vol. 1 (1892)",
+     "source_url": "https://archive.org/details/lastcolonelofiri01oconuoft/page/n182/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Darrynane_Abbey_LCCN2004667207.jpg?width=1280",
+     "caption": "1873 · Darrynane Abbey, Kerry",
+     "license": "Public domain",
+     "author": "E. R. Howe after John Fogerty (drawing given to O'Connell in 1831)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Darrynane_Abbey_LCCN2004667207.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Darrynane_Abbey_-_Ireland_the_Home_of_O%27Connell._LCCN91791063.jpg?width=1280",
+     "caption": "1869 · Darrynane Abbey, Kerry",
+     "license": "Public domain",
+     "author": "Currier & Ives, New York, 1869 · Library of Congress",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Darrynane_Abbey_-_Ireland_the_Home_of_O%27Connell._LCCN91791063.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel_O%27Connell._The_champion_of_liberty_LCCN2004669610.jpg?width=1280",
+     "caption": "1847 · Daniel O'Connell",
+     "license": "Public domain",
+     "author": "Alfred M. Hoffy, lithograph, Philadelphia, September 1847 · Library of Congress",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Daniel_O%27Connell._The_champion_of_liberty_LCCN2004669610.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook, hidden harbour. Mrs Morgan J. O'Connell, The Last Colonel of the Irish Brigade, vol. 1 (189…",
+     "url": "https://archive.org/details/lastcolonelofiri01oconuoft/page/n70/mode/1up"
+    },
+    {
+     "title": "Hook, second source. Igoe, The Irish Story",
+     "url": "https://www.theirishstory.com/2013/02/03/daniel-oconnells-childhood/"
+    },
+    {
+     "title": "Beat 1, place and attribution. Last Colonel p. 45 (as above)",
+     "url": "https://heritageireland.ie/places-to-visit/derrynane-house/"
+    },
+    {
+     "title": "Beat 2, smuggling, butter and hides, agent in France. Dictionary of Irish Biography (C. J. Woods,…",
+     "url": "https://web.archive.org/web/20240523181001/https://www.dib.ie/biography/oconnell-maurice-hunting-cap-a6568"
+    },
+    {
+     "title": "Beat 3, the 1754 letter (Maurice's own words). Last Colonel p. 46, Maurice O'Connell to McCrohan,…",
+     "url": "https://archive.org/details/lastcolonelofiri01oconuoft/page/n71/mode/1up"
+    },
+    {
+     "title": "Beat 4, the hat tax. DIB (Woods)",
+     "url": "https://archive.org/details/lastcolonelofiri01oconuoft/page/n182/mode/1up"
+    },
+    {
+     "title": "Beat 5, nickname and fortune. Last Colonel p. 157",
+     "url": "https://web.archive.org/web/20240606130058/https://www.dib.ie/biography/oconnell-daniel-a6555"
+    },
+    {
+     "title": "Beat 7, death and inheritance. DIB (Woods)",
+     "url": "https://historyireland.com/?p=9205"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "diarmuid-grainne-dolmens",
    "title": "Diarmuid & Gráinne's beds",
    "hook": "Many Irish stone tombs are called lovers' beds.",
@@ -5632,6 +5918,103 @@
     {
      "title": "The handover of Dublin Castle occurred on 16 January 1922, when the British administration handed…",
      "url": "https://en.wikipedia.org/wiki/Provisional_Government_of_Ireland_(1922)"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "dublin-exhibition-1853",
+   "title": "Dublin Exhibition 1853",
+   "hook": "Why does this statue say only Dargan?",
+   "summary": "Why does this statue say only Dargan? William Dargan, builder of Dublin's first railway, was rich.",
+   "body": "William Dargan, builder of Dublin's first railway, was rich. In 1853, he built Dublin an exhibition hall, at his own risk.\n\nIt rose on Leinster Lawn. Over a million came. That August, Queen Victoria called at his house, Mount Anville.\n\nHer journal says she wished to make him a baronet. He declined. The show cost him thousands. In thanks, admirers raised a fund for a gallery.\n\nThey wanted it called the Dargan Institute, but settled for a statue. It opened in 1864 as the National Gallery, with Dargan in bronze outside. He refused the title. On his statue, he is simply Dargan.",
+   "series": "Irish Stories",
+   "county": "Dublin",
+   "region": "Dublin",
+   "category": "History",
+   "lat": 53.3403,
+   "lon": -6.2519,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Industrial_Exhibition,_Dublin,_1853_LCCN2003671667.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Industrial_Exhibition,_Dublin,_1853_LCCN2003671667.jpg?width=1280",
+     "caption": "1853 · Dublin Exhibition",
+     "license": "Public domain",
+     "author": "Marlow Brothers, lithograph printed and published in the Exhibition, 1853 · Library of Congress, Popular Graphic Arts (LCCN 2003671667)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Great_Industrial_Exhibition,_Dublin,_1853_LCCN2003671667.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/dublin-exhibition-1853-catalogue.jpg",
+     "caption": "1853 · Official Catalogue",
+     "license": "Public domain",
+     "author": "Official Catalogue of the Great Industrial Exhibition (in connection with the Royal Dublin Society), 1853, 3rd edition, title page",
+     "source_url": "https://archive.org/details/officialcatalogu00exhi/page/n6/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/dublin-exhibition-1853-villa.jpg",
+     "caption": "1853 · Mount Anville, Dublin",
+     "license": "Public domain",
+     "author": "Illustrated London News, 10 September 1853, p. 205 (unsigned wood engraving)",
+     "source_url": "https://archive.org/details/sim_illustrated-london-news_1853-09-10_23_643/page/n4/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Exposition_industrielle_Dublin_1853.jpg?width=1280",
+     "caption": "1853 · Inside the hall",
+     "license": "Public domain",
+     "author": "Edward King-Tenison (1805-1878), salted paper print, 1853 · National Gallery of Art, Washington",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Exposition_industrielle_Dublin_1853.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/dublin-exhibition-1853-opening.jpg",
+     "caption": "1864 · National Gallery opening",
+     "license": "Public domain",
+     "author": "Illustrated London News, 13 February 1864, p. 145, 'His Excellency the Earl of Carlisle opening the National Gallery of Ireland' (unsigned…",
+     "source_url": "https://archive.org/details/sim_illustrated-london-news_1864-02-13_44_1245/page/n4/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/26._Thomas_Farrell_-_statue_of_William_Dargan_(1864).jpg?width=1280",
+     "caption": "2023 · Dargan statue, Dublin",
+     "license": "CC BY 4.0",
+     "author": "FromMorningToMidnight",
+     "source_url": "https://commons.wikimedia.org/wiki/File:26._Thomas_Farrell_-_statue_of_William_Dargan_(1864).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Thread. Question opened by the hook",
+     "url": "https://web.archive.org/web/20240226204659/https://www.dib.ie/biography/dargan-william-a2407"
+    },
+    {
+     "title": "Beat 1. DIB",
+     "url": "https://archive.org/details/sim_illustrated-london-news_1853-05-14_22_622"
+    },
+    {
+     "title": "Beat 2 ('In 1853, he built Dublin an exhibition hall, at his own risk.'). DIB",
+     "url": "https://archive.org/details/sim_illustrated-london-news_1853-05-21_22_623"
+    },
+    {
+     "title": "Beat 3. DIB",
+     "url": "https://www.engineersireland.ie/Engineers-Journal/Civil/william-dargan-the-engineer-who-rejuvenated-a-nation-on-its-knees"
+    },
+    {
+     "title": "Beat 4. DIB",
+     "url": "https://archive.org/details/sim_illustrated-london-news_1853-09-10_23_643/page/n4/mode/1up"
+    },
+    {
+     "title": "Beat 6. Cost",
+     "url": "https://libraryireland.com/irishartists/national-gallery-ireland.php"
+    },
+    {
+     "title": "Beat 8. DIB",
+     "url": "https://www.buildingsofireland.ie/buildings-search/building/50100234/william-dargan-memorial-national-gallery-of-ireland-merrion-square-west-dublin-2-dublin"
+    },
+    {
+     "title": "Close ('He refused the title. On his statue, he is simply Dargan.'). Pays off the hook's 'title'. Evidence",
+     "url": "https://commons.wikimedia.org/wiki/File:26._Thomas_Farrell_-_statue_of_William_Dargan_(1864).jpg"
     }
    ],
    "featured": false,
@@ -6627,6 +7010,104 @@
    "booking_url": null
   },
   {
+   "id": "dunmore-cave",
+   "title": "Dunmore Cave",
+   "hook": "Who hid in one of Ireland's dark places?",
+   "summary": "Who hid in one of Ireland's dark places? The old Irish Triads name three dark places. One is probably Dunmore Cave, Kilkenny.",
+   "body": "The old Irish Triads name three dark places. One is probably Dunmore Cave, Kilkenny. Its mouth opens at the bottom of a steep pit.\n\nPeople hid inside, the story goes, when Vikings came from Dublin. The annals say the raiders killed a thousand people there in 928.\n\nCenturies later, a doctor dug up the bones of men, women and children. But archaeology has not confirmed a massacre.\n\nThen, in 1999, a guide cleaning the cave found silver in a cleft. The silver dates to about forty years after the raid. Someone tucked that silver into the dark, and never came back.",
+   "series": "Irish Stories",
+   "county": "Kilkenny",
+   "region": "East & Midlands",
+   "category": "History",
+   "lat": 52.7339,
+   "lon": -7.2467,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://dublinevents-75714.web.app/img/archive/dunmore-cave-engraving.jpg",
+   "gallery": [
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/dunmore-cave-engraving.jpg",
+     "caption": "1832 · The Cave of Dunmore",
+     "license": "Public domain",
+     "author": "The Dublin Penny Journal, vol. 1, no. 10 (Dublin, J. S. Folds, 1 September 1832), 'The Cave of Dunmore'",
+     "source_url": "https://archive.org/details/jstor-30003087/page/n1/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/dunmore-cave-triads.jpg",
+     "caption": "1906 · The Triads of Ireland",
+     "license": "Public domain",
+     "author": "Kuno Meyer, The Triads of Ireland (RIA Todd Lecture Series XIII, 1906), p. 5",
+     "source_url": "https://archive.org/details/TheTriadsOfIreland/page/n24/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/dunmore-cave-annals.jpg",
+     "caption": "1856 · Annals, Four Masters",
+     "license": "Public domain",
+     "author": "John O'Donovan (ed.), Annals of the Kingdom of Ireland by the Four Masters, vol. 2 (1856), p. 623",
+     "source_url": "https://archive.org/details/annalsofkingdomo02ocleuoft/page/n68/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/dunmore-cave-praeger153.jpg",
+     "caption": "1918 · Irish Naturalist, p.153",
+     "license": "Public domain",
+     "author": "R. Lloyd Praeger, The Irish Naturalist vol. 27 (Dublin, 1918), p. 153",
+     "source_url": "https://archive.org/details/irishnaturalist27roya/page/n174/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/dunmore-cave-praeger148.jpg",
+     "caption": "1918 · Irish Naturalist, p.148",
+     "license": "Public domain",
+     "author": "R. Lloyd Praeger, The Irish Naturalist vol. 27 (Dublin, 1918), p. 148",
+     "source_url": "https://archive.org/details/irishnaturalist27roya/page/n169/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beat 1, the Triads. Kuno Meyer, The Triads of Ireland (RIA Todd Lecture Series XIII, 190…",
+     "url": "https://archive.org/details/TheTriadsOfIreland/page/n24/mode/1up"
+    },
+    {
+     "title": "Beat 1, identification (HEDGED 'probably'). O'Donovan, Annals of the Four Masters vol. 2 (1856) p. 623, note g",
+     "url": "https://archive.org/details/irishnaturalist27roya/page/n169/mode/1up"
+    },
+    {
+     "title": "Beat 2, the pit. William Tighe, Statistical Observations relative to the County of Kilkenny (1802…",
+     "url": "https://archive.org/details/b22012709_0002"
+    },
+    {
+     "title": "Beat 3, hiding (ATTRIBUTED 'the story goes'). Abarta Heritage / tuatha.ie, Dunmore Cave",
+     "url": "https://www.tuatha.ie/dunmore-cave/"
+    },
+    {
+     "title": "Beat 4, the annals (ATTRIBUTED 'the annals say'). O'Donovan (1856) vol. 2 p. 623, under 'The Age…",
+     "url": "https://archive.org/details/annalsofkingdomo02ocleuoft/page/n68/mode/1up"
+    },
+    {
+     "title": "Beat 5, the bones. Arthur Wynne Foot, M.D., 'An account of a visit to the Cave of Dunmore, with s…",
+     "url": "https://archive.org/details/irishnaturalist27roya/page/n174/mode/1up"
+    },
+    {
+     "title": "Beat 6, the doubt. OPW Heritage Ireland",
+     "url": "https://heritageireland.ie/places-to-visit/dunmore-cave/"
+    },
+    {
+     "title": "Beat 7, the 1999 find. The Irish Times, 14 Jan 2000, 'Viking coins, silver found in cave",
+     "url": "https://www.irishtimes.com/news/viking-coins-silver-found-in-cave-1.233758"
+    },
+    {
+     "title": "Beat 8, the date. The Irish Times, 14 Jan 2000",
+     "url": "https://www.irishtimes.com/news/finder-wore-viking-artefact-as-brooch-1.283368"
+    },
+    {
+     "title": "Close. Inference from beats 7 and 8",
+     "url": "https://en.wikipedia.org/wiki/Dunmore_Cave"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "elizabeth-ofarrell",
    "title": "Elizabeth O'Farrell",
    "hook": "Her boots were painted out of this photo.",
@@ -7191,6 +7672,114 @@
     {
      "title": "Beat 5, solemn. Irish Lights, Fastnet",
      "url": "https://dia.ie/architects/view/7148/KAVANAH-JAMES%2A"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "finvarra-knockma",
+   "title": "Finvarra Knockma",
+   "hook": "A Galway lord dug through a fairy hill.",
+   "summary": "A Galway lord dug through a fairy hill. Lady Wilde printed the tale in 1887.",
+   "body": "Lady Wilde printed the tale in 1887. Knockma, near Tuam, was said to hide the fairy king Finvarra.\n\nThe lord's bride, Ethna, fell into a trance, then vanished. Voices on Knockma told him Finvarra had her.\n\nSo he set men digging. Three nights running, the trench closed again. A whisper said: sprinkle the earth with salt.\n\nThe trench held, and at sunset Finvarra gave her back. But for a year and a day, Ethna never spoke.\n\nVoices told him to burn her girdle. He did, and Ethna smiled. Lady Wilde ends: his cut in the hill is still called the Fairy's Glen.",
+   "series": "Irish Stories",
+   "county": "Galway",
+   "region": "West Coast",
+   "category": "History",
+   "lat": 53.482,
+   "lon": -8.9643,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ordnance_Survey_Ireland_Half-Inch_Sheet_11_South_Mayo,_Published_1965.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ordnance_Survey_Ireland_Half-Inch_Sheet_11_South_Mayo,_Published_1965.jpg?width=1280",
+     "caption": "1965 · OS map, Knockmaa",
+     "license": "Public domain",
+     "author": "Director at the Ordnance Survey Office, Dublin",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Ordnance_Survey_Ireland_Half-Inch_Sheet_11_South_Mayo,_Published_1965.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/finvarra-knockma-title.jpg",
+     "caption": "1887 · Lady Wilde, Legends",
+     "license": "Public domain",
+     "author": "Lady Wilde ('Speranza'), Ancient Legends of Ireland, vol. I (London: Ward and Downey, 1887)",
+     "source_url": "https://archive.org/details/gpl_2116123_1/page/n12/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/finvarra-knockma-corrib.jpg",
+     "caption": "1872 · W. Wilde, Knockma",
+     "license": "Public domain",
+     "author": "Sir William Wilde, Lough Corrib, its Shores and Islands (1872 ed.), p. 217",
+     "source_url": "https://archive.org/details/loughcorribitssh00wildiala/page/n230/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/finvarra-knockma-ethna.jpg",
+     "caption": "1887 · Ethna the Bride",
+     "license": "Public domain",
+     "author": "Lady Wilde ('Speranza'), Ancient Legends of Ireland, vol. I (London: Ward and Downey, 1887)",
+     "source_url": "https://archive.org/details/gpl_2116123_1/page/n98/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/finvarra-knockma-p79.jpg",
+     "caption": "1887 · Ethna the Bride, p. 79",
+     "license": "Public domain",
+     "author": "Lady Wilde ('Speranza'), Ancient Legends of Ireland, vol. I (London: Ward and Downey, 1887)",
+     "source_url": "https://archive.org/details/gpl_2116123_1/page/n100/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/finvarra-knockma-p80.jpg",
+     "caption": "1887 · Ethna the Bride, p. 80",
+     "license": "Public domain",
+     "author": "Lady Wilde ('Speranza'), Ancient Legends of Ireland, vol. I (London: Ward and Downey, 1887)",
+     "source_url": "https://archive.org/details/gpl_2116123_1/page/n101/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/finvarra-knockma-p82.jpg",
+     "caption": "1887 · Ethna the Bride, p. 82",
+     "license": "Public domain",
+     "author": "Lady Wilde ('Speranza'), Ancient Legends of Ireland, vol. I (London: Ward and Downey, 1887)",
+     "source_url": "https://archive.org/details/gpl_2116123_1/page/n103/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and whole tale. Lady Wilde, 'Ethna the Bride', Ancient Legends, Mystic Charms, and Superstit…",
+     "url": "https://archive.org/details/gpl_2116123_1/page/n98/mode/1up"
+    },
+    {
+     "title": "Tale, second source. Wikipedia, Finvarra",
+     "url": "https://en.wikipedia.org/wiki/Finvarra"
+    },
+    {
+     "title": "Beat 1, 1887. Title page of the volume filmed (Internet Archive gpl_2116123_1, n12)",
+     "url": "https://archive.org/details/gpl_2116123_1/page/n12/mode/1up"
+    },
+    {
+     "title": "Beat 2, Knockma near Tuam and Finvarra. Sir William Wilde, Lough Corrib, its Shores and Islands (…",
+     "url": "https://archive.org/details/loughcorribitssh00wildiala/page/n230/mode/1up"
+    },
+    {
+     "title": "Beat 3. Lady Wilde, pp. 77-78",
+     "url": "https://archive.org/details/gpl_2116123_1/page/n99/mode/1up"
+    },
+    {
+     "title": "Beat 4. Lady Wilde, pp. 78-79",
+     "url": "https://archive.org/details/gpl_2116123_1/page/n100/mode/1up"
+    },
+    {
+     "title": "Beat 6. Lady Wilde, p. 80",
+     "url": "https://archive.org/details/gpl_2116123_1/page/n101/mode/1up"
+    },
+    {
+     "title": "Beat 7. Lady Wilde, pp. 80-81",
+     "url": "https://archive.org/details/gpl_2116123_1/page/n102/mode/1up"
+    },
+    {
+     "title": "Beat 9. Lady Wilde, pp. 81-82",
+     "url": "https://archive.org/details/gpl_2116123_1/page/n103/mode/1up"
     }
    ],
    "featured": false,
@@ -9719,6 +10308,121 @@
    "booking_url": null
   },
   {
+   "id": "henry-ford-ballinascarthy",
+   "title": "Henry Ford Ballinascarthy",
+   "hook": "Why did Henry Ford build tractors in Cork?",
+   "summary": "Why did Henry Ford build tractors in Cork? His father, William, farmed near Ballinascarthy in West Cork.",
+   "body": "His father, William, farmed near Ballinascarthy in West Cork. In 1847, during the Famine, the family left for Michigan.\n\nWilliam farmed there too, and wanted Henry to farm. But Henry wrote of \"many a weary mile behind a plough\".\n\nSo he set out to build a cheap tractor anyone could run. Rich from cars, he visited his father's birthplace.\n\nLocals say he tried to buy the old farm, and failed. Five years on, in 1917, his company bought 130 acres in Cork.\n\nHis archive says he wanted to bring Ireland industry. William left Cork to farm. His son brought Cork the tractor.",
+   "series": "Irish Stories",
+   "county": "Cork",
+   "region": "South",
+   "category": "History",
+   "lat": 51.6742,
+   "lon": -8.8586,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ford,_head-and-shoulders_portrait,_facing_slightly_left)_-_Hartsook_photo_LCCN94506959.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/henry-ford-ballinascarthy-plan.jpg",
+     "caption": "1919 · Ford's Cork site plan",
+     "license": "Public domain",
+     "author": "Cork Incorporated Chamber of Commerce & Shipping (Guy & Co., Cork, 1919)",
+     "source_url": "https://archive.org/details/corkitstradecomm00corkrich/page/n169/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ford,_head-and-shoulders_portrait,_facing_slightly_left)_-_Hartsook_photo_LCCN94506959.jpg?width=1280",
+     "caption": "1919 · Henry Ford",
+     "license": "Public domain",
+     "author": "Hartsook (Fred Hartsook), photographer · Library of Congress",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Henry_Ford,_head-and-shoulders_portrait,_facing_slightly_left)_-_Hartsook_photo_LCCN94506959.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/henry-ford-ballinascarthy-quay.jpg",
+     "caption": "1851 · Emigrants, Cork quay",
+     "license": "Public domain",
+     "author": "Illustrated London News, 10 May 1851 (unsigned engraving)",
+     "source_url": "https://archive.org/details/sim_illustrated-london-news_1851-05-10_18_483/page/n11/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/henry-ford-ballinascarthy-father.jpg",
+     "caption": "1922 · My Life and Work, p.24",
+     "license": "Public domain",
+     "author": "Henry Ford with Samuel Crowther (1922)",
+     "source_url": "https://archive.org/details/mylifework01ford/page/n35/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/henry-ford-ballinascarthy-plough.jpg",
+     "caption": "1922 · My Life and Work, p.200",
+     "license": "Public domain",
+     "author": "Henry Ford with Samuel Crowther (1922)",
+     "source_url": "https://archive.org/details/mylifework01ford/page/n211/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pag%C3%A9_1918_Henry_Ford_Tractor_cutaway.png?width=1280",
+     "caption": "1918 · Henry Ford tractor",
+     "license": "Public domain",
+     "author": "Victor W. Pagé, The Model T Ford Car, Truck and Tractor Conversion Sets (Henley, New York 1918), fig. 100",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pag%C3%A9_1918_Henry_Ford_Tractor_cutaway.png"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/henry-ford-ballinascarthy-handbook.jpg",
+     "caption": "1919 · Cork handbook, p.206",
+     "license": "Public domain",
+     "author": "Cork Incorporated Chamber of Commerce & Shipping (Guy & Co., Cork, 1919)",
+     "source_url": "https://archive.org/details/corkitstradecomm00corkrich/page/n219/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/henry-ford-ballinascarthy-corkplant.jpg",
+     "caption": "1922 · My Life and Work, p.150",
+     "license": "Public domain",
+     "author": "Henry Ford with Samuel Crowther (1922)",
+     "source_url": "https://archive.org/details/mylifework01ford/page/n161/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and thread. The question 'Why did Henry Ford build tractors in Cork?' is answered in the sto…",
+     "url": "https://askus.thehenryford.org/researchguides/faq/177729"
+    },
+    {
+     "title": "Beat 1. The Henry Ford (Benson Ford Research Center), artifact THF234804, '1902 Map of Cork Count…",
+     "url": "https://www.thehenryford.org/collections/explore/artifact/19535"
+    },
+    {
+     "title": "Beat 2 (solemn). The Henry Ford, artifact 'Photographic print, 1819 land lease' (P.D.1200)",
+     "url": "https://www.thehenryford.org/collections/explore/artifact/257510"
+    },
+    {
+     "title": "Beat 3, primary source",
+     "url": "https://archive.org/details/mylifework01ford/page/n35/mode/1up"
+    },
+    {
+     "title": "Beat 4, primary source",
+     "url": "https://archive.org/details/mylifework01ford/page/n211/mode/1up"
+    },
+    {
+     "title": "Beat 6. Irish Times 2022",
+     "url": "https://www.irishtimes.com/opinion/an-irish-diary/2022/10/30/driving-ambition-oliver-ohanlon-on-henry-ford-in-ireland"
+    },
+    {
+     "title": "Beat 7, framed as local memory. Irish Examiner (Noel Baker, 30 Jul 2013), quoting Betty Hennessey",
+     "url": "https://www.irishexaminer.com/lifestyle/arid-20238301.html"
+    },
+    {
+     "title": "Beat 8. Cork, its Trade & Commerce (Cork Chamber of Commerce, 1919), p. 206",
+     "url": "https://archive.org/details/corkitstradecomm00corkrich/page/n219/mode/1up"
+    },
+    {
+     "title": "Close. 'William left Cork to farm",
+     "url": "https://archive.org/details/mylifework01ford/page/n161/mode/1up"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "hill-of-slane",
    "title": "The Hill of Slane",
    "hook": "Slane's legendary Easter fire broke a king's law.",
@@ -10146,6 +10850,110 @@
     {
      "title": "Beat 7, the Britannica. Encyclopaedia Britannica, 11th ed., vol. 13 (1910), p. 675, 'HOOLIGAN",
      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hooligan"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "hound-of-culann",
+   "title": "Hound of Culann",
+   "hook": "How did an Ulster boy lose his name?",
+   "summary": "How did an Ulster boy lose his name? The Ulster tales say Sétanta was six. King Conor rode to feast with Culann the smith.",
+   "body": "The Ulster tales say Sétanta was six. King Conor rode to feast with Culann the smith. The boy stayed at his hurling. The king forgot him.\n\nSo Culann let his hound loose to guard the house. That night it flew at the boy. He killed it.\n\nCulann grieved, so the boy offered to be his hound till a pup grew. The druid Cathbad named him Cú Chulainn, Culann's hound.\n\nThe boy refused. He liked his own name better. Cathbad said that name would fill mouths in Ireland and Scotland. So Sétanta gave up his name. Ireland still calls him Cú Chulainn.",
+   "series": "Irish Stories",
+   "county": "Armagh",
+   "region": "North",
+   "category": "History",
+   "lat": 54.3503,
+   "lon": -6.6528,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://dublinevents-75714.web.app/img/archive/hound-of-culann-hound.jpg",
+   "gallery": [
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/hound-of-culann-hound.jpg",
+     "caption": "1911 · Reid, Hound of Cullan",
+     "license": "Public domain",
+     "author": "Stephen Reid (1873-1948), 'The Hound of Cullan', plate facing p. 184 of Rolleston, Myths & Legends of the Celtic Race (1911)",
+     "source_url": "https://archive.org/details/mythslegendscelt00roll/page/n232/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/hound-of-culann-setanta.jpg",
+     "caption": "1911 · Reid, Boy Setanta",
+     "license": "Public domain",
+     "author": "Stephen Reid (1873-1948), 'The Boy Setanta follows King Conor', plate facing p. 182 of Rolleston, Myths & Legends of the Celtic Race (1911)",
+     "source_url": "https://archive.org/details/mythslegendscelt00roll/page/n228/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/hound-of-culann-roll183.jpg",
+     "caption": "1911 · Rolleston, p. 183",
+     "license": "Public domain",
+     "author": "T. W. Rolleston, Myths & Legends of the Celtic Race (1911), p. 183",
+     "source_url": "https://archive.org/details/mythslegendscelt00roll/page/n230/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/hound-of-culann-roll184.jpg",
+     "caption": "1911 · Rolleston, p. 184",
+     "license": "Public domain",
+     "author": "T. W. Rolleston, Myths & Legends of the Celtic Race (1911), p. 184",
+     "source_url": "https://archive.org/details/mythslegendscelt00roll/page/n231/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/hound-of-culann-windisch.jpg",
+     "caption": "1905 · Windisch, Táin, p. 129",
+     "license": "Public domain",
+     "author": "Ernst Windisch (ed.), Die altirische Heldensage Táin bó Cúalnge (1905), p. 129, Irish text from the Book of Leinster",
+     "source_url": "https://archive.org/details/diealtirischehel00wind/page/n230/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/hound-of-culann-hull.jpg",
+     "caption": "c. 1910 · Hull, p. 39",
+     "license": "Public domain",
+     "author": "Eleanor Hull, Cuchulain, the Hound of Ulster (c. 1910), p. 39",
+     "source_url": "https://archive.org/details/cuchulainhoundof00hull3/page/n48/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/hound-of-culann-dunn.jpg",
+     "caption": "1914 · Dunn, Táin, p. 59",
+     "license": "Public domain",
+     "author": "Joseph Dunn (tr.), The Ancient Irish Epic Tale Táin Bó Cúalnge (1914), p. 59, 'The Slaying of the Smith's Hound by Cuchulain'",
+     "source_url": "https://archive.org/details/ancientirishepic00dunnuoft/page/n102/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Framing and thread. The whole story is told as legend",
+     "url": "https://archive.org/details/ancientirishepic00dunnuoft"
+    },
+    {
+     "title": "Beat 1, Sétanta's age and the feast. Dunn (1914) p. 59, Cormac speaking",
+     "url": "https://archive.org/details/mythslegendscelt00roll/page/n230/mode/1up"
+    },
+    {
+     "title": "Beat 2, the hurling and the forgotten boy. Rolleston p. 183",
+     "url": "https://en.wikipedia.org/wiki/C%C3%BA_Chulainn"
+    },
+    {
+     "title": "Beat 3, the hound let loose. Rolleston p. 183",
+     "url": "https://archive.org/details/cuchulainhoundof00hull3"
+    },
+    {
+     "title": "Beat 4, the kill. Rolleston p. 184",
+     "url": "https://archive.org/details/mythslegendscelt00roll/page/n231/mode/1up"
+    },
+    {
+     "title": "Beat 5, the grief and the offer. Rolleston p. 184",
+     "url": "https://archive.org/details/ancientirishepic00dunnuoft/page/n102/mode/1up"
+    },
+    {
+     "title": "Beat 6, the naming. Dunn p. 59",
+     "url": "https://archive.org/details/diealtirischehel00wind/page/n230/mode/1up"
+    },
+    {
+     "title": "Beat 7, the refusal. Dunn p. 59",
+     "url": "https://archive.org/details/cuchulainhoundof00hull3/page/n48/mode/1up"
     }
    ],
    "featured": false,
@@ -15366,6 +16174,96 @@
    "booking_url": null
   },
   {
+   "id": "mussenden-temple",
+   "title": "Mussenden Temple",
+   "hook": "What keeps this Derry library on its cliff?",
+   "summary": "What keeps this Derry library on its cliff? It is Mussenden Temple at Downhill, built by Bishop Hervey.",
+   "body": "It is Mussenden Temple at Downhill, built by Bishop Hervey. He meant it as a refuge for his cousin's daughter, Frideswide.\n\nShe died young in 1785, and her refuge became her memorial. Carved round its top is a line from the poet Lucretius.\n\nThe line says it is pleasant to watch a troubled sailor from shore. But this shore was not safe. The sea ate into the cliff.\n\nBy 1997, the National Trust said the temple stood just feet from the edge. So the Trust bolted the cliff under her memorial. The line praised a safe shore. Now bolts hold this cliff.",
+   "series": "Irish Stories",
+   "county": "Derry",
+   "region": "North",
+   "category": "History",
+   "lat": 55.1678,
+   "lon": -6.8108,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mussendentemple003.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mussendentemple003.jpg?width=1280",
+     "caption": "2005 · Mussenden Temple",
+     "license": "CC BY 2.0",
+     "author": "paddy patterson · Flickr",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Mussendentemple003.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/mussenden-temple-batoni.jpg",
+     "caption": "1924 · Batoni's Bishop Hervey",
+     "license": "Public domain",
+     "author": "Pompeo Batoni (1777-78), reproduced in W. S. Childe-Pemberton, The Earl Bishop, vol. I (1924)",
+     "source_url": "https://archive.org/details/earlbishoplifeof01chil/page/n5/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/mussenden-temple-frideswide.jpg",
+     "caption": "1924 · Frideswide Mussenden",
+     "license": "Public domain",
+     "author": "Miniature of Frideswide Mussenden (artist not named), reproduced in Childe-Pemberton, The Earl Bishop, vol. II (1924), facing p. 400",
+     "source_url": "https://archive.org/details/earlbishoplifeof02chil/page/n84/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/mussenden-temple-page336.jpg",
+     "caption": "1924 · The Earl Bishop, p.336",
+     "license": "Public domain",
+     "author": "W. S. Childe-Pemberton, The Earl Bishop, vol. II (1924), p. 336",
+     "source_url": "https://archive.org/details/earlbishoplifeof02chil/page/n13/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neale(1818)_p6.296_-_Down_Hill,_Derry.jpg?width=1280",
+     "caption": "c. 1820 · Down Hill, Derry",
+     "license": "Public domain",
+     "author": "Drawn by J. P. Neale, engraved by F. R. Hay",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Neale(1818)_p6.296_-_Down_Hill,_Derry.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook, bolts in the cliff (copy",
+     "url": "https://apps.communities-ni.gov.uk/Buildings/buildview.aspx?id=16834"
+    },
+    {
+     "title": "Beat 1, who built it and where. National Trust history page (Wayback 20260609022758)",
+     "url": "https://web.archive.org/web/20260609022758/https://www.nationaltrust.org.uk/visit/northern-ireland/mussenden-temple-and-downhill-demesne/history-of-mussenden-temple-and-downhill-demesne"
+    },
+    {
+     "title": "Beat 2, a refuge for his cousin's daughter. National Trust history page",
+     "url": "https://archive.org/details/earlbishoplifeof02chil/page/n12/mode/1up"
+    },
+    {
+     "title": "Beat 3, died 1785, refuge became memorial (solemn). National Trust history page",
+     "url": "https://archive.org/details/earlbishoplifeof02chil/page/n13/mode/1up"
+    },
+    {
+     "title": "Beats 4 and 5, the Lucretius line. Wikipedia, 'Mussenden Temple' (raw)",
+     "url": "https://en.wikipedia.org/wiki/Mussenden_Temple"
+    },
+    {
+     "title": "Beat 6, the cliff wears away. NI Buildings record",
+     "url": "https://www.regencyhistory.net/blog/mussenden-temple"
+    },
+    {
+     "title": "Beat 7, a couple of feet in 1997 (attributed",
+     "url": "https://www.irishtimes.com/news/bishop-s-folly-at-risk-of-going-downhill-1.66665"
+    },
+    {
+     "title": "Beat 8, the Trust bolted the cliff. NI Buildings record",
+     "url": "https://www.irishtimes.com/ireland/2022/10/22/well-known-derry-clifftop-building-is-far-closer-to-the-edge-than-it-has-ever-been"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "national-gallery",
    "title": "National Gallery of Ireland",
    "hook": "Dublin Jesuits dined beneath a lost Caravaggio.",
@@ -19911,6 +20809,90 @@
    "booking_url": null
   },
   {
+   "id": "staigue-fort",
+   "title": "Staigue Fort",
+   "hook": "Masons couldn't build this by hand, he wrote.",
+   "summary": "Masons couldn't build this by hand, he wrote. He was Mr Bland, who owned Staigue Fort in Kerry.",
+   "body": "He was Mr Bland, who owned Staigue Fort in Kerry. Until he took it under his care, it was a cattle pound.\n\nHe described it to the Royal Irish Academy in 1821. Its wall rose over five metres without mortar, with X-shaped steps inside.\n\nLaid out by eye, he thought, it still measured 88 feet by 89. It formed a perfect whole, he wrote.\n\nNo tradition named the masons who built it. Later, masons repaired it, and nobody recorded where. Bland said masons couldn't build it by hand. Now surveyors can hardly tell the repairs from the original.",
+   "series": "Irish Stories",
+   "county": "Kerry",
+   "region": "South",
+   "category": "History",
+   "lat": 51.8053,
+   "lon": -10.0158,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Staigue_Fort_aerial_view.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Staigue_Fort_aerial_view.jpg?width=1280",
+     "caption": "2026 · Staigue Fort, Kerry",
+     "license": "CC0",
+     "author": "Podstawko · Wikimedia Commons",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Staigue_Fort_aerial_view.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/staigue-fort-map.jpg",
+     "caption": "1825 · Bland's map, Kenmare",
+     "license": "Public domain",
+     "author": "Map engraved for F. C. Bland's paper (signed J. Taylor), Trans. RIA vol. XIV (1825)",
+     "source_url": "https://archive.org/details/jstor-30079117/page/n1/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NEWENHAM(1830)_p151_KERRY_-_STAIGUE_FORT.jpg?width=1280",
+     "caption": "1830 · Staigue Fort, Kerry",
+     "license": "Public domain",
+     "author": "J. D. Harding after Robert O'Callaghan Newenham · British Library",
+     "source_url": "https://commons.wikimedia.org/wiki/File:NEWENHAM(1830)_p151_KERRY_-_STAIGUE_FORT.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/staigue-fort-plan.jpg",
+     "caption": "1825 · Bland's ground plan",
+     "license": "Public domain",
+     "author": "F. C. Bland, plan, section and elevation of Staigue Fort, Trans. RIA vol. XIV (1825)",
+     "source_url": "https://archive.org/details/jstor-30079117/page/n3/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/staigue-fort-section.jpg",
+     "caption": "1825 · Bland's wall section",
+     "license": "Public domain",
+     "author": "F. C. Bland, section of the wall and view of Staigue Fort, Trans. RIA vol. XIV (1825)",
+     "source_url": "https://archive.org/details/jstor-30079117/page/n2/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/staigue-fort-dunraven.jpg",
+     "caption": "1875 · Staigue, inside",
+     "license": "Public domain",
+     "author": "Earl of Dunraven, Notes on Irish Architecture (1875), Pl. XV, 'Staigue Fort, interior'",
+     "source_url": "https://archive.org/details/gri_33125007823475/page/n98/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Staigue_Ring_Fort.jpg?width=1280",
+     "caption": "2006 · Staigue Fort wall",
+     "license": "CC BY 3.0",
+     "author": "Raul Corral",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Staigue_Ring_Fort.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook, beat 6 and close, Bland's verdict (copy",
+     "url": "https://archive.org/details/jstor-30079117"
+    },
+    {
+     "title": "Beat 4, height, no mortar, X steps. Bland pp. 18-19",
+     "url": "http://web.archive.org/web/20230930162923/http://www.3dicons.ie/3d-content/sites/89-staigue"
+    },
+    {
+     "title": "Beat 7, builders unknown (copy",
+     "url": "https://www.heritageireland.ie/visit-us/staigue-stone-fort"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "strawberry-beds",
    "title": "The Strawberry Beds",
    "hook": "Dublin has a riverbank named after strawberries.",
@@ -20776,7 +21758,7 @@
    "county": "Galway",
    "region": "West Coast",
    "category": "Culture",
-   "lat": 53.2707,
+   "lat": 53.2711,
    "lon": -9.0568,
    "geo_precision": "place",
    "estimated_read_min": 1,
