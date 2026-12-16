@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-14T20:50:59.824721+00:00",
- "events_generated_at": "2026-12-14T20:50:59.824721+00:00",
+ "generated_at": "2026-12-16T00:22:55.694942+00:00",
+ "events_generated_at": "2026-12-16T00:22:55.694942+00:00",
  "stories_generated_at": "2026-12-01T13:27:48.495427+00:00",
  "itineraries_generated_at": "2026-12-01T13:27:48.495427+00:00",
  "cities": {
-  "Dublin": 1143,
-  "Galway": 171,
-  "Belfast": 221,
-  "Limerick": 94,
+  "Dublin": 1207,
+  "Galway": 148,
+  "Belfast": 220,
+  "Limerick": 91,
   "Cork": 174
  }
 }
