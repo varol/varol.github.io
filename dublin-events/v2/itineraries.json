@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T13:27:48.495427+00:00",
+ "generated_at": "2026-12-25T08:54:38.095468+00:00",
  "count": 6,
  "itineraries": [
   {
@@ -38,8 +38,8 @@
        "story_id": "dublin-castle",
        "title": "Dublin Castle",
        "note": "Walk the Upper Yard and Dubh Linn Gardens where Dublin got its name.",
-       "lat": 53.3425,
-       "lon": -6.2674,
+       "lat": 53.3427,
+       "lon": -6.26681,
        "duration_min": 60
       },
       {
