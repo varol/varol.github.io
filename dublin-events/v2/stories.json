@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T08:54:38.095468+00:00",
- "count": 337,
+ "generated_at": "2026-12-27T16:22:38.489936+00:00",
+ "count": 357,
  "stories": [
   {
    "id": "abbey-theatre",
@@ -85,6 +85,92 @@
     {
      "title": "'The Plough and the Stars is a four-act play by the Irish writer Seán O'Casey that was first perf…",
      "url": "https://en.wikipedia.org/wiki/The_Plough_and_the_Stars"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "addergoole-titanic",
+   "title": "Addergoole Titanic",
+   "hook": "A Mayo church bell tolls for eleven neighbours.",
+   "summary": "A Mayo church bell tolls for eleven neighbours. It stands at St Patrick's in Lahardane, below Nephin, in Addergoole parish.",
+   "body": "It stands at St Patrick's in Lahardane, below Nephin, in Addergoole parish. In April 1912, fourteen people from the parish set out together for America.\n\nAt Queenstown, they boarded the Titanic in third class. Three nights later, the ship struck an iceberg. She sank at 2.20 a.m.\n\nEleven of the fourteen drowned. Three women reached the lifeboats. Annie Kate Kelly and Delia McDermott were two of those three.\n\nFor years, descendants rang the bell at 2.20 a.m. Slow tolls for the eleven, brighter rings for the three. So every April, Lahardane's bell still tolls for its eleven neighbours.",
+   "series": "Irish Stories",
+   "county": "Mayo",
+   "region": "West Coast",
+   "category": "History",
+   "lat": 54.0333,
+   "lon": -9.3222,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ordnance_Survey_Ireland_Half-Inch_Sheet_6_North_Mayo,_Published_1956.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ordnance_Survey_Ireland_Half-Inch_Sheet_6_North_Mayo,_Published_1956.jpg?width=1280",
+     "caption": "1956 · OS map, North Mayo",
+     "license": "Public domain",
+     "author": "Ordnance Survey of Ireland, Half-Inch Sheet 6 'North Mayo', published by the Director at the Ordnance Survey Office, Phoenix Park, Dublin…",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Ordnance_Survey_Ireland_Half-Inch_Sheet_6_North_Mayo,_Published_1956.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emigrants_leaving._Scotts_Quay,_Queenstown_(31593623155).jpg?width=1280",
+     "caption": "c. 1900 · Emigrants, Queenstown",
+     "license": "No known copyright restrictions",
+     "author": "Robert French (1841–1917), Lawrence Collection, National Library of Ireland",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Emigrants_leaving._Scotts_Quay,_Queenstown_(31593623155).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/19120417_Complete_list_of_those_on_Titanic_-_The_New_York_Times.png?width=1280",
+     "caption": "17 Apr 1912 · Queenstown steerage list",
+     "license": "Public domain",
+     "author": "The New York Times, 17 April 1912, p. 4, 'Complete List of Those on Titanic'",
+     "source_url": "https://commons.wikimedia.org/wiki/File:19120417_Complete_list_of_those_on_Titanic_-_The_New_York_Times.png"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NewYorkTribune-Titanic-1912-4-16.jpg?width=1280",
+     "caption": "16 Apr 1912 · New-York Tribune",
+     "license": "Public domain",
+     "author": "New-York Tribune, front page, 16 April 1912",
+     "source_url": "https://commons.wikimedia.org/wiki/File:NewYorkTribune-Titanic-1912-4-16.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Titanic_lifeboat.jpg?width=1280",
+     "caption": "15 Apr 1912 · A Titanic lifeboat",
+     "license": "Public domain",
+     "author": "Louis M. Ogden (1867–1946), photographed from the Carpathia, 15 April 1912",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Titanic_lifeboat.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook, beat 5 and close",
+     "url": "https://www.irishtimes.com/news/descendants-toll-bell-for-mayo-11-who-perished-on-board-titanic-1.652688"
+    },
+    {
+     "title": "Beat 1, the bell's place. Addergoole Titanic Society press release (99th anniversary, 15 Apr 2011)",
+     "url": "https://www.mynewsdesk.com/ie/addergoole-titanic-society/pressreleases/addergoole-titanic-society-99th-anniversary-bell-ringing-commemorations-15th-april-2011-between-1-00am-3-00am-611236"
+    },
+    {
+     "title": "Beat 2, leaving together in April 1912. Irish Examiner, 'The sorrows that couldn't be drowned wit…",
+     "url": "https://www.irishexaminer.com/lifestyle/arid-20265439.html"
+    },
+    {
+     "title": "Beat 3, Queenstown and third class. US Senate inquiry report, passenger list, heading 'Third-Clas…",
+     "url": "https://www.titanicinquiry.org/USInq/USReport/AmInqRep3rdclass-d.php"
+    },
+    {
+     "title": "Beat 4, iceberg and 2.20 a.m. Primary",
+     "url": "https://chroniclingamerica.loc.gov/lccn/sn83030214/1912-04-16/ed-1/seq-1/"
+    },
+    {
+     "title": "Beats 5 and 6, the three saved and their names. Irish Times 2010",
+     "url": "https://www.mayo-ireland.ie/en/about-mayo/history/connaught-telegraph-titanic-irish-survivor-becomes-nun.html"
+    },
+    {
+     "title": "Beat 7, the ringing. Irish Times 16 Apr 2010",
+     "url": "https://www.irishtimes.com/news/mayo-titanic-victims-remembered-1.856276"
     }
    ],
    "featured": false,
@@ -4131,6 +4217,185 @@
    "booking_url": null
   },
   {
+   "id": "brian-rua-achill-prophecy",
+   "title": "Brian Rua Achill Prophecy",
+   "hook": "The first train to Achill carried the dead.",
+   "summary": "The first train to Achill carried the dead. In June 1894, young islanders sailed for Westport and Scotland's harvest.",
+   "body": "In June 1894, young islanders sailed for Westport and Scotland's harvest. Their crowded boat capsized in Clew Bay. 32 people drowned.\n\nAchill's line had not opened, but a train brought the bodies home. Their names went on one stone.\n\nThe story goes a seer, Brian Rua, foretold that train, and the last one too. But the version we know came years after that first train.\n\nThen, in 1937, ten young Achill workers died in a Scottish bothy fire. A special train brought them home. Within weeks, the line closed. So locals say it still: the first and last trains carried the dead.",
+   "series": "Irish Stories",
+   "county": "Mayo",
+   "region": "West Coast",
+   "category": "History",
+   "lat": 53.9342,
+   "lon": -9.9183,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/All_hands_on_deck_at_Achill_Railway_station.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/All_hands_on_deck_at_Achill_Railway_station.jpg?width=1280",
+     "caption": "1895-1914 · Achill station",
+     "license": "No known copyright restrictions",
+     "author": "Robert French, Lawrence Collection, National Library of Ireland (plate 3351 WL)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:All_hands_on_deck_at_Achill_Railway_station.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Admiralty_Chart_No_2667_Achill_Head_to_Roonagh_Head,_Published_1859.jpg?width=1280",
+     "caption": "1850 survey · Achill chart",
+     "license": "Public domain",
+     "author": "United Kingdom Hydrographic Office (survey by Cdr R. B. Beechey, 1850)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_2667_Achill_Head_to_Roonagh_Head,_Published_1859.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Railway_tunnel_at_Newport,_County_Mayo.jpg?width=1280",
+     "caption": "after 1892 · Newport tunnel",
+     "license": "Public domain",
+     "author": "Robert French, Lawrence Collection, National Library of Ireland",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Railway_tunnel_at_Newport,_County_Mayo.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Achill_tragedy_remembered._-_Flickr_-_National_Library_of_Ireland_on_The_Commons.jpg?width=1280",
+     "caption": "c. 1896 · Clew Bay memorial",
+     "license": "No known copyright restrictions",
+     "author": "Robert French, Lawrence Collection, National Library of Ireland (plate 5105 WL)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Achill_tragedy_remembered._-_Flickr_-_National_Library_of_Ireland_on_The_Commons.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Admiralty_Chart_No_2057_Westport_Bay,_Published_1851.jpg?width=1280",
+     "caption": "1896 survey · Westport Bay",
+     "license": "Public domain",
+     "author": "United Kingdom Hydrographic Office (Beechey 1848, resurveyed by Staff Capt. W. F. Maxwell, 1896)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_2057_Westport_Bay,_Published_1851.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beat 3, the first train carried the dead on a line not yet open. The Irish Times, 'An Ir…",
+     "url": "https://www.irishtimes.com/culture/heritage/an-irishwoman-s-diary-on-a-mayo-tragedy-1.1826147"
+    },
+    {
+     "title": "Beat 1, June 1894, sailing for Westport and Scotland. Connaught Telegraph (above)",
+     "url": "https://www.con-telegraph.ie/2021/06/19/thirty-two-achill-people-drowned-in-1894-tragedy"
+    },
+    {
+     "title": "Beat 5 and close, the prophecy (attributed",
+     "url": "https://www.rte.ie/archives/category/disasters/2017/0906/902699-kirkintilloch-disaster"
+    },
+    {
+     "title": "Beat 6, collected only after the first train. Wikipedia, 'Brian Rua U'Cearbhain",
+     "url": "https://en.wikipedia.org/wiki/Brian_Rua_U%27Cearbhain"
+    },
+    {
+     "title": "Beat 7, Kirkintilloch 1937. RTÉ Archives",
+     "url": "https://www.theirishstory.com/?p=6282"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "brigid-cloak-curragh",
+   "title": "Brigid Cloak Curragh",
+   "hook": "Could one cloak cover the whole Curragh?",
+   "summary": "Could one cloak cover the whole Curragh? In Kildare, they say yes. A stingy King of Leinster granted Brigid the land her cloak covered.",
+   "body": "In Kildare, they say yes. A stingy King of Leinster granted Brigid the land her cloak covered. Four of her sisters lifted it and ran, and the cloth kept growing.\n\nIt covered the whole plain and made it a common. One version says a rip saved the rest of Ireland. But in 1866 a scholar said none of Brigid's old biographies mention the gift.\n\nIn an old Life of Colmcille, she only wishes the plain were hers to offer God. Yet the plain is still grazed in common, and only by sheep. The cloak may be legend. The common under it is real.",
+   "series": "Irish Stories",
+   "county": "Kildare",
+   "region": "East & Midlands",
+   "category": "History",
+   "lat": 53.1575,
+   "lon": -6.84,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Bridget_of_Ireland._Colour_lithograph._Wellcome_V0031746.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Bridget_of_Ireland._Colour_lithograph._Wellcome_V0031746.jpg?width=1280",
+     "caption": "Undated · Saint Brigid print",
+     "license": "CC BY 4.0",
+     "author": "Wellcome Collection",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Bridget_of_Ireland._Colour_lithograph._Wellcome_V0031746.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/brigid-cloak-curragh-kennedy.jpg",
+     "caption": "1866 · St. Brigid's Cloak",
+     "license": "Public domain",
+     "author": "Patrick Kennedy, Legendary Fictions of the Irish Celts (1866), p. 334",
+     "source_url": "https://archive.org/details/legendaryfictio00kenngoog/page/n352/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/brigid-cloak-curragh-hennessy.jpg",
+     "caption": "1866 · On the Curragh",
+     "license": "Public domain",
+     "author": "W. M. Hennessy, Proc. RIA vol. IX, p. 349",
+     "source_url": "https://archive.org/details/proceedingsofroy9186roya/page/n362/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/brigid-cloak-curragh-lismore.jpg",
+     "caption": "1890 · Book of Lismore Lives",
+     "license": "Public domain",
+     "author": "Whitley Stokes (trans.), Lives of Saints from the Book of Lismore (1890), Life of Colomb Cille, p. 177",
+     "source_url": "https://archive.org/details/livesofsaintsfro00stokuoft/page/n302/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SheepGrazingCurragh.JPG?width=1280",
+     "caption": "c. 2010 · Sheep on the Curragh",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:SheepGrazingCurragh.JPG"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IMG_The_Curragh.jpg?width=1280",
+     "caption": "2007 · The Curragh, Kildare",
+     "license": "Public domain",
+     "author": null,
+     "source_url": "https://commons.wikimedia.org/wiki/File:IMG_The_Curragh.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beat 1 (the legend as told in print). Patrick Kennedy, Legendary Fictions of the Irish C…",
+     "url": "https://archive.org/details/legendaryfictio00kenngoog/page/n352/mode/1up"
+    },
+    {
+     "title": "Beat 1, second source. Mario Corrigan, Cill Dara Historical Society, 'Some local folk traditions…",
+     "url": "https://kildarelocalhistory.ie/?p=2178"
+    },
+    {
+     "title": "Beat 2, the four sisters. Kennedy (1866), p. 334",
+     "url": "https://libraries.dlrcoco.ie/sites/dlrlibrary/files/2024-03/st._brigids_cloak_-_story_and_links.pdf"
+    },
+    {
+     "title": "Beat 3, the whole plain, attributed to Kildare's telling. Corrigan (Cill Dara Historical Society)",
+     "url": "https://www.duchas.ie/en/cbes/4742169/4741817"
+    },
+    {
+     "title": "Beat 3, the tear. W. M. Hennessy, 'On the Curragh of Kildare', read to the Royal Irish Academy 26…",
+     "url": "https://archive.org/details/proceedingsofroy9186roya/page/n362/mode/1up"
+    },
+    {
+     "title": "Beat 5. Stokes, Lives of Saints from the Book of Lismore (1890), Life of Colomb Cille, p. 177, §976",
+     "url": "https://archive.org/details/livesofsaintsfro00stokuoft/page/n302/mode/1up"
+    },
+    {
+     "title": "Beat 6, stayed open. Hennessy (1866), p. 349",
+     "url": "https://archive.org/details/historicalworkso00gira/page/n120/mode/1up"
+    },
+    {
+     "title": "Beat 6, sheep and common rights today. Curragh of Kildare Act 1870, s. 3",
+     "url": "https://www.irishstatutebook.ie/eli/1961/act/35/enacted/en/print.html"
+    },
+    {
+     "title": "Beat 6 and close, second source. Pádraic Fogarty, The Irish Times, 13 August 2026, 'Anything but plain",
+     "url": "https://www.irishtimes.com/environment/2026/08/13/anything-but-plain-the-curraghs-natural-treasures-need-safeguarding/"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "brogue-word",
    "title": "Brogue Word",
    "hook": "Is the Irish brogue named after a shoe?",
@@ -5491,6 +5756,95 @@
    "booking_url": null
   },
   {
+   "id": "cave-hill-gulliver",
+   "title": "Cave Hill Gulliver",
+   "hook": "A giant lies asleep above Belfast.",
+   "summary": "A giant lies asleep above Belfast. Locals see him in the outline of Cave Hill, its cliff known as Napoleon's Nose.",
+   "body": "Locals see him in the outline of Cave Hill, its cliff known as Napoleon's Nose. Along Belfast Lough at Kilroot, young Jonathan Swift became a priest in 1695.\n\nTradition says he saw that sleeping giant, and kept him for a book. Some thirty years later, in 1726, came Gulliver's Travels.\n\nIts hero lies down on the grass, falls asleep, and wakes tied to the ground. He is the giant now, among people under six inches high.\n\nBut no evidence ties Swift to that giant. An Ulster University scholar doubts the link. Gulliver woke up. Belfast's giant is still asleep.",
+   "series": "Irish Stories",
+   "county": "Antrim",
+   "region": "North",
+   "category": "History",
+   "lat": 54.6496,
+   "lon": -5.9472,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cave_Hill._Belfast._County_Antrim,_Ireland-LCCN2002717366.tif?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cave_Hill._Belfast._County_Antrim,_Ireland-LCCN2002717366.tif?width=1280",
+     "caption": "1890s · Cave Hill, Belfast",
+     "license": "Public domain",
+     "author": "Photochrom print no. 12077 (number printed on the image)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Cave_Hill._Belfast._County_Antrim,_Ireland-LCCN2002717366.tif"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Belfast_Cave_Hill_(NBY_440790).jpg?width=1280",
+     "caption": "1900s · Cave Hill postcard",
+     "license": "Public domain",
+     "author": "Unknown artist",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Belfast_Cave_Hill_(NBY_440790).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carreck_Fergus_RMG_F0237.tiff?width=1280",
+     "caption": "c. 1700 · Collins sea chart",
+     "license": "Public domain",
+     "author": "Greenvile Collins (engraved chart 'Carreck Fergus')",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Carreck_Fergus_RMG_F0237.tiff"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jonathan_Swift_by_Charles_Jervas.jpg?width=1280",
+     "caption": "1710 · Swift, by Jervas",
+     "license": "Public domain",
+     "author": "Charles Jervas (c. 1675-1739), oil on canvas, c. 1710",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Jonathan_Swift_by_Charles_Jervas.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gullivers_travels.jpg?width=1280",
+     "caption": "1726 · Gulliver's Travels",
+     "license": "Public domain",
+     "author": "Benjamin Motte, London, 1726 (first edition, vol. 1): frontispiece engraved by Sturt and Sheppard, and title page",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Gullivers_travels.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diapositief_glaspositief_toverlantaarnplaat_%E2%80%93_reeks_010.831_%E2%80%93_Gullivers_reizen_I._%E2%80%93_naar_Lilliput_(naar_J._Swift)_(2e_verzameling)_%E2%80%93_nr._3.,_asset_azjNQmXJwARDbkcJrIeo66tm.jpg?width=1280",
+     "caption": "c. 1920 · Gulliver slide",
+     "license": "CC0",
+     "author": "Lichtbeelden Vereeniging, Amsterdam (distributor), glass lantern slide, series 010.831 'Gullivers reizen I. naar Lilliput', no. 3",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Diapositief_glaspositief_toverlantaarnplaat_%E2%80%93_reeks_010.831_%E2%80%93_Gullivers_reizen_I._%E2%80%93_naar_Lilliput_(naar_J._Swift)_(2e_verzameling)_%E2%80%93_nr._3.,_asset_azjNQmXJwARDbkcJrIeo66tm.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beat 1 (the sleeping giant on Cave Hill; framed as what locals see). Ireland.com, 'Cave…",
+     "url": "https://www.ireland.com/en-us/magazine/walking/cave-hill-walking-tour/"
+    },
+    {
+     "title": "Beat 1, second source. Wikipedia, 'Cavehill",
+     "url": "https://en.wikipedia.org/wiki/Cavehill"
+    },
+    {
+     "title": "Beat 2. Trinity College Dublin, Trinity Writers, Ian Campbell Ross, 'Jonathan Swift",
+     "url": "https://www.tcd.ie/trinitywriters/writers/jonathon-swift/"
+    },
+    {
+     "title": "Beat 3 (tradition, framed as 'Tradition says'). The Irish News, Mark Robinson (22 Nov 2026), 'Why…",
+     "url": "https://www.irishnews.com/news/northern-ireland/why-belfasts-cavehill-may-not-have-been-the-inspiration-behind-gullivers-travels-36OQ6BJIFFA6TDVNEOU6QJERRI/"
+    },
+    {
+     "title": "Beat 4. Title page of the first edition (photo)",
+     "url": "https://commons.wikimedia.org/wiki/File:Gullivers_travels.jpg"
+    },
+    {
+     "title": "Beats 5 and 6. Gulliver's Travels, Part I, ch. 1 (Project Gutenberg text)",
+     "url": "https://www.gutenberg.org/files/829/829-h/829-h.htm"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "ceide-fields",
    "title": "Ceide Fields",
    "hook": "Who laid stones under a bog in Mayo?",
@@ -5559,6 +5913,87 @@
     {
      "title": "Beat 7 (place name) and close. Wikipedia",
      "url": "https://heritageireland.ie/places-to-visit/ceide-fields/"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "celtic-fc-walfrid-ballymote",
+   "title": "Celtic Fc Walfrid Ballymote",
+   "hook": "Celtic began with a penny bowl of soup.",
+   "summary": "Celtic began with a penny bowl of soup. Its founder, Andrew Kerins, left Ballymote, County Sligo, at fifteen.",
+   "body": "Its founder, Andrew Kerins, left Ballymote, County Sligo, at fifteen. He became Brother Walfrid, a Marist teacher in Glasgow's poor East End.\n\nSo his school sold a bowl of soup and a slice of bread for a penny. He wrote of children who ate nothing for days except the school's free food.\n\nWhen the money ran low, he turned to football. In November 1887, in a Calton church hall, he helped found Celtic. Its circular named the main object: the dinner tables of our needy children. Ballymote named a park for him. Celtic was born of a penny bowl of soup.",
+   "series": "Irish Stories",
+   "county": "Sligo",
+   "region": "West Coast",
+   "category": "History",
+   "lat": 54.0896,
+   "lon": -8.5167,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Annan,_Thomas_-_Gallowgate_(Zeno_Fotografie).jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Annan,_Thomas_-_Gallowgate_(Zeno_Fotografie).jpg?width=1280",
+     "caption": "1868 · Gallowgate, Glasgow",
+     "license": "Public domain",
+     "author": "Thomas Annan (1829-1887), from 'The Old Closes and Streets of Glasgow'",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Annan,_Thomas_-_Gallowgate_(Zeno_Fotografie).jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/celtic-fc-walfrid-ballymote-ballymote.jpg",
+     "caption": "1792 · Ballymote Castle",
+     "license": "Public domain",
+     "author": "Thomas Medland (engraver) after T. Cocking, 'Ballymote Castle Pl.2. Co. Sligo', in Francis Grose, The Antiquities of Ireland, vol. 1 (pub.…",
+     "source_url": "https://archive.org/details/antiquitiesofire01gros/page/n302/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BrotherWalfrid(AndrewKerins).jpg?width=330",
+     "caption": "c. 1870 · Brother Walfrid",
+     "license": "Public domain",
+     "author": "Unknown photographer, c. 1870, via Wikimedia Commons",
+     "source_url": "https://commons.wikimedia.org/wiki/File:BrotherWalfrid(AndrewKerins).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Annan,_Thomas_-_Nahaufnahme,_Nr._29_Gallowgate_(Zeno_Fotografie).jpg?width=1280",
+     "caption": "c. 1870 · Close, Gallowgate",
+     "license": "Public domain",
+     "author": "Thomas Annan (1829-1887), from 'The Old Closes and Streets of Glasgow'",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Annan,_Thomas_-_Nahaufnahme,_Nr._29_Gallowgate_(Zeno_Fotografie).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CelticPark1894.jpg?width=1280",
+     "caption": "1894 · Celtic Park, Glasgow",
+     "license": "Public domain",
+     "author": "Unknown photographer, 7 April 1894, via Wikimedia Commons",
+     "source_url": "https://commons.wikimedia.org/wiki/File:CelticPark1894.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Celtic_fc_team_1888.jpg?width=960",
+     "caption": "1888 · An early Celtic team",
+     "license": "Public domain",
+     "author": "Unknown photographer, 1888, via Wikimedia Commons",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Celtic_fc_team_1888.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and thread (framing). Brother Walfrid's own letter to the Third Marquess of Bute, Sacred Hea…",
+     "url": "https://dspace.stir.ac.uk/bitstream/1893/34379/1/Faith%20Community%20Football%20-%20The%20Life%20of%20Brother%20Walfrid.pdf"
+    },
+    {
+     "title": "Beat 1, Ballymote and age fifteen. Independent Catholic News (Matt Moran, 10 Feb 2024)",
+     "url": "https://www.indcatholicnews.com/news/49103"
+    },
+    {
+     "title": "Beat 2, Marist Brother and teacher in the East End. The Irish Times (above)",
+     "url": "https://www.irishtimes.com/opinion/celtic-s-founder-an-irishman-s-diary-on-brother-walfrid-1.3903486"
+    },
+    {
+     "title": "Background (not in copy)",
+     "url": "https://www.thecelticwiki.com/?p=408"
     }
    ],
    "featured": false,
@@ -7566,6 +8001,87 @@
    "booking_url": null
   },
   {
+   "id": "crom-cruach-magh-slecht",
+   "title": "Crom Cruach Magh Slecht",
+   "hook": "A plain in Cavan is named for kneeling.",
+   "summary": "A plain in Cavan is named for kneeling. It is Magh Slecht, near Ballymagauran. An old poem says why.",
+   "body": "It is Magh Slecht, near Ballymagauran. An old poem says why. It says a golden idol, Crom Cruach, stood there with twelve of stone.\n\nFor milk and corn, it says, people gave up a third of their children. One Samhain night, King Tigernmas came to kneel there with all his host.\n\nThe annals say he died there, three-fourths of Ireland's men about him. From that kneeling, they say, the plain got its name.\n\nLong after, the poem says, Patrick took a sledgehammer to the idol, top to toe. Whatever stood there, the gold is gone. The name for kneeling stayed.",
+   "series": "Irish Stories",
+   "county": "Cavan",
+   "region": "North",
+   "category": "History",
+   "lat": 54.068,
+   "lon": -7.6811,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baronies_of_Cavan.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baronies_of_Cavan.jpg?width=1280",
+     "caption": "1900 · County Cavan map",
+     "license": "Public domain",
+     "author": "P. W. Joyce, Atlas and Cyclopedia of Ireland (New York: Murphy & McCarthy, 1900), p. 50",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Baronies_of_Cavan.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/crom-cruach-magh-slecht-gwynn19.jpg",
+     "caption": "1924 · Mag Slecht poem",
+     "license": "Public domain",
+     "author": "Edward Gwynn (ed. and trans.), The Metrical Dindshenchas, Part IV (1924), poem 'Mag Slecht'",
+     "source_url": "https://archive.org/details/metricaldindsenc04royauoft/page/n32/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/crom-cruach-magh-slecht-gwynn23.jpg",
+     "caption": "1924 · Mag Slecht, p. 23",
+     "license": "Public domain",
+     "author": "Edward Gwynn (ed. and trans.), The Metrical Dindshenchas, Part IV (1924), poem 'Mag Slecht'",
+     "source_url": "https://archive.org/details/metricaldindsenc04royauoft/page/n36/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/crom-cruach-magh-slecht-gwynn21.jpg",
+     "caption": "1924 · Mag Slecht, p. 21",
+     "license": "Public domain",
+     "author": "Edward Gwynn (ed. and trans.), The Metrical Dindshenchas, Part IV (1924), poem 'Mag Slecht'",
+     "source_url": "https://archive.org/details/metricaldindsenc04royauoft/page/n34/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/crom-cruach-magh-slecht-fm43.jpg",
+     "caption": "1856 · Four Masters, p. 43",
+     "license": "Public domain",
+     "author": "John O'Donovan (ed. and trans.), Annals of the Kingdom of Ireland by the Four Masters, vol. 1 (1856), p. 43",
+     "source_url": "https://archive.org/details/annalsofkingdomo01ocleuoft/page/n118/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/crom-cruach-magh-slecht-stokes91.jpg",
+     "caption": "1887 · Tripartite Life, p. 91",
+     "license": "Public domain",
+     "author": "Whitley Stokes, The Tripartite Life of Patrick (1887), part I, p. 91",
+     "source_url": "https://archive.org/details/tripartitepatrick00stokuoft/page/n301/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook, the name. Annals of the Four Masters, trans. O'Donovan (1856), vol. 1, p. 43, A.M. 3656",
+     "url": "https://archive.org/details/annalsofkingdomo01ocleuoft/page/n118/mode/1up"
+    },
+    {
+     "title": "Beat 2, idol. Gwynn (1924), poem 'Mag Slecht', p. 19",
+     "url": "https://celt.ucc.ie/published/T106500D/text007.html"
+    },
+    {
+     "title": "Beat 4 (solemn). Gwynn (1924), p. 21",
+     "url": "https://archive.org/details/metricaldindsenc04royauoft/page/n34/mode/1up"
+    },
+    {
+     "title": "Close. No source records the gold idol surviving; the stories end with it beaten (poem) or its de…",
+     "url": "https://en.wikipedia.org/wiki/Magh_Sl%C3%A9cht"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "crown-jewels-1907",
    "title": "The theft of the Irish Crown Jewels",
    "hook": "Ireland's crown jewels vanished in 1907. Never found.",
@@ -7793,6 +8309,113 @@
    "booking_url": null
   },
   {
+   "id": "dalkey-atmospheric-railway",
+   "title": "Dalkey Atmospheric Railway",
+   "hook": "In Dalkey, air once pushed trains uphill.",
+   "summary": "In Dalkey, air once pushed trains uphill. From 1844, trains climbed out of Kingstown with no engine aboard.",
+   "body": "From 1844, trains climbed out of Kingstown with no engine aboard. A pipe lay between the rails, and an engine at the top pumped out its air.\n\nSo the air behind a piston pushed the train up. Gravity brought it back. France sent an engineer to study it. A London paper said Bavaria's king did too.\n\nThen Isambard Kingdom Brunel came and made several experiments on it. Convinced, he chose it for his new South Devon Railway in England.\n\nThere, it was abandoned after about twelve months. Dalkey's own air trains outlasted his. They ran ten years, until steam took over in 1854.",
+   "series": "Irish Stories",
+   "county": "Dublin",
+   "region": "Dublin",
+   "category": "History",
+   "lat": 53.276,
+   "lon": -6.104,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Samuda_Armospheric_pipe.png?width=1280",
+   "gallery": [
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/dalkey-atmospheric-railway-iln-page.jpg",
+     "caption": "1844 · Illustrated London News",
+     "license": "Public domain",
+     "author": "Illustrated London News, 6 Jan 1844, p. 16 (engravings after sketches by James Mahony)",
+     "source_url": "https://archive.org/details/gri_33125012614802/page/n23/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/dalkey-atmospheric-railway-iln-station.jpg",
+     "caption": "1844 · The atmospheric line",
+     "license": "Public domain",
+     "author": "After James Mahony, Illustrated London News, 6 Jan 1844, p. 16",
+     "source_url": "https://archive.org/details/gri_33125012614802/page/n23/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Samuda_Armospheric_pipe.png?width=1280",
+     "caption": "1841 · The pipe in section",
+     "license": "Public domain",
+     "author": "J. W. Lowry, from Samuda, A Treatise on the Adaptation of Atmospheric Pressure to the Purposes of Locomotion on Railways (1841), fig. 4",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Samuda_Armospheric_pipe.png"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/dalkey-atmospheric-railway-mallet.jpg",
+     "caption": "1844 · Mallet's report, Paris",
+     "license": "Public domain",
+     "author": "M. Mallet, Inspecteur divisionnaire des Ponts et Chaussées, title page",
+     "source_url": "https://archive.org/details/rapportsurleche00mallgoog/page/n9/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/dalkey-atmospheric-railway-brunel-letter.jpg",
+     "caption": "1845 · Brunel's letter, p. 146",
+     "license": "Public domain",
+     "author": "I. K. Brunel, letter of 31 March 1845, printed in The Life of Isambard Kingdom Brunel (1870), p. 146",
+     "source_url": "https://archive.org/details/lifeofisambardki00brunuoft/page/146/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/dalkey-atmospheric-railway-brunel-devon.jpg",
+     "caption": "1870 · Life of Brunel, p. 131",
+     "license": "Public domain",
+     "author": "The Life of Isambard Kingdom Brunel (1870), p. 131",
+     "source_url": "https://archive.org/details/lifeofisambardki00brunuoft/page/131/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/dalkey-atmospheric-railway-iln-start.jpg",
+     "caption": "1844 · Starting the train",
+     "license": "Public domain",
+     "author": "After James Mahony, Illustrated London News, 6 Jan 1844, p. 16",
+     "source_url": "https://archive.org/details/gri_33125012614802/page/n23/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/dalkey-atmospheric-railway-iln-figs.jpg",
+     "caption": "1844 · Pipe and piston",
+     "license": "Public domain",
+     "author": "Illustrated London News, 6 Jan 1844, p. 16, figs. 1 and 2",
+     "source_url": "https://archive.org/details/gri_33125012614802/page/n23/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "NARRATIVE",
+     "url": "https://en.wikipedia.org/wiki/Dalkey_Atmospheric_Railway"
+    },
+    {
+     "title": "Beat 2, pipe between the rails, engine at Dalkey pumping out the air. Wikipedia (above)",
+     "url": "https://www.gutenberg.org/ebooks/41210"
+    },
+    {
+     "title": "Beat 3, air behind the piston pushes the train; gravity on the way back. Life of Brunel (1870)",
+     "url": "https://archive.org/details/gri_33125011176779"
+    },
+    {
+     "title": "Beat 4, France and Bavaria sent engineers. Wikipedia",
+     "url": "https://archive.org/details/rapportsurleche00mallgoog"
+    },
+    {
+     "title": "Beat 5, Brunel tested it at Dalkey (his own words). Brunel's letter of 31 March 1845 to the Selec…",
+     "url": "https://archive.org/details/lifeofisambardki00brunuoft/page/146/mode/1up"
+    },
+    {
+     "title": "Beat 6, convinced, he chose it for the South Devon Railway. Brunel's report to the South Devon di…",
+     "url": "https://en.wikipedia.org/wiki/South_Devon_Railway_Company"
+    },
+    {
+     "title": "Beat 7, abandoned after about twelve months. Life p. 131 (object)",
+     "url": "https://archive.org/details/lifeofisambardki00brunuoft/page/131/mode/1up"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "dalkey-seven-castles",
    "title": "Dalkey Seven Castles",
    "hook": "Why is Dalkey's town hall a castle?",
@@ -7882,6 +8505,114 @@
     {
      "title": "Beat 6, Burke's General Armory (1884), Internet Archive full text, entries 'Chevers (Ballyhaly ..…",
      "url": "https://archive.org/details/generalarmoryofe00burk"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "danny-boy-limavady",
+   "title": "Danny Boy Limavady",
+   "hook": "Limavady's most famous tune once had no name.",
+   "summary": "Limavady's most famous tune once had no name. Jane Ross collected old airs in the town. Tradition says she heard this one from a fiddler.",
+   "body": "Jane Ross collected old airs in the town. Tradition says she heard this one from a fiddler. She sent it to George Petrie in Dublin, remarking only that it was very old.\n\nHe printed it in 1855, without words, headed: Name unknown. Over fifty years later, an English barrister, Fred Weatherly, wrote a song.\n\nThen his sister-in-law in Colorado suggested the old Limavady air. So he reshaped his words to fit, and the song came out in 1913. Its cover credits the music only to an old Irish air. Today the world knows Limavady's tune by name: Danny Boy.",
+   "series": "Irish Stories",
+   "county": "Derry",
+   "region": "North",
+   "category": "History",
+   "lat": 55.053,
+   "lon": -6.946,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederic_Weatherly_from_Lute_(April_1895).jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/danny-boy-limavady-name1855.jpg",
+     "caption": "1855 · Petrie, p. 57",
+     "license": "Public domain",
+     "author": "George Petrie (1790-1866), ed.",
+     "source_url": "https://archive.org/details/petriecollection01petr/page/n84/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/danny-boy-limavady-index1855.jpg",
+     "caption": "1855 · Petrie's index",
+     "license": "Public domain",
+     "author": "George Petrie (1790-1866), ed.",
+     "source_url": "https://archive.org/details/petriecollection01petr/page/n24/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/danny-boy-limavady-title1855.jpg",
+     "caption": "1855 · The Petrie Collection",
+     "license": "Public domain",
+     "author": "George Petrie (1790-1866), ed.",
+     "source_url": "https://archive.org/details/petriecollection01petr/page/n4/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederic_Weatherly_from_Lute_(April_1895).jpg?width=1280",
+     "caption": "1895 · Fred Weatherly",
+     "license": "Public domain",
+     "author": "Unknown photographer, published in The Lute, April 1895 (Commons: date 'before 8 September 1929')",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Frederic_Weatherly_from_Lute_(April_1895).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ouray,_Colo_LCCN2007661980.tif?width=1280",
+     "caption": "1910 · Ouray, Colorado",
+     "license": "Public domain",
+     "author": "J. P. Davis, Montrose, Colorado (print reads 'Ouray Colo / Copyrighted July 1910 / by J. P. Davis Montrose Colo')",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Ouray,_Colo_LCCN2007661980.tif"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/danny-boy-limavady-cce1913.jpg",
+     "caption": "Copyright register · 1913",
+     "license": "Public domain",
+     "author": "US Copyright Office, Catalog of Copyright Entries 1913, Musical Compositions, entry 25922",
+     "source_url": "https://archive.org/details/catalogofcopyrig82libr/page/n730/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/danny-boy-limavady-cover.jpg",
+     "caption": "Danny Boy sheet music · later US printing",
+     "license": "Public domain",
+     "author": "Boosey & Co., New York",
+     "source_url": "https://archive.org/details/sm_dannyboy/page/n1/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beat 3. Petrie (1855), vol. 1, p. 57, heading in black letter",
+     "url": "https://archive.org/details/petriecollection01petr/page/n84/mode/1up"
+    },
+    {
+     "title": "Hook and beat 3, second sources. Wikipedia, 'Londonderry Air",
+     "url": "https://en.wikipedia.org/wiki/Londonderry_Air"
+    },
+    {
+     "title": "Beat 1, Jane Ross collected airs in Limavady. Petrie (1855), index p. xxi, 'Anonymous Airs",
+     "url": "https://archive.org/details/petriecollection01petr/page/n24/mode/1up"
+    },
+    {
+     "title": "Beat 1, the fiddler (tradition, framed as 'Tradition says'). RTE Culture, Gerard Hanberry (2019)",
+     "url": "https://www.rte.ie/culture/2019/0424/1045330-danny-boy"
+    },
+    {
+     "title": "Beat 1, second source for the tradition and the date conflict. NI Community Heritage Archive",
+     "url": "https://niarchive.org/?p=8710"
+    },
+    {
+     "title": "Beat 2. Petrie (1855), p. 57",
+     "url": "https://archive.org/details/petriecollection01petr/page/n4/mode/1up"
+    },
+    {
+     "title": "Beat 4. Wikipedia, 'Frederic Weatherly",
+     "url": "https://en.wikipedia.org/wiki/Frederic_Weatherly"
+    },
+    {
+     "title": "Beat 5. CBS News (31 Dec 2013)",
+     "url": "https://www.cbsnews.com/news/surprising-origins-of-100-year-old-danny-boy"
+    },
+    {
+     "title": "Beat 6. Sheet-music cover",
+     "url": "https://archive.org/details/sm_dannyboy/page/n1/mode/1up"
     }
    ],
    "featured": false,
@@ -12911,6 +13642,102 @@
    "booking_url": null
   },
   {
+   "id": "great-auk-waterford",
+   "title": "Great Auk Waterford",
+   "hook": "A Waterford fisherman caught a penguin with sprats.",
+   "summary": "A Waterford fisherman caught a penguin with sprats. Off Ballymacaw in May 1834, one half-starved seabird swam near his boat.",
+   "body": "Off Ballymacaw in May 1834, one half-starved seabird swam near his boat. He threw it sprats, and a landing net did the rest.\n\nIt was a great auk, a flightless seabird. Locals called it a penguin. The fisherman fed it potatoes mashed in milk, and sold it ten days later.\n\nSent on to County Wexford, it lived about four months. When it died, a Waterford doctor preserved it. In 1844 he gave it to Trinity College.\n\nThat same year, the last known pair was killed on Eldey, off Iceland. Trinity still keeps that penguin, and calls it Ireland's last great auk.",
+   "series": "Irish Stories",
+   "county": "Waterford",
+   "region": "South",
+   "category": "History",
+   "lat": 52.1474,
+   "lon": -7.0438,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/341_Great_Auk.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/341_Great_Auk.jpg?width=1280",
+     "caption": "c. 1836 · Audubon, Great Auk",
+     "license": "Public domain",
+     "author": "John James Audubon, The Birds of America, plate 341 (Havell edition)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:341_Great_Auk.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/great-auk-waterford-thompson.jpg",
+     "caption": "1851 · Thompson, Birds, vol. 3",
+     "license": "Public domain",
+     "author": "William Thompson, The Natural History of Ireland, vol. 3 (1851), p. 238",
+     "source_url": "https://archive.org/details/naturalhistoryof03thom/page/238/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/great-auk-waterford-ussher359.jpg",
+     "caption": "1900 · Birds of Ireland, p. 359",
+     "license": "Public domain",
+     "author": "R. J. Ussher and R. Warren, The Birds of Ireland (1900), p. 359",
+     "source_url": "https://archive.org/details/birdsofirelandac00ussh/page/359/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alca_Impennis_by_John_Gould.jpg?width=1280",
+     "caption": "c. 1870 · Gould, Alca impennis",
+     "license": "Public domain",
+     "author": "John Gould, hand-coloured lithograph 'ALCA IMPENNIS.', The Birds of Great Britain (1862-1873)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Alca_Impennis_by_John_Gould.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Extinctbirds1907_P38_Alca_impennis0367.png?width=1280",
+     "caption": "1907 · Extinct Birds, plate 38",
+     "license": "Public domain",
+     "author": "John Gerrard Keulemans, Walter Rothschild, Extinct Birds (London, 1907), plate 38",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Extinctbirds1907_P38_Alca_impennis0367.png"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/great-auk-waterford-ussher358.jpg",
+     "caption": "1900 · The Birds of Ireland",
+     "license": "Public domain",
+     "author": "R. J. Ussher and R. Warren, The Birds of Ireland (1900), p. 358",
+     "source_url": "https://archive.org/details/birdsofirelandac00ussh/page/358/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alca_impennis_Keulemans.jpg?width=1280",
+     "caption": "1902 · Keulemans, Great Auk",
+     "license": "Public domain",
+     "author": "John Gerrard Keulemans (1842-1912), chromolithograph, 1902",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Alca_impennis_Keulemans.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beats 1-2. William Thompson, The Natural History of Ireland, vol. 3 (1851), p. 238 (primary)",
+     "url": "https://archive.org/details/birdsofirelandac00ussh/page/359/mode/1up"
+    },
+    {
+     "title": "Beat 3. The Canadian Encyclopedia, 'Great Auk",
+     "url": "https://thecanadianencyclopedia.ca/en/article/great-auk"
+    },
+    {
+     "title": "Beat 4. Thompson (1851), p. 238",
+     "url": "https://archive.org/details/naturalhistoryof03thom/page/238/mode/1up"
+    },
+    {
+     "title": "Beat 5. Thompson (1851), p. 238",
+     "url": "https://waterfordtreasures.com/waterford-and-the-last-great-auk-of-ireland/"
+    },
+    {
+     "title": "Beat 6. Ussher and Warren (1900), p. 359",
+     "url": "https://www.tcd.ie/news_events/articles/irelands-last-great-auk-in-trinity-undergoes-conservation-treatment/"
+    },
+    {
+     "title": "Close. TCD Zoology, 'The Zoological Museum Collection",
+     "url": "https://www.tcd.ie/zoology/museum/the-collection/"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "great-blasket",
    "title": "Great Blasket Island",
    "hook": "A Kerry islander wrote his island's last line.",
@@ -15258,6 +16085,99 @@
     {
      "title": "'The Huguenot Cemetery ... is a small cemetery dating from 1693 located near St. Stephen's Green,…",
      "url": "https://en.wikipedia.org/wiki/Huguenot_Cemetery,_Dublin"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "humanity-dick-martin",
+   "title": "Humanity Dick Martin",
+   "hook": "Did a donkey testify for Galway's Humanity Dick?",
+   "summary": "Did a donkey testify for Galway's Humanity Dick? Richard Martin sat in parliament for Galway.",
+   "body": "Richard Martin sat in parliament for Galway. His friend George IV first called him Humanity Martin.\n\nHe lived up to it in 1822, with a law to protect horses, cattle and asses. Within weeks, he had a London street seller convicted of beating a donkey.\n\nBut London laughed at his law. A comic song told of Bill Burn, whose donkey is ordered into court.\n\nA painting later showed the scene, and the legend stuck. Yet one lawyer found no 1822 report of a donkey in court. So it seems the donkey testified only in a song. The tale still follows Humanity Dick.",
+   "series": "Irish Stories",
+   "county": "Galway",
+   "region": "West Coast",
+   "category": "History",
+   "lat": 53.4602,
+   "lon": -9.8627,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trial_of_Bill_Burns.jpg?width=500",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trial_of_Bill_Burns.jpg?width=500",
+     "caption": "c. 1838 · Trial of Bill Burn",
+     "license": "Public domain",
+     "author": "P. Mathews (painting, in or just after August 1838)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Trial_of_Bill_Burns.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/humanity-dick-martin-portrait.jpg",
+     "caption": "1924 · Richard Martin",
+     "license": "Public domain",
+     "author": "Frontispiece in Sydney H. Coleman, Humane Society Leaders in America (1924)",
+     "source_url": "https://archive.org/details/humanesocietylea00cole/page/n5/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/humanity-dick-martin-coleman.jpg",
+     "caption": "1924 · Coleman, p. 24",
+     "license": "Public domain",
+     "author": "Sydney H. Coleman (1924), p. 24",
+     "source_url": "https://archive.org/details/humanesocietylea00cole/page/n25/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/humanity-dick-martin-act.jpg",
+     "caption": "1822 · Martin's Act, c. 71",
+     "license": "Public domain",
+     "author": "King's printers, 1822",
+     "source_url": "https://archive.org/details/np212725_0008/page/n856/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caricature_of_R._Martin,_W._Kitchiner,_S._Phillips_Eady_Wellcome_L0015782.jpg?width=1280",
+     "caption": "1824 · Martin's Bill cartoon",
+     "license": "CC BY 4.0",
+     "author": "Published by J. Walker, London, 1824 · Wellcome Collection",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Caricature_of_R._Martin,_W._Kitchiner,_S._Phillips_Eady_Wellcome_L0015782.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/humanity-dick-martin-song.jpg",
+     "caption": "1890 · Notes and Queries",
+     "license": "Public domain",
+     "author": "Notes and Queries, 4 Jan 1890, p. 11",
+     "source_url": "https://archive.org/details/s7notesqueries09londuoft/page/n18/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Question and answer. Q",
+     "url": "https://www.irishtimes.com/opinion/an-irish-diary/2024/06/12/animal-cracker-frank-mcnally-on-humanity-dick-martin-and-200-years-of-the-spca"
+    },
+    {
+     "title": "Beat 1. Dictionary of National Biography (W. P. Courtney, vol. 36, 1893)",
+     "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Martin,_Richard_(1754-1834)"
+    },
+    {
+     "title": "Beat 2. DNB",
+     "url": "https://archive.org/details/humanesocietylea00cole/page/n25/mode/1up"
+    },
+    {
+     "title": "Beat 3, primary source",
+     "url": "https://archive.org/details/np212725_0008/page/n856/mode/1up"
+    },
+    {
+     "title": "Beat 4. UK Centre for Animal Law (A-LAW), Lior Harish, 'The trial of Bill Burn – myth and facts',…",
+     "url": "https://www.alaw.org.uk/blog/2025/07/22/the-trial-of-bill-burn-myth-and-facts/"
+    },
+    {
+     "title": "Beat 5 (cartoon) and beat 6 (song page). Beat 5 'But London laughed at his law",
+     "url": "https://archive.org/details/s7notesqueries09londuoft/page/n18/mode/1up"
+    },
+    {
+     "title": "Beat 7. Commons, File",
+     "url": "https://commons.wikimedia.org/wiki/File:Trial_of_Bill_Burns.jpg"
     }
    ],
    "featured": false,
@@ -18214,6 +19134,96 @@
    "booking_url": null
   },
   {
+   "id": "kings-queens-county",
+   "title": "Kings Queens County",
+   "hook": "Who was the king in King's County?",
+   "summary": "Who was the king in King's County? He was Philip of Spain, and King's County is today's Offaly.",
+   "body": "He was Philip of Spain, and King's County is today's Offaly. Queen Mary Tudor married him in 1554, making him king of Ireland beside her.\n\nEnglish forces had already seized the O'More and O'Connor lands. So a new law made those lands King's County and Queen's County, today's Laois.\n\nEnglish forts became Maryborough, now Portlaoise, and Philipstown, now Daingean. The families who lost the land fought back for decades, and many died.\n\nThe names lasted, but in 1920 King's County Council renamed itself Offaly. Officials replied that it could not rename the county. After independence, Offaly dropped the king, and Laois the queen.",
+   "series": "Irish Stories",
+   "county": "Offaly",
+   "region": "East & Midlands",
+   "category": "History",
+   "lat": 53.295,
+   "lon": -7.292,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Philip_II.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Philip_II.jpg?width=1280",
+     "caption": "1551 · Philip of Spain",
+     "license": "Public domain",
+     "author": "Titian, Philip II in armour (1551), Museo del Prado",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Philip_II.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maria_Tudor1.jpg?width=1280",
+     "caption": "1554 · Mary Tudor",
+     "license": "Public domain",
+     "author": "Antonis Mor, Queen Mary I (1554), Museo del Prado",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Maria_Tudor1.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Countie_of_Leinster_with_the_citie_Dublin_described_-_Performed_by_John_Speed_%3B_Iodocus_Hondius_caelavit_-_btv1b53056982f_(1_of_2).jpg?width=1280",
+     "caption": "1610 · Speed's Leinster",
+     "license": "Public domain",
+     "author": "John Speed, engraved by Jodocus Hondius",
+     "source_url": "https://commons.wikimedia.org/wiki/File:The_Countie_of_Leinster_with_the_citie_Dublin_described_-_Performed_by_John_Speed_%3B_Iodocus_Hondius_caelavit_-_btv1b53056982f_(1_of_2).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/King%27s_County,_Queen%27s_County_and_Kildare_County_-_By_H._Moll_Geographer_-_btv1b53056779d.jpg?width=1280",
+     "caption": "1728 · Moll's county map",
+     "license": "Public domain",
+     "author": "Herman Moll, Geographer",
+     "source_url": "https://commons.wikimedia.org/wiki/File:King%27s_County,_Queen%27s_County_and_Kildare_County_-_By_H._Moll_Geographer_-_btv1b53056779d.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/kings-queens-county-lewis.jpg",
+     "caption": "1847 · Lewis, King's County",
+     "license": "Public domain",
+     "author": "Samuel Lewis, A Topographical Dictionary of Ireland, 2nd ed. (1847), vol. II, p. 184",
+     "source_url": "https://archive.org/details/topographicaldic02inlewi/page/n191/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beat 1 (Philip, King's County = Offaly). Wikipedia, County Offaly",
+     "url": "https://en.wikipedia.org/wiki/County_Offaly"
+    },
+    {
+     "title": "Beat 2 (1554 marriage; king of Ireland beside her). Winchester Cathedral, Queen Mary Chair",
+     "url": "https://www.winchester-cathedral.org.uk/queen-mary-chair/"
+    },
+    {
+     "title": "Beat 3 (lands already seized; solemn). Laois County Council, History of Laois (archived 7 Sep 2021)",
+     "url": "https://web.archive.org/web/20210907190622/https://laois.ie/departments/heritage/history-of-laois/"
+    },
+    {
+     "title": "Beat 4 (a new law made the lands King's and Queen's County; Queen's County = Laois). Wikipedia, S…",
+     "url": "https://en.wikipedia.org/wiki/Settlement_of_Laois_and_Offaly_Act_1556"
+    },
+    {
+     "title": "Beat 5 (forts became Maryborough, now Portlaoise, and Philipstown, now Daingean). NIAH, Fort of M…",
+     "url": "https://www.buildingsofireland.ie/buildings-search/building/12504200/fort-of-maryborough-church-street-church-avenue-maryborough-portlaoise-laois"
+    },
+    {
+     "title": "Beat 6 (resistance for decades, many died; solemn). Lewis 1847, vol. II, p. 184 (on screen)",
+     "url": "https://archive.org/details/topographicaldic02inlewi/page/n191/mode/1up"
+    },
+    {
+     "title": "Beat 7 (1920 council vote; officials said it could not rename the county). Offaly Archives, Minut…",
+     "url": "https://www.offalyarchives.com/index.php/minute-book-2-1"
+    },
+    {
+     "title": "Close (after independence, Offaly dropped the king and Laois the queen). Laois County Council",
+     "url": "https://en.wikipedia.org/wiki/County_Laois"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "kingstown-railway-1834",
    "title": "Kingstown Railway 1834",
    "hook": "Ireland's first trains: steady enough for handwriting?",
@@ -18670,6 +19680,196 @@
    ],
    "featured": true,
    "is_free_preview": true,
+   "booking_url": null
+  },
+  {
+   "id": "labhraidh-horse-ears",
+   "title": "Labhraidh Horse Ears",
+   "hook": "Leinster's legendary king hid a horse's ears.",
+   "summary": "Leinster's legendary king hid a horse's ears. He was Labhraidh Loingseach. Legend ties him to Dinn Rí, by Leighlinbridge, Carlow.",
+   "body": "He was Labhraidh Loingseach. Legend ties him to Dinn Rí, by Leighlinbridge, Carlow. To hide the ears, Keating wrote around 1634, he killed each barber drawn by lot.\n\nOne year the lot fell on a widow's only son. She begged for his life. Spared, he swore silence, but the secret made him ill.\n\nA druid sent him to tell the first tree he met: a willow. Later the harper Craiftine cut that willow for a new harp.\n\nWhenever he played, it seemed to sing: two horse's ears on Labhraidh. Sorry for those he had killed, the king never hid his ears again.",
+   "series": "Irish Stories",
+   "county": "Carlow",
+   "region": "East & Midlands",
+   "category": "History",
+   "lat": 52.7364,
+   "lon": -6.9725,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trinity_College,_Brian_Boro%27s_Harp,_Dublin_City,_Co._Dublin_(28907881440).jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/labhraidh-horse-ears-keat173.jpg",
+     "caption": "1908 · Keating's History, p. 173",
+     "license": "Public domain",
+     "author": "Geoffrey Keating (c. 1634), transl. Patrick S. Dinneen, Foras Feasa ar Éirinn / The History of Ireland, vol. 2 (1908), p. 173, sect. XXX",
+     "source_url": "https://archive.org/details/forasfeasaareiri0000unse/page/173/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/labhraidh-horse-ears-dinnree.jpg",
+     "caption": "1913 · Dinn Rí, Joyce after Hall",
+     "license": "Public domain",
+     "author": "Wood engraving, Fig. 208 in P. W. Joyce, A Social History of Ancient Ireland, 2nd ed. (1913), vol. 2, p. 95, after Mr and Mrs S. C. Hall…",
+     "source_url": "https://archive.org/details/socialhistory2nd02joycuoft/page/95/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/labhraidh-horse-ears-ken219.jpg",
+     "caption": "1891 · Kennedy, Irish Celts p. 219",
+     "license": "Public domain",
+     "author": "Patrick Kennedy, Legendary Fictions of the Irish Celts (1866",
+     "source_url": "https://archive.org/details/legendaryfiction00kenniala/page/219/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/labhraidh-horse-ears-carlow.jpg",
+     "caption": "1846 · Carlow, Hall's Ireland",
+     "license": "Public domain",
+     "author": "William Harvey (drawing), engraved for Mr and Mrs S. C. Hall, Ireland: its Scenery, Character, &c., vol. 1 (1846), p. 401, 'Carlow and…",
+     "source_url": "https://archive.org/details/b22012709_0001/page/401/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/labhraidh-horse-ears-ken222.jpg",
+     "caption": "1891 · Kennedy, Irish Celts p. 222",
+     "license": "Public domain",
+     "author": "Patrick Kennedy, Legendary Fictions of the Irish Celts (1866",
+     "source_url": "https://archive.org/details/legendaryfiction00kenniala/page/222/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trinity_College,_Brian_Boro%27s_Harp,_Dublin_City,_Co._Dublin_(28907881440).jpg?width=1280",
+     "caption": "1865–1914 · Old Irish harp, Trinity",
+     "license": "Public domain",
+     "author": "Robert French, Lawrence Photograph Collection, National Library of Ireland, L_ROY_04794 (between c. 1865 and 1914)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Trinity_College,_Brian_Boro%27s_Harp,_Dublin_City,_Co._Dublin_(28907881440).jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/labhraidh-horse-ears-keat175.jpg",
+     "caption": "1908 · Keating's History, p. 175",
+     "license": "Public domain",
+     "author": "Geoffrey Keating (c. 1634), transl. Patrick S. Dinneen, Foras Feasa ar Éirinn / The History of Ireland, vol. 2 (1908), p. 175, sect. XXX",
+     "source_url": "https://archive.org/details/forasfeasaareiri0000unse/page/175/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook, beats 2-8 (the whole tale, and its single source). Geoffrey Keating, Foras Feasa ar Éirinn,…",
+     "url": "https://archive.org/details/forasfeasaareiri0000unse/page/173/mode/1up"
+    },
+    {
+     "title": "Second translation of the same Keating passage (independent of Dinneen). Keating, transl. John O'…",
+     "url": "https://archive.org/details/forasfeasaareiri00keat"
+    },
+    {
+     "title": "Beat 2 date 'around 1634' and Keating as author. Wikipedia, Foras Feasa ar Éirinn",
+     "url": "https://en.wikipedia.org/wiki/Foras_Feasa_ar_%C3%89irinn"
+    },
+    {
+     "title": "Hook 'Leinster's legendary king'. Wikipedia, Labraid Loingsech",
+     "url": "https://en.wikipedia.org/wiki/Labraid_Loingsech"
+    },
+    {
+     "title": "Beat 1 'Legend ties him to Dinn Rí, a fort by Leighlinbridge, Carlow.' Joyce, A Social History of…",
+     "url": "https://www.logainm.ie/en/1417738"
+    },
+    {
+     "title": "Beat 1 second source for Dinn Rí at Leighlinbridge and the Labraid link. UCC Irish Sagas Online,…",
+     "url": "https://iso.ucc.ie/Orgain-rig/Orgain-rig-background.html"
+    },
+    {
+     "title": "Independent folk telling (beats 3 and 5, objects ken219 and ken222). Patrick Kennedy, Legendary F…",
+     "url": "https://archive.org/details/legendaryfiction00kenniala/page/219/mode/1up"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "lartigue-monorail-listowel",
+   "title": "Lartigue Monorail Listowel",
+   "hook": "County Kerry's train told you where to sit.",
+   "summary": "County Kerry's train told you where to sit. The Lartigue linked Listowel and Ballybunion from 1888, on a single raised rail.",
+   "body": "The Lartigue linked Listowel and Ballybunion from 1888, on a single raised rail. So everything hung down both sides, like saddlebags. Even the engine had two boilers.\n\nBut each side had to weigh the same, or the wagons could tip. A Listowel teacher recalled the guard working hard to fill the right seats.\n\nEven cattle counted: folklore says one cow needed two calves opposite. On the wrong side, you climbed steps over the rail at a station.\n\nCivil War damage hurt the railway. The last train ran in 1924. For 36 years, where you sat helped keep a Kerry train upright.",
+   "series": "Irish Stories",
+   "county": "Kerry",
+   "region": "South",
+   "category": "History",
+   "lat": 52.447,
+   "lon": -9.486,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schweiger-Lerchenfeld_Fl%C3%BCgelrad_732.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/lartigue-monorail-listowel-iln.jpg",
+     "caption": "1888 · Illustrated London News",
+     "license": "Public domain",
+     "author": "The Illustrated London News, 10 March 1888, p. 246, 'Opening of the Lartigue Single-Line Railway'",
+     "source_url": "https://archive.org/details/sim_illustrated-london-news_1888-03-10_92_2551/page/n11/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/lartigue-monorail-listowel-engine.jpg",
+     "caption": "1888 · Lartigue engine drawing",
+     "license": "Public domain",
+     "author": "Scientific American Supplement no. 640 (7 Apr 1888), p. 10216, Fig. 1, after The Engineer",
+     "source_url": "https://archive.org/details/sim_scientific-american-supplement_1888-04-07_25_640/page/n1/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schweiger-Lerchenfeld_Fl%C3%BCgelrad_732.jpg?width=1280",
+     "caption": "1894 · Lartigue train, Kerry",
+     "license": "Public domain",
+     "author": "Amand von Schweiger-Lerchenfeld, Vom rollenden Flügelrad (Hartleben, Vienna 1894), p. 732",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Schweiger-Lerchenfeld_Fl%C3%BCgelrad_732.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monorail,_Ireland_QE1_44.jpg?width=1280",
+     "caption": "1899 · Turntable, Ballybunion",
+     "license": "Public domain",
+     "author": "The Queen's Empire, vol. 1 (Cassell, London 1899)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Monorail,_Ireland_QE1_44.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/lartigue-monorail-listowel-steps.jpg",
+     "caption": "1888 · Van with crossing steps",
+     "license": "Public domain",
+     "author": "Scientific American Supplement no. 640 (7 Apr 1888), p. 10216, Figs. 2-3, after The Engineer",
+     "source_url": "https://archive.org/details/sim_scientific-american-supplement_1888-04-07_25_640/page/n1/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook ('This Kerry train told you where to sit.'). RTÉ Archives (Newsbeat, broadcast 7 December 19…",
+     "url": "https://www.rte.ie/archives/2019/1203/1096718-lartigue-monorail-kerry/"
+    },
+    {
+     "title": "Beat 1 (the Lartigue linked Listowel and Ballybunion from 1888, on a single raised rail). Primary",
+     "url": "https://archive.org/details/sim_illustrated-london-news_1888-03-10_92_2551/page/n10/mode/1up"
+    },
+    {
+     "title": "Beat 2 (so everything hung down both sides, like saddlebags; even the engine had two boilers). Th…",
+     "url": "https://archive.org/details/sim_scientific-american-supplement_1888-04-07_25_640/page/n0/mode/1up"
+    },
+    {
+     "title": "Beat 3 (each side had to weigh the same, or the wagons could tip). Wikipedia, Lartigue Monorail",
+     "url": "https://www.duchas.ie/en/cbes/4613716/4611808/4643347"
+    },
+    {
+     "title": "Beat 5 (even cattle counted",
+     "url": "https://www.ballybunion.ie/history-and-folklore/lartigue-monorail.html"
+    },
+    {
+     "title": "Beat 6 (on the wrong side, you climbed steps over the rail at a station). Scientific American Sup…",
+     "url": "https://archive.org/details/sim_scientific-american-supplement_1888-04-07_25_640/page/n1/mode/1up"
+    },
+    {
+     "title": "Beat 7 (Civil War damage hurt the line. The last train ran in 1924.) RTÉ Archives",
+     "url": "https://en.wikipedia.org/wiki/Lartigue_Monorail"
+    },
+    {
+     "title": "Close (for 36 years, where you sat helped keep a Kerry train upright). lartiguemonorail.com",
+     "url": "https://lartiguemonorail.com/history.html"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
    "booking_url": null
   },
   {
@@ -21400,6 +22600,103 @@
     {
      "title": "Close. Croker pp. 184-185",
      "url": "https://archive.org/details/fairylegendstrad00crokrich/page/n198/mode/1up"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "metal-man-tramore",
+   "title": "Metal Man Tramore",
+   "hook": "Tramore's Metal Man came over 80 years late.",
+   "summary": "Tramore's Metal Man came over 80 years late. In 1736, a surveyor called for a sea mark on Great Newtown Head.",
+   "body": "In 1736, a surveyor called for a sea mark on Great Newtown Head. Without one, ships kept mistaking Tramore Bay for Waterford Harbour.\n\nFifty years on, a chart said his advice was never followed. Then, in January 1816, a storm drove the troopship Sea Horse into the bay.\n\nOf the 363 who died, 71 were women and children. Within eight years, five beacon towers rose on the bay's two headlands.\n\nOn one stands the Metal Man, a cast-iron sailor. His twin at Rosses Point, Sligo, points ships to safe water. Tramore's Metal Man warns them off the bay, over 80 years late.",
+   "series": "Irish Stories",
+   "county": "Waterford",
+   "region": "South",
+   "category": "History",
+   "lat": 52.1588,
+   "lon": -7.1463,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/An_actual_survey_of_the_harbour_and_river_of_Waterfor_and_of_the_bay_of_Tramore..._-_btv1b53011020p_(1_of_2).jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/metal-man-tramore-sketch.jpg",
+     "caption": "1911 · Metal Man, Tramore",
+     "license": "Public domain",
+     "author": "Photograph by A. H. Poole and Co., Waterford, in The Sketch (London), 18 Jan 1911, p. 54",
+     "source_url": "https://archive.org/details/the-sketch-1893-1899/1911/The%20Sketch%20%230938v073%20%281911-01-18%29%20%28BNA%29/page/n19/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/An_actual_survey_of_the_harbour_and_river_of_Waterfor_and_of_the_bay_of_Tramore..._-_btv1b53011020p_(1_of_2).jpg?width=1280",
+     "caption": "1787 · Chart of Tramore Bay",
+     "license": "Public domain",
+     "author": "Printed for Robert Sayer, London, 1 July 1787",
+     "source_url": "https://commons.wikimedia.org/wiki/File:An_actual_survey_of_the_harbour_and_river_of_Waterfor_and_of_the_bay_of_Tramore..._-_btv1b53011020p_(1_of_2).jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/metal-man-tramore-ryland251.jpg",
+     "caption": "1824 · Ryland, Tramore memorial",
+     "license": "Public domain",
+     "author": "R. H. Ryland, The History, Topography and Antiquities of the County and City of Waterford (1824), p. 251",
+     "source_url": "https://archive.org/details/historytopograph00ryla/page/251/"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/metal-man-tramore-ryland249.jpg",
+     "caption": "1824 · Ryland's account",
+     "license": "Public domain",
+     "author": "R. H. Ryland, The History, Topography and Antiquities of the County and City of Waterford (1824), p. 249",
+     "source_url": "https://archive.org/details/historytopograph00ryla/page/249/"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/metal-man-tramore-ryland246.jpg",
+     "caption": "1824 · New beacon towers",
+     "license": "Public domain",
+     "author": "R. H. Ryland, The History, Topography and Antiquities of the County and City of Waterford (1824), p. 246",
+     "source_url": "https://archive.org/details/historytopograph00ryla/page/246/"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/metal-man-tramore-sailing1868.jpg",
+     "caption": "1868 · Sailing directions, Sligo",
+     "license": "Public domain",
+     "author": "Admiralty, Sailing Directions for the Coast of Ireland (1868), p. 156",
+     "source_url": "https://archive.org/details/sailingdirectio00deptgoog/page/n162/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and close, 'over 80 years late'. The 1787 chart (Photo notes, object 2)",
+     "url": "https://www.irishtimes.com/opinion/an-irish-diary/2024/10/07/the-metal-man-of-tramore-200-years-of-solitude-on-the-waterford-coast"
+    },
+    {
+     "title": "Beat 1, a surveyor, sea mark, Great Newtown Head, 1736. Primary",
+     "url": "https://commons.wikimedia.org/wiki/File:An_actual_survey_of_the_harbour_and_river_of_Waterfor_and_of_the_bay_of_Tramore..._-_btv1b53011020p_(1_of_2).jpg"
+    },
+    {
+     "title": "Beat 2, ships mistaking Tramore Bay for Waterford Harbour. Doyle's 1737/8 chart (as transcribed i…",
+     "url": "https://archive.org/details/historytopograph00ryla/page/245/"
+    },
+    {
+     "title": "Beat 3, 'Fifty years on, a chart said his advice had never been followed.' The 1787 chart",
+     "url": "https://gallica.bnf.fr/ark:/12148/btv1b53011020p"
+    },
+    {
+     "title": "Beat 4, January 1816, storm, troopship Sea Horse driven into the bay. Ryland (1824), p. 248",
+     "url": "https://www.buildingsofireland.ie/?p=879"
+    },
+    {
+     "title": "Beat 5, 363 died, 71 women and children. Ryland (1824), p. 249",
+     "url": "https://archive.org/details/historytopograph00ryla/page/249/"
+    },
+    {
+     "title": "Beat 6, five beacon towers on the two headlands within eight years. Ryland (1824), pp. 245-246",
+     "url": "https://archive.org/details/historytopograph00ryla/page/246/"
+    },
+    {
+     "title": "Beat 8, the twin at Rosses Point points ships to safe water. Twin",
+     "url": "https://www.irishtimes.com/news/ireland/irish-news/metal-man-in-danger-of-toppling-into-sea-say-campaigners-1.3977123"
     }
    ],
    "featured": false,
@@ -28886,6 +30183,110 @@
    "booking_url": null
   },
   {
+   "id": "strokestown-famine-walk",
+   "title": "Strokestown Famine Walk",
+   "hook": "Bronze children's shoes mark Strokestown's road to Dublin.",
+   "summary": "Bronze children's shoes mark Strokestown's road to Dublin. They trace 1,490 tenants whose landlord paid their fares to Quebec in 1847.",
+   "body": "They trace 1,490 tenants whose landlord paid their fares to Quebec in 1847. They walked to Dublin along the Royal Canal.\n\nDaniel Tighe walked with his widowed mother and four siblings. From Liverpool, they sailed on some of the year's worst ships.\n\nOn Daniel's ship, the Naomi, almost half the passengers died. Of his family, only Daniel and his sister Catherine survived.\n\nA farming couple in Quebec took them in. But hundreds of the 1,490 lie at sea or on Grosse Île.\n\nBack home that November, their landlord Denis Mahon was shot dead. In 2013, Daniel's great-grandson returned to Strokestown, where the shoes begin.",
+   "series": "Irish Stories",
+   "county": "Roscommon",
+   "region": "West Coast",
+   "category": "History",
+   "lat": 53.777,
+   "lon": -8.104,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Famine_Way_Memorial-1160621,_Maynooth,_Co._Kildare,_Ireland.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Famine_Way_Memorial-1160621,_Maynooth,_Co._Kildare,_Ireland.jpg?width=1280",
+     "caption": "2024 · Bronze shoes, Maynooth",
+     "license": "CC BY 4.0",
+     "author": "Leimanbhradain",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Famine_Way_Memorial-1160621,_Maynooth,_Co._Kildare,_Ireland.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Strokestown_Park_House.jpg?width=1280",
+     "caption": "2011 · Strokestown Park House",
+     "license": "CC0",
+     "author": "Laurel Lodged, via Wikimedia Commons (CC0)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Strokestown_Park_House.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Map_exhibiting_the_navigable_rivers,_the_completed_%26_proposed_canals_%26_rail-roads_of_Great_Britain_%26_Ireland_-_with_the_coal_fields,_light_houses_etc._LOC_2015591068.jpg?width=1280",
+     "caption": "1861 · Map with Royal Canal",
+     "license": "Public domain",
+     "author": "Charles Copley (engraver), New York, 1861",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Map_exhibiting_the_navigable_rivers,_the_completed_%26_proposed_canals_%26_rail-roads_of_Great_Britain_%26_Ireland_-_with_the_coal_fields,_light_houses_etc._LOC_2015591068.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/strokestown-famine-walk-departure.jpg",
+     "caption": "1850 · Emigrants, Liverpool",
+     "license": "Public domain",
+     "author": "Illustrated London News, 6 July 1850 (anonymous engraver)",
+     "source_url": "https://archive.org/details/sim_illustrated-london-news_1850-07-06_17_434/page/n19/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/strokestown-famine-walk-deathlist.jpg",
+     "caption": "1909 · Deaths at sea, 1847",
+     "license": "Public domain",
+     "author": "J. A. Jordan, The Grosse-Isle Tragedy (1909), p. 51",
+     "source_url": "https://archive.org/details/grosseisletraged00jorduoft/page/n86/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/strokestown-famine-walk-station.jpg",
+     "caption": "1909 · Quarantine, Grosse Isle",
+     "license": "Public domain",
+     "author": "Unknown photographer, in J. A. Jordan, The Grosse-Isle Tragedy (1909)",
+     "source_url": "https://archive.org/details/grosseisletraged00jorduoft/page/n38/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/strokestown-famine-walk-cemetery.jpg",
+     "caption": "1909 · Grosse Isle cemetery",
+     "license": "Public domain",
+     "author": "Unknown photographer, in J. A. Jordan, The Grosse-Isle Tragedy (1909)",
+     "source_url": "https://archive.org/details/grosseisletraged00jorduoft/page/n38/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook, bronze children's shoes on the road from Strokestown to Dublin. National Famine Way, 'Bronze Shoes' page",
+     "url": "https://nationalfamineway.ie/shoe-stories/"
+    },
+    {
+     "title": "Beat 1, 1,490 tenants whose landlord paid their fares in 1847 (destination Quebec named in beat 7…",
+     "url": "https://breac.nd.edu/articles/migration-mobility-and-murder-the-story-of-the-1-490-assisted-immigrants-from-the-mahon-estate-strokestown-county-roscommon-1847/"
+    },
+    {
+     "title": "Beat 3, Daniel Tighe walked with his widowed mother and four siblings. National Famine Way, 'Dani…",
+     "url": "https://nationalfamineway.ie/shoe-stories/daniel-tighes-story/"
+    },
+    {
+     "title": "Beat 4, Liverpool and some of the year's worst ships. NFW, 'The Story of the 1,490",
+     "url": "https://nationalfamineway.ie/history/the-story-of-the-1490/"
+    },
+    {
+     "title": "Beat 8, hundreds of the 1,490 lie at sea or on Grosse Île ('But' links back from the two survivor…",
+     "url": "https://nationalfamineway.ie/history/crossing-on-the-coffin-ships/"
+    },
+    {
+     "title": "Beat 9, Major Denis Mahon shot dead that November. NFW, 'Assassination of Major Denis Mahon",
+     "url": "https://nationalfamineway.ie/history/assassination-of-major-denis-mahon/"
+    },
+    {
+     "title": "Beat 7, a farming couple in Quebec took Daniel and Catherine in (August 1847, before the November…",
+     "url": "https://www.rte.ie/history/post-famine/2020/0928/1168035-helpless-little-wanderers-the-famine-orphans-in-quebec"
+    },
+    {
+     "title": "Close, 2013, Daniel's great-grandson came back to where the shoes begin (Strokestown). McGowan (Breac)",
+     "url": "https://www.irishcentral.com/roots/history/daniel-tighe-national-famine-way"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "tailteann-games-1924",
    "title": "The 1924 Tailteann Games",
    "hook": "Olympic champions raced in a Dublin Zoo pond.",
@@ -29055,6 +30456,92 @@
     {
      "title": "Fable story editor, 1 Nov 2026 (batch #168–#177)",
      "url": "https://claude.ai/"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "tara-brooch-bettystown",
+   "title": "Tara Brooch Bettystown",
+   "hook": "The Tara Brooch wasn't found at Tara.",
+   "summary": "The Tara Brooch wasn't found at Tara. It turned up near Bettystown, County Meath, in 1850, the museum says.",
+   "body": "It turned up near Bettystown, County Meath, in 1850, the museum says. Then a poor woman carried it into Drogheda and sold it for very little.\n\nSoon a Dublin jeweller, George Waterhouse, owned it. He sold smaller copies. He is credited with a marketing trick: tying the brooch to Tara.\n\nSo it became the Royal Tara Brooch, after the seat of the high kings. But an 1851 journal printed the catch: no evidence where it was found.\n\nAccounts still differ: the beach, a fallen cliff, or somewhere inland. Wherever it was found, it was not Tara. The name the jeweller gave it stuck.",
+   "series": "Irish Stories",
+   "county": "Meath",
+   "region": "East & Midlands",
+   "category": "History",
+   "lat": 53.7014,
+   "lon": -6.2461,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spillone_di_tara,_da_bettystown,_contea_di_meath,_viii_secolo_02.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spillone_di_tara,_da_bettystown,_contea_di_meath,_viii_secolo_02.jpg?width=1280",
+     "caption": "2020 · Tara Brooch, front",
+     "license": "CC BY 3.0",
+     "author": "Sailko (Wikimedia Commons), photo 29 Jan 2020, National Museum of Ireland, Kildare Street",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Spillone_di_tara,_da_bettystown,_contea_di_meath,_viii_secolo_02.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bettystown_meath_beach.jpg?width=1280",
+     "caption": "2013 · Bettystown strand",
+     "license": "CC0",
+     "author": "Bananenfalter (Wikimedia Commons), 20 Nov 2013",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Bettystown_meath_beach.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/tara-brooch-bettystown-journal.jpg",
+     "caption": "1851 · Archaeological Journal",
+     "license": "Public domain",
+     "author": "The Archaeological Journal, vol. 8 (1851), p. 90, Proceedings at meetings of the Archaeological Institute",
+     "source_url": "https://archive.org/details/archaeologicaljo08brit/page/n123/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tara_Brooch_Anderson_1881b_Fig_12_scotlandinearlyc00anderich_0044.jpg?width=1280",
+     "caption": "1881 · Tara Brooch engraving",
+     "license": "Public domain",
+     "author": "Joseph Anderson, Scotland in Early Christian Times (2nd series), Edinburgh: David Douglas, 1881, fig. 12",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Tara_Brooch_Anderson_1881b_Fig_12_scotlandinearlyc00anderich_0044.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spillone_di_tara,_da_bettystown,_contea_di_meath,_viii_secolo_03.jpg?width=1280",
+     "caption": "2020 · Tara Brooch, back",
+     "license": "CC BY 3.0",
+     "author": "Sailko (Wikimedia Commons), photo 29 Jan 2020, National Museum of Ireland, Kildare Street",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Spillone_di_tara,_da_bettystown,_contea_di_meath,_viii_secolo_03.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beat 1. National Museum of Ireland, The Tara Brooch",
+     "url": "https://source.museum.ie/en-IE/Collections-Research/Collection/The-Treasury/Artefact/The-Tara-Brooch/4e7de8cc-9cf5-4352-a20a-34caf1bf4d95"
+    },
+    {
+     "title": "Beat 2, primary source",
+     "url": "https://en.wikisource.org/wiki/Page:Archaeological_Journal,_Volume_8.djvu/124"
+    },
+    {
+     "title": "Beat 3. Wikipedia",
+     "url": "https://www.irishtimes.com/life-and-style/homes-and-property/interiors/design-moment-tara-brooch-8th-century-1.3823165"
+    },
+    {
+     "title": "Beat 4 ('He is credited with a marketing trick",
+     "url": "https://www.irishtimes.com/news/famous-irish-finds-1.339765"
+    },
+    {
+     "title": "Beat 6, primary source and LIFT",
+     "url": "https://archive.org/details/archaeologicaljo08brit/page/n123/mode/1up"
+    },
+    {
+     "title": "Beat 7, the disputed find. Beach",
+     "url": "https://mythicalireland.com/blogs/news/the-tara-brooch-ireland-s-finest-piece-of-jewellery-lost-for-centuries"
+    },
+    {
+     "title": "Close. 'None of them says Tara",
+     "url": "https://en.wikipedia.org/wiki/Tara_Brooch"
     }
    ],
    "featured": false,
@@ -29315,6 +30802,104 @@
     {
      "title": "Close (the Constitution, Article 7; the article number is kept off the voice for length). Constit…",
      "url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "tipperary-song-1912",
+   "title": "Tipperary Song 1912",
+   "hook": "Tipperary's song began a long way from Tipperary.",
+   "summary": "Tipperary's song began a long way from Tipperary. Jack Judge, a music-hall singer from Oldbury, near Birmingham, sang it in 1912.",
+   "body": "Jack Judge, a music-hall singer from Oldbury, near Birmingham, sang it in 1912. The sheet music credits him and a co-writer.\n\nJack Judge's family was Irish. One relative said a grandmother came from Tipperary. In the song, an Irishman in London longs for home.\n\nThen, in August 1914, Irish troops marched through Boulogne singing it. They were the Connaught Rangers. A reporter wrote it up.\n\nSheet music now called it the marching anthem on the battlefields of Europe. But by December, heavy losses had broken up the Rangers' battalion. Irish voices had sung it into the war, a long way from Tipperary.",
+   "series": "Irish Stories",
+   "county": "Tipperary",
+   "region": "South",
+   "category": "History",
+   "lat": 52.474,
+   "lon": -8.162,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Main_Street,_Tipperary,_County_Tipperary_(25576068868).jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Main_Street,_Tipperary,_County_Tipperary_(25576068868).jpg?width=1280",
+     "caption": "1880-1900 · Main St, Tipperary",
+     "license": "No known copyright restrictions",
+     "author": "Robert French, Lawrence Photograph Collection, National Library of Ireland (L_ROY_02579)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Main_Street,_Tipperary,_County_Tipperary_(25576068868).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/It%27s_a_long,_long_way_to_Tipperary_(1912)_sheet_music,_American_edition_cover.jpg?width=1280",
+     "caption": "1914 · US sheet music cover",
+     "license": "Public domain",
+     "author": "Cover of the Chappell & Co. edition for the USA and Canada (copyright 1912 by B. Feldman & Co.)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:It%27s_a_long,_long_way_to_Tipperary_(1912)_sheet_music,_American_edition_cover.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cloth,_souvenir_(AM_783289-1).jpg?width=1280",
+     "caption": "1914-18 · Tipperary song cloth",
+     "license": "CC BY 4.0",
+     "author": "Printed WWI souvenir cloth, words and music by permission of B. Feldman & Co.",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Cloth,_souvenir_(AM_783289-1).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eerste_Wereldoorlog,_propaganda,_ansichtkaarten,_prentbriefkaarten,_SFA002027326.jpg?width=1280",
+     "caption": "1914-18 · WWI postcard",
+     "license": "Public domain",
+     "author": "Unknown artist",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Eerste_Wereldoorlog,_propaganda,_ansichtkaarten,_prentbriefkaarten,_SFA002027326.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/It%27s_a_Long_Way_to_Tipperary_-_cover.JPG?width=1280",
+     "caption": "1914-18 · Feldman 6d edition",
+     "license": "Public domain",
+     "author": "B. Feldman & Co., London, sixpenny edition No. 549",
+     "source_url": "https://commons.wikimedia.org/wiki/File:It%27s_a_Long_Way_to_Tipperary_-_cover.JPG"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Thread. Question opened by the hook",
+     "url": "https://en.wikipedia.org/wiki/It%27s_a_Long_Way_to_Tipperary"
+    },
+    {
+     "title": "Hook and beat 1. Wikipedia, It's a Long Way to Tipperary",
+     "url": "https://www.stalybridge.org.uk/jack_judge.htm"
+    },
+    {
+     "title": "Beat 2, credit. Both sheet-music covers in this story print 'Written and Composed by Jack Judge a…",
+     "url": "https://historyofoldbury.co.uk/articles/article008%20-%20jack%20judge%20part%204.htm"
+    },
+    {
+     "title": "Beat 3, family roots (LOCAL PRIDE, attributed). Wikipedia, It's a Long Way to Tipperary",
+     "url": "https://www.irishcentral.com/roots/history/the-true-history-of-long-way-to-tipperary-finally-revealed"
+    },
+    {
+     "title": "Beat 4, the song's subject. Wikipedia",
+     "url": "https://archive.org/details/itslonglongwayto00judg"
+    },
+    {
+     "title": "Beat 5, Boulogne. National Army Museum, Connaught Rangers",
+     "url": "https://www.nam.ac.uk/explore/connaught-rangers"
+    },
+    {
+     "title": "Beat 6, the reporter. National Army Museum",
+     "url": "https://www.ianvisits.co.uk/blog/2014/08/13/for-100-years-its-been-a-long-way-to-tipperary/"
+    },
+    {
+     "title": "Beat 7, the printed line. The Feldman sixpenny edition No. 549 (photo 'sixpence') prints, verbati…",
+     "url": "https://commons.wikimedia.org/wiki/File:It%27s_a_Long_Way_to_Tipperary_-_cover.JPG"
+    },
+    {
+     "title": "Beat 8, losses (SOLEMN). The Long, Long Trail, Connaught Rangers, 2nd Battalion",
+     "url": "https://www.longlongtrail.co.uk/army/regiments-and-corps/the-british-infantry-regiments-of-1914-1918/connaught-rangers"
+    },
+    {
+     "title": "Close",
+     "url": "https://en.wikipedia.org/wiki/Connaught_Rangers"
     }
    ],
    "featured": false,
@@ -30022,6 +31607,109 @@
    "booking_url": null
   },
   {
+   "id": "tullamore-balloon-fire-1785",
+   "title": "Tullamore Balloon Fire 1785",
+   "hook": "A balloon sets Tullamore on fire.",
+   "summary": "A balloon sets Tullamore on fire. It is fair day in May 1785, and crowds have gathered.",
+   "body": "It is fair day in May 1785, and crowds have gathered. Two gentlemen want a show, so an Englishman readies a fire balloon.\n\nIt rises from Doctor Bleakley's yard, and a brisk wind takes it. But it strikes the barrack chimney and catches fire.\n\nChristopher Beck's house goes first, then nearly all of Barrack Street. The crowd fights the flames, but only five houses there survive.\n\nYet by 1801, a survey calls Tullamore the best town in the county. It has risen, the writer says, Phoenix like, from its ashes. And today, on Tullamore's crest, a phoenix rises from fire.",
+   "series": "Irish Stories",
+   "county": "Offaly",
+   "region": "East & Midlands",
+   "category": "History",
+   "lat": 53.2739,
+   "lon": -7.4889,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Embr%C3%A2sement_d%C3%A9plorable_de_la_machine_a%C3%ABrostatique_des_Srs._Miolan_et_Janinet_le_dimanche_11_juillet_1784_LCCN2002736268.tif?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Embr%C3%A2sement_d%C3%A9plorable_de_la_machine_a%C3%ABrostatique_des_Srs._Miolan_et_Janinet_le_dimanche_11_juillet_1784_LCCN2002736268.tif?width=1280",
+     "caption": "1784 · Balloon fire, Paris",
+     "license": "Public domain",
+     "author": "Unknown French printmaker, 1784",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Embr%C3%A2sement_d%C3%A9plorable_de_la_machine_a%C3%ABrostatique_des_Srs._Miolan_et_Janinet_le_dimanche_11_juillet_1784_LCCN2002736268.tif"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/King%27s_County,_Queen%27s_County_and_Kildare_County_-_By_H._Moll_Geographer_-_btv1b53056779d.jpg?width=1280",
+     "caption": "1728 · Map of King's County",
+     "license": "Public domain",
+     "author": "Herman Moll, 1728",
+     "source_url": "https://commons.wikimedia.org/wiki/File:King%27s_County,_Queen%27s_County_and_Kildare_County_-_By_H._Moll_Geographer_-_btv1b53056779d.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/tullamore-balloon-fire-1785-letter.jpg",
+     "caption": "1785 · Letter from Tullamore",
+     "license": "Public domain",
+     "author": "Walker's Hibernian Magazine (Dublin), May 1785, p. 277",
+     "source_url": "https://archive.org/details/sim_walkers-hibernian-magazine_1785-05_14/page/n58/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/tullamore-balloon-fire-1785-letter2.jpg",
+     "caption": "1785 · Letter, continued",
+     "license": "Public domain",
+     "author": "Walker's Hibernian Magazine (Dublin), May 1785, p. 277",
+     "source_url": "https://archive.org/details/sim_walkers-hibernian-magazine_1785-05_14/page/n58/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/All_on_fire,_or_the_doctors_disappointed,_a_view_taken_in_Lord_Foleys_Garden,_Sep._29,_1784_LCCN2002736269.tif?width=1280",
+     "caption": "1784 · Balloon fire, London",
+     "license": "Public domain",
+     "author": "Published by E. Wyatt, London, Oct 1784",
+     "source_url": "https://commons.wikimedia.org/wiki/File:All_on_fire,_or_the_doctors_disappointed,_a_view_taken_in_Lord_Foleys_Garden,_Sep._29,_1784_LCCN2002736269.tif"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/tullamore-balloon-fire-1785-survey.jpg",
+     "caption": "1801 · King's County survey",
+     "license": "Public domain",
+     "author": "Charles Coote for the Dublin Society, 1801, p. 176",
+     "source_url": "https://archive.org/details/generalviewagri00socigoog/page/n232/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fabel_van_de_feniks,_RP-P-OB-5266.jpg?width=1280",
+     "caption": "1608 · Phoenix, a fable print",
+     "license": "CC0",
+     "author": "Aegidius Sadeler II after Marcus Gheeraerts I, Prague, 1608",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Fabel_van_de_feniks,_RP-P-OB-5266.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_French,_Charleville_or_O%27Connor_Square,_Tullamore.jpg?width=1280",
+     "caption": "c. 1904 · Tullamore's square",
+     "license": "Public domain",
+     "author": "Robert French, Lawrence Collection, National Library of Ireland (plate 8163 WL)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Robert_French,_Charleville_or_O%27Connor_Square,_Tullamore.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beats 1-6 (main source, contemporary). Walker's Hibernian Magazine, May 1785, 'Domestic…",
+     "url": "https://archive.org/details/sim_walkers-hibernian-magazine_1785-05_14/page/n58/mode/1up"
+    },
+    {
+     "title": "Hook and beats 1-6 (second source). Michael Byrne, Offaly History blog no. 195, 9 May 2020, repri…",
+     "url": "https://offalyhistoryblog.com/2020/05/09/ballooonatics-and-the-great-fire-of-tullamore-on-10-may-1785-michael-byrne/"
+    },
+    {
+     "title": "Hook (third source, and a conflict on extent). John Wesley's Journal, 25 April 1787, printed 1794, p. 41",
+     "url": "https://archive.org/details/bim_eighteenth-century_an-extract-of-the-journa_wesley-john_1794/page/n40/mode/1up"
+    },
+    {
+     "title": "Beats 7-8. Charles Coote, General View of the Agriculture and Manufactures of the King's County (…",
+     "url": "https://archive.org/details/generalviewagri00socigoog/page/n232/mode/1up"
+    },
+    {
+     "title": "Close (second source). TheJournal.ie, Dec 2015",
+     "url": "https://www.thejournal.ie/balloon-crash-tullamore-2463007-Dec2015/"
+    },
+    {
+     "title": "Caption question ('first air disaster'). Byrne",
+     "url": "https://www.irishtimes.com/news/phoenix-festival-will-mark-tullamore-s-rise-from-ashes-1.321041"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "valentia-cable",
    "title": "The Valentia transatlantic cable",
    "hook": "The first transatlantic telegram went through Kerry.",
@@ -30665,6 +32353,109 @@
    "booking_url": null
   },
   {
+   "id": "wicklow-gold-rush-1795",
+   "title": "Wicklow Gold Rush 1795",
+   "hook": "Museums keep only casts of Wicklow's 22-ounce nugget.",
+   "summary": "Museums keep only casts of Wicklow's 22-ounce nugget. In September 1795, gold was found in a brook under Croghan Kinsella.",
+   "body": "In September 1795, gold was found in a brook under Croghan Kinsella. Within weeks, a visitor counted over 300 women at work, plus men and children.\n\nOne lump weighed 22 ounces, the biggest of the rush. But the Crown claimed such gold. On 15 October, the Kildare militia took the brook.\n\nThe crowd left peacefully. By one report, they had sold 800 ounces in six weeks. Within months, the big nugget was believed to be the King's. The story goes the King made it into a snuff box. Today, museums keep only casts of it.",
+   "series": "Irish Stories",
+   "county": "Wicklow",
+   "region": "East & Midlands",
+   "category": "History",
+   "lat": 52.8,
+   "lon": -6.3167,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Irish_gold_at_the_National_Museum_of_Ireland_%E2%80%93_Archaeology,_Dublin_02.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/wicklow-gold-rush-1795-model.jpg",
+     "caption": "1895 · Cast of the 22 oz nugget",
+     "license": "Public domain",
+     "author": "V. Ball, 'On the gold nuggets hitherto found in the County Wicklow', Sci. Proc. RDS 8 (1895), Plate XIII",
+     "source_url": "https://archive.org/details/scientificprocee8189398roya/page/n424/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/wicklow-gold-rush-1795-plate.jpg",
+     "caption": "1796 · Sketch of the Gold Mine",
+     "license": "Public domain",
+     "author": "Engraved plate 'Sketch of the Gold Mine five Miles N.W. from Arklow in the County of Wicklow', Phil. Trans. 1796, Tab. II, p. 45, after a…",
+     "source_url": "https://archive.org/details/jstor-106997/page/n8/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/wicklow-gold-rush-1795-lloyd35.jpg",
+     "caption": "1796 · Lloyd's letter, p.35",
+     "license": "Public domain",
+     "author": "John Lloyd, 'An Account of the late Discovery of Native Gold in Ireland', Phil. Trans. 86 (1796), p. 35",
+     "source_url": "https://archive.org/details/jstor-106996/page/n2/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/wicklow-gold-rush-1795-mills43.jpg",
+     "caption": "1796 · Mills's report, p.43",
+     "license": "Public domain",
+     "author": "Abraham Mills, 'A Mineralogical Account of the Native Gold lately discovered in Ireland', Phil. Trans. 86 (1796), p. 43",
+     "source_url": "https://archive.org/details/jstor-106997/page/n6/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Irish_gold_at_the_National_Museum_of_Ireland_%E2%80%93_Archaeology,_Dublin_02.jpg?width=1280",
+     "caption": "2024 · Wicklow gold, NMI",
+     "license": "CC0",
+     "author": "Ridiculopathy (Wikimedia Commons), photographed at the National Museum of Ireland – Archaeology, 2 Jul 2024",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Irish_gold_at_the_National_Museum_of_Ireland_%E2%80%93_Archaeology,_Dublin_02.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/wicklow-gold-rush-1795-lloyd36.jpg",
+     "caption": "1796 · Lloyd's letter, p.36",
+     "license": "Public domain",
+     "author": "John Lloyd, 'An Account of the late Discovery of Native Gold in Ireland', Phil. Trans. 86 (1796), p. 36",
+     "source_url": "https://archive.org/details/jstor-106996/page/n3/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/wicklow-gold-rush-1795-explain.jpg",
+     "caption": "1895 · Ball, Plate XIII key",
+     "license": "Public domain",
+     "author": "V. Ball (1895), Sci. Proc. RDS 8, p. 324, 'Explanation of Plate XIII'",
+     "source_url": "https://archive.org/details/scientificprocee8189398roya/page/n373/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/wicklow-gold-rush-1795-mills44.jpg",
+     "caption": "1796 · Mills's report, p.44",
+     "license": "Public domain",
+     "author": "Abraham Mills, 'A Mineralogical Account of the Native Gold lately discovered in Ireland', Phil. Trans. 86 (1796), p. 44",
+     "source_url": "https://archive.org/details/jstor-106997/page/n7/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook, the 22-ounce nugget went to the King. Lloyd (letter of 4 Nov 1795, Phil. Trans. 86, 1796, p. 36)",
+     "url": "https://archive.org/details/scientificprocee8189398roya/page/n363/mode/1up"
+    },
+    {
+     "title": "Beat 1, September 1795, a brook under Croghan Kinsella. Mills (letter of 21 Nov 1795, p. 43)",
+     "url": "https://archive.org/details/jstor-106997/page/n1/mode/1up"
+    },
+    {
+     "title": "Beat 2, 'within weeks', over 300 women at work. Lloyd (p. 35)",
+     "url": "https://archive.org/details/jstor-106996/page/n2/mode/1up"
+    },
+    {
+     "title": "Beat 3, one lump of 22 ounces, the biggest of the rush. Mills (p. 44)",
+     "url": "https://archive.org/details/jstor-106997/page/n7/mode/1up"
+    },
+    {
+     "title": "Beat 4, the Crown's claim, 15 October, Kildare militia. Wikipedia (McArdle p. 25)",
+     "url": "https://archive.org/details/jstor-106997/page/n6/mode/1up"
+    },
+    {
+     "title": "Close, snuff box and casts. Ball (1895), quoting Dr W. J. Fitzpatrick's memorandum of the Coates…",
+     "url": "https://www.irishtimes.com/news/science/the-wicklow-gold-rush-1.1332522"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "william-mulholland-la",
    "title": "William Mulholland La",
    "hook": "LA still drinks from a Belfast man's aqueduct.",
@@ -31116,6 +32907,120 @@
     {
      "title": "Hook, beat 2 and close (b0, b2, b9)",
      "url": "https://en.wikipedia.org/wiki/Under_Ben_Bulben"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "yola-wexford-dialect",
+   "title": "Yola Wexford Dialect",
+   "hook": "A Quaker's pages saved Wexford's vanished English.",
+   "summary": "A Quaker's pages saved Wexford's vanished English. Norman-era settlers, it is thought, brought it to Forth and Bargy.",
+   "body": "Norman-era settlers, it is thought, brought it to Forth and Bargy. When Jacob Poole wrote it down, it was the mother tongue of the old.\n\nPoole, a Quaker landowner, died with his glossary still unprinted. Nine years on, in 1836, Earl Mulgrave, the Lord Lieutenant, visited Wexford.\n\nA local writer read him a welcome he had written in it. The welcome called it oure yola talke.\n\nYears later, its writer warned it could be forgotten before the century closed. But Poole's family kept his pages, and in 1867 they were printed. We call that English Yola now. In his pages, yola means old.",
+   "series": "Irish Stories",
+   "county": "Wexford",
+   "region": "East & Midlands",
+   "category": "History",
+   "lat": 52.3379,
+   "lon": -6.4617,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_County_of_Wexford_-_btv1b530566880.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_County_of_Wexford_-_btv1b530566880.jpg?width=1280",
+     "caption": "1685 · Petty's map of Co. Wexford",
+     "license": "Public domain",
+     "author": "William Petty (1623-1687), 'The County of Wexford', Hiberniae Delineatio (London, 1685)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:The_County_of_Wexford_-_btv1b530566880.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/yola-wexford-dialect-vallancey.jpg",
+     "caption": "1788 · Vallancey's memoir",
+     "license": "Public domain",
+     "author": "Charles Vallancey, 'Memoir of the Language, Manners and Customs of an Anglo-Saxon Colony ... Forth and Bargie', Transactions of the Royal…",
+     "source_url": "https://archive.org/details/jstor-30079249/page/n1/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/yola-wexford-dialect-webb.jpg",
+     "caption": "1867 · Glossary, p. 5",
+     "license": "Public domain",
+     "author": "Jacob Poole, ed. William Barnes, A Glossary ... of the Old Dialect of the English Colony in the Baronies of Forth and Bargy (London, 1867)",
+     "source_url": "https://archive.org/details/aglossarywithso00poolgoog/page/n17/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/yola-wexford-dialect-poole.jpg",
+     "caption": "1867 · Glossary, p. 11",
+     "license": "Public domain",
+     "author": "Jacob Poole, ed. William Barnes, A Glossary ... of the Old Dialect of the English Colony in the Baronies of Forth and Bargy (London, 1867)",
+     "source_url": "https://archive.org/details/aglossarywithso00poolgoog/page/n23/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mulgrave,_PA06923.jpg?width=1280",
+     "caption": "1830s · Earl of Mulgrave",
+     "license": "Public domain",
+     "author": "Daniel Maclise (1806-1870), lithograph after his pen drawing for Fraser's Magazine (series 1830-38), signed 'Mulgrave', caption 'AUTHOR OF…",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Mulgrave,_PA06923.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/yola-wexford-dialect-address.jpg",
+     "caption": "1867 · The 1836 address",
+     "license": "Public domain",
+     "author": "Jacob Poole, ed. William Barnes, A Glossary ... of the Old Dialect of the English Colony in the Baronies of Forth and Bargy (London, 1867)",
+     "source_url": "https://archive.org/details/aglossarywithso00poolgoog/page/n125/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/yola-wexford-dialect-garb.jpg",
+     "caption": "1867 · Address, in Forth",
+     "license": "Public domain",
+     "author": "Jacob Poole, ed. William Barnes, A Glossary ... of the Old Dialect of the English Colony in the Baronies of Forth and Bargy (London, 1867)",
+     "source_url": "https://archive.org/details/aglossarywithso00poolgoog/page/n126/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/yola-wexford-dialect-yola.jpg",
+     "caption": "1867 · Glossary, p. 80",
+     "license": "Public domain",
+     "author": "Jacob Poole, ed. William Barnes, A Glossary ... of the Old Dialect of the English Colony in the Baronies of Forth and Bargy (London, 1867)",
+     "source_url": "https://archive.org/details/aglossarywithso00poolgoog/page/n92/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/yola-wexford-dialect-title.jpg",
+     "caption": "1867 · Poole's Glossary",
+     "license": "Public domain",
+     "author": "Jacob Poole, ed. William Barnes, A Glossary ... of the Old Dialect of the English Colony in the Baronies of Forth and Bargy (London, 1867)",
+     "source_url": "https://archive.org/details/aglossarywithso00poolgoog/page/n9/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and close. Primary",
+     "url": "https://archive.org/details/aglossarywithso00poolgoog/page/n92/mode/1up"
+    },
+    {
+     "title": "Beat 1. Wexford County Council, Yola Today resource pack",
+     "url": "https://www.wexfordcoco.ie/sites/default/files/content/Yola%20Today%20-%20Resource%20Pack%20ONLINE%20USE.pdf"
+    },
+    {
+     "title": "Beat 2. Barnes 1867, p. 5 (IA leaf n17), quoting R. D. Webb",
+     "url": "https://archive.org/details/aglossarywithso00poolgoog/page/n17/mode/1up"
+    },
+    {
+     "title": "Beat 3. Barnes 1867, p. 11 (IA leaf n23), quoting Webb",
+     "url": "https://archive.org/details/aglossarywithso00poolgoog/page/n23/mode/1up"
+    },
+    {
+     "title": "Beat 4. Barnes 1867, p. 113 (IA leaf n125)",
+     "url": "https://archive.org/details/aglossarywithso00poolgoog/page/n125/mode/1up"
+    },
+    {
+     "title": "Beat 6. Primary, the address in Forth, p. 114 (IA leaf n126)",
+     "url": "https://archive.org/details/aglossarywithso00poolgoog/page/n126/mode/1up"
+    },
+    {
+     "title": "Beat 8. Barnes 1867, p. 11",
+     "url": "https://archive.org/details/aglossarywithso00poolgoog/page/n9/mode/1up"
     }
    ],
    "featured": false,
