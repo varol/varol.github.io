@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T16:22:38.489936+00:00",
- "count": 357,
+ "generated_at": "2026-12-28T10:42:30.404901+00:00",
+ "count": 367,
  "stories": [
   {
    "id": "abbey-theatre",
@@ -5388,6 +5388,103 @@
    "booking_url": null
   },
   {
+   "id": "carlow-electric-light-1891",
+   "title": "Carlow Electric Light 1891",
+   "hook": "Carlow won't give its electric light back.",
+   "summary": "Carlow won't give its electric light back. A London firm put up three arc lamps on trial in 1890.",
+   "body": "A London firm put up three arc lamps on trial in 1890. When it went to remove them, the town said it needed them. The town paid rent instead.\n\nThen permanent power came from Milford, an idle mill on the River Barrow. Its water wheel turned a dynamo. The full lighting came on in 1891. Britain and Ireland's first inland town lit throughout, claimed the firm's boss.\n\nBut the gas company hit back: use electricity, and lose your gas. The firm telegraphed the town clerk: it would supply the whole town. Today that mill makes electricity again. Carlow never gave the light back.",
+   "series": "Irish Stories",
+   "county": "Carlow",
+   "region": "East & Midlands",
+   "category": "History",
+   "lat": 52.8306,
+   "lon": -6.9317,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dublin_St._Co._Carlow_(28766663451).jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dublin_St._Co._Carlow_(28766663451).jpg?width=1280",
+     "caption": "c. 1901 · Dublin St, Carlow",
+     "license": "No known copyright restrictions",
+     "author": "Robert French, Lawrence Collection · National Library of Ireland",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Dublin_St._Co._Carlow_(28766663451).jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/carlow-electric-light-1891-arclamp.jpg",
+     "caption": "1884 · Arc lamp, Gordon's book",
+     "license": "Public domain",
+     "author": "J. E. H. Gordon, A Practical Treatise on Electric Lighting (1884), Fig. 53",
+     "source_url": "https://archive.org/details/practicaltreatis00gord/page/n141/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/carlow-electric-light-1891-offer.jpg",
+     "caption": "1890 · The Electrical Engineer",
+     "license": "Public domain",
+     "author": "The Electrical Engineer, London, 12 December 1890, p. 517",
+     "source_url": "https://archive.org/details/electricalengin09unkngoog/page/n537/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Milford_Mill_Carlow.jpg?width=1280",
+     "caption": "2015 · Milford mill, Carlow",
+     "license": "CC BY 4.0",
+     "author": "Abbeyvet · Wikimedia Commons",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Milford_Mill_Carlow.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/carlow-electric-light-1891-opened.jpg",
+     "caption": "1891 · Electrical Review",
+     "license": "Public domain",
+     "author": "The Telegraphic Journal and Electrical Review, 10 July 1891",
+     "source_url": "https://archive.org/details/per_the-telegraphic-journal-and-electrical-review_the-telegraphic-journal-and_1891-07-10_29_711/page/n21/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/carlow-electric-light-1891-gas.jpg",
+     "caption": "1892 · Electrical Review",
+     "license": "Public domain",
+     "author": "The Electrical Review, 23 September 1892",
+     "source_url": "https://archive.org/details/sim_electrical-review_1892-09-23_31_774/page/n19/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beat 2, the town would not part with the trial lamps. The Electrical Engineer (London),…",
+     "url": "https://reference.insulators.info/publications/view/?id=12217"
+    },
+    {
+     "title": "Beats 1 and 2, second primary source, the scan shown. The Electrical Engineer, 12 Dec 1890, p. 51…",
+     "url": "https://archive.org/details/electricalengin09unkngoog/page/n537/mode/1up"
+    },
+    {
+     "title": "Beats 1 and 2, local account. Carloviana 1991/92, reproduced by IGP",
+     "url": "https://www.igp-web.com/Carlow/Electricity_Carlow.htm"
+    },
+    {
+     "title": "Beat 3, Milford. Shay Kinsella, History Ireland 27",
+     "url": "https://www.historyireland.com/volume-27/strongstream-mill/"
+    },
+    {
+     "title": "Beat 4, 1891. The Telegraphic Journal and Electrical Review, 10 July 1891",
+     "url": "https://archive.org/details/per_the-telegraphic-journal-and-electrical-review_the-telegraphic-journal-and_1891-07-10_29_711/page/n21/mode/1up"
+    },
+    {
+     "title": "Beat 4, why the claim stays attributed. NIAH, Reg. 10400402",
+     "url": "https://www.buildingsofireland.ie/buildings-search/building/10400402/strong-stream-mill-cloghristick-milford-carlow"
+    },
+    {
+     "title": "Beats 5 and 6, gas company and telegram. The Electrical Review, 23 Sept 1892, 'Gas v. Electricity",
+     "url": "https://archive.org/details/sim_electrical-review_1892-09-23_31_774/page/n19/mode/1up"
+    },
+    {
+     "title": "Close. History Ireland",
+     "url": "https://www.igp-web.com/Carlow/Electricity_Carlow_2.htm"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "carrick-a-rede",
    "title": "Carrick-a-Rede Rope Bridge",
    "hook": "Antrim's famous rope bridge came down every winter.",
@@ -5749,6 +5846,113 @@
     {
      "title": "Beat 6 (raised in 1740, an obelisk on arches, about 42 metres high). OPW Heritage Ireland",
      "url": "https://en.wikipedia.org/wiki/Conolly%27s_Folly"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "cavan-365-lakes",
+   "title": "Cavan 365 Lakes",
+   "hook": "Does Cavan really have 365 lakes?",
+   "summary": "Does Cavan really have 365 lakes? The saying goes: one for every day of the year.",
+   "body": "The saying goes: one for every day of the year. The Ice Age shaped small hills here called drumlins, from the Irish for ridge.\n\nWater gathered in the hollows between them. But that many times? So in 2020, Cavan photographer Hu O'Reilly set out to check.\n\nOnline maps showed him fewer than 300. Ordnance Survey maps showed him too many. And some of those had dried up. An 1802 survey had called many lakes \"entirely dry in summer\".\n\nSo the total depends on what you call a lake. Still, by his own count, O'Reilly photographed 365 lakes. One for every day of the year.",
+   "series": "Irish Stories",
+   "county": "Cavan",
+   "region": "North",
+   "category": "History",
+   "lat": 53.991,
+   "lon": -7.3601,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lough_Ramor_cavan.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lough_Ramor_cavan.jpg?width=1280",
+     "caption": "2017 · Lough Ramor, Co Cavan",
+     "license": "CC BY 4.0",
+     "author": "Oliver Gargan",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Lough_Ramor_cavan.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baronies_of_Cavan.jpg?width=1280",
+     "caption": "1900 · County of Cavan",
+     "license": "Public domain",
+     "author": "P. W. Joyce, Atlas and Cyclopedia of Ireland, p. 50",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Baronies_of_Cavan.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/cavan-365-lakes-hull.jpg",
+     "caption": "1878 · Geology of Ireland",
+     "license": "Public domain",
+     "author": "Edward Hull, The Physical Geology & Geography of Ireland, p. 200",
+     "source_url": "https://archive.org/details/physicalgeologyg00hulluoft/page/n221/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Loughter.JPG?width=1280",
+     "caption": "2006 · Lough Oughter, Cavan",
+     "license": "Public domain",
+     "author": "Sarah777",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Loughter.JPG"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Counties_of_Farmanagh,_Leitrim,_Cavan,_and_Monaghan_-_By_H._Moll_Geographer_-_btv1b530563842.jpg?width=1280",
+     "caption": "1728 · Moll's map, Cavan",
+     "license": "Public domain",
+     "author": "Herman Moll (Bibliothèque nationale de France)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:The_Counties_of_Farmanagh,_Leitrim,_Cavan,_and_Monaghan_-_By_H._Moll_Geographer_-_btv1b530563842.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/450_of_%27Ireland-_its_Scenery,_Character,_etc%27_(11018820714).jpg?width=1280",
+     "caption": "1840s · Map of Cavan",
+     "license": "No known copyright restrictions",
+     "author": "A. Adlard, in S. C. Hall, Ireland: its Scenery, Character, &c. (British Library)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:450_of_%27Ireland-_its_Scenery,_Character,_etc%27_(11018820714).jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/cavan-365-lakes-coote.jpg",
+     "caption": "1802 · Survey of Cavan, p. 36",
+     "license": "Public domain",
+     "author": "Sir Charles Coote, Statistical Survey of the County of Cavan, p. 36",
+     "source_url": "https://archive.org/details/statisticalsurv00cootgoog/page/n114/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Virginia_lough_ramor.jpg?width=1280",
+     "caption": "2017 · Lough Ramor, Virginia",
+     "license": "CC BY 4.0",
+     "author": "Oliver Gargan",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Virginia_lough_ramor.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beat 1, the saying (attributed",
+     "url": "https://www.meathchronicle.ie/?p=53296"
+    },
+    {
+     "title": "Beat 2, ice and drumlins. Hu O'Reilly, Anglo-Celt, 15 Aug 2021",
+     "url": "https://www.farmersjournal.ie/co-cavan-landscape-dominated-by-drumlins-and-lakes-179317"
+    },
+    {
+     "title": "Beat 2, the word drumlin. Ó Dónaill's dictionary (teanglann.ie)",
+     "url": "https://www.teanglann.ie/en/fgb/droimn%C3%ADn"
+    },
+    {
+     "title": "Beat 3, water between the hills. O'Reilly, Anglo-Celt, 15 Aug 2021",
+     "url": "https://www.anglocelt.ie/?p=69454"
+    },
+    {
+     "title": "Beat 4, 2020 and the photographer. O'Reilly, Anglo-Celt, 24 Oct 2021",
+     "url": "https://www.anglocelt.ie/2021/10/24/making-a-real-splash-in-print/"
+    },
+    {
+     "title": "Beat 6, dry lakes. Meath Chronicle, O'Reilly",
+     "url": "https://archive.org/details/statisticalsurv00cootgoog/page/n114/mode/1up"
+    },
+    {
+     "title": "Beat 7, what counts as a lake. O'Reilly, 'The small matter of what makes a lake a lake', Anglo-Ce…",
+     "url": "https://www.anglocelt.ie/?p=62696"
     }
    ],
    "featured": false,
@@ -8243,6 +8447,100 @@
    "booking_url": null
   },
   {
+   "id": "culchie-kiltimagh",
+   "title": "Culchie Kiltimagh",
+   "hook": "Did the word culchie start in Mayo?",
+   "summary": "Did the word culchie start in Mayo? It is a Dublin tease for anyone from the country.",
+   "body": "It is a Dublin tease for anyone from the country. The Oxford dictionary suggests it began as a Mayo town's name: Kiltimagh.\n\nIn Irish, that is Coillte Mach. Coillte means woods. A Victorian scholar found woods in the names around it.\n\nIn parts of Connacht, he wrote, coillte became cultia. Some say culchie may come from coillte: the woods, not one town.\n\nOthers hear cúl an tí, back of the house. So Mayo only has a claim. But Kiltimagh kept the word for woods. Its emigrants are fondly called the Coilltes. In 1968, a festival called them back to Mayo: Coillte Come Home.",
+   "series": "Irish Stories",
+   "county": "Mayo",
+   "region": "West Coast",
+   "category": "History",
+   "lat": 53.8494,
+   "lon": -9.0,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ordnance_Survey_Ireland_Half-Inch_Sheet_11_South_Mayo,_Published_1965.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ordnance_Survey_Ireland_Half-Inch_Sheet_11_South_Mayo,_Published_1965.jpg?width=1280",
+     "caption": "1965 · Ordnance Survey, Mayo",
+     "license": "Public domain",
+     "author": "Ordnance Survey of Ireland, Half-Inch Sheet 11, South Mayo (Dublin, 1965)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Ordnance_Survey_Ireland_Half-Inch_Sheet_11_South_Mayo,_Published_1965.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/culchie-kiltimagh-atlas.jpg",
+     "caption": "1884 · County of Mayo",
+     "license": "Public domain",
+     "author": "John Bartholomew (1831-1893), County of Mayo, revised by P. W. Joyce (1827-1914), in Philips' Handy Atlas of the Counties of Ireland (1884)",
+     "source_url": "https://archive.org/details/philipshandyatla00bart/page/n94/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/culchie-kiltimagh-woods.jpg",
+     "caption": "Joyce · Irish Names of Places",
+     "license": "Public domain",
+     "author": "P. W. Joyce (1827-1914), Irish Names of Places, vol. II (Dublin: Phoenix), p. 447",
+     "source_url": "https://archive.org/details/irishnamesofplac02joycuoft/page/n458/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/culchie-kiltimagh-cultia.jpg",
+     "caption": "1910 · Joyce, page 493",
+     "license": "Public domain",
+     "author": "P. W. Joyce (1827-1914), The Origin and History of Irish Names of Places, vol. I (London: Longmans, Green, 1910), p. 493",
+     "source_url": "https://archive.org/details/originhistoryofi01joycuoft/page/n508/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kiltimagh_Main_Street_(2018).jpg?width=1280",
+     "caption": "2018 · Main Street, Kiltimagh",
+     "license": "CC0",
+     "author": "AlexLippert, Wikimedia Commons",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Kiltimagh_Main_Street_(2018).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Beats 0 and 2 (contested, framed as a suggestion). Wikipedia, Kiltimagh, quoting the OED",
+     "url": "https://en.wikipedia.org/wiki/Kiltimagh"
+    },
+    {
+     "title": "Beat 2, second source. Changing Ireland",
+     "url": "https://changingireland.ie/let-the-begrudgers-at-it-but-keep-going-say-western-pioneers/"
+    },
+    {
+     "title": "Beat 1. Wikipedia, Culchie",
+     "url": "https://en.wikipedia.org/wiki/Culchie"
+    },
+    {
+     "title": "Beat 3. Kiltimagh.ie, the town's own site",
+     "url": "https://www.kiltimagh.ie/kiltimagh-history/"
+    },
+    {
+     "title": "Beat 4, primary. P. W. Joyce, Irish Names of Places, vol. II, p. 447",
+     "url": "https://archive.org/details/irishnamesofplac02joycuoft/page/n458/mode/1up"
+    },
+    {
+     "title": "Beat 5, primary. Joyce, vol. I, p. 493",
+     "url": "https://archive.org/details/originhistoryofi01joycuoft/page/n508/mode/1up"
+    },
+    {
+     "title": "Beat 6 (contested, 'some say'). Wikipedia, Culchie",
+     "url": "https://en.wiktionary.org/wiki/culchie"
+    },
+    {
+     "title": "Beat 7 (contested, 'others hear'). Irish Times letter, 'Culchie origins', Gearoid O Gabhlain",
+     "url": "https://www.irishtimes.com/opinion/letters/culchie-origins-1.126918"
+    },
+    {
+     "title": "Beats 8 and 9. Western People, John Corless, 10 July 2025",
+     "url": "https://www.westernpeople.ie/the-first-coillte-come-home-festival-in-1968_arid-63493.html"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "custom-house",
    "title": "The Custom House",
    "hook": "The Custom House burned for 5 days.",
@@ -9291,6 +9589,99 @@
     {
      "title": "Close. 'So the poet's fear came true' keeps the reading inside the poem",
      "url": "https://en.wikipedia.org/wiki/Donegal_(town)"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "downpatrick-patricks-grave",
+   "title": "Downpatrick Patricks Grave",
+   "hook": "Why does this Downpatrick grave need a boulder?",
+   "summary": "Why does this Downpatrick grave need a boulder? Tradition says Saint Patrick lies here, with Brigid and Columba.",
+   "body": "Tradition says Saint Patrick lies here, with Brigid and Columba. So emigrants carried some of its earth away with them.\n\nEach season, the sexton put back about a wheelbarrow of soil. Then, in 1900, Belfast lawyer Francis Joseph Bigger had the grave covered.\n\nTwelve men took fourteen days to move the granite to a road. One name was cut into it, Patric. Later writers say the stone was to save the soil.\n\nBut in 1964, a travel writer described a Californian nun there. She was scraping soil with a nail file. The boulder had stayed in Downpatrick. The earth was still emigrating.",
+   "series": "Irish Stories",
+   "county": "Down",
+   "region": "North",
+   "category": "History",
+   "lat": 54.3271,
+   "lon": -5.7225,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gravestone_of_St._Patrick,_Downpatrick_2018-07-25.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gravestone_of_St._Patrick,_Downpatrick_2018-07-25.jpg?width=1280",
+     "caption": "2018 · The boulder, Down",
+     "license": "CC BY 4.0",
+     "author": "August Schwerdfeger",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Gravestone_of_St._Patrick,_Downpatrick_2018-07-25.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Romantic_Ireland_(1905)_(14583155458).jpg?width=1280",
+     "caption": "1905 · St Patrick's grave",
+     "license": "No known copyright restrictions",
+     "author": "M. F. Mansfield and Blanche McManus, Romantic Ireland",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Romantic_Ireland_(1905)_(14583155458).jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/downpatrick-patricks-grave-emigrants.jpg",
+     "caption": "1878 · Down and Connor",
+     "license": "Public domain",
+     "author": "Rev. James O'Laverty, An Historical Account of the Diocese of Down and Connor, vol. 1",
+     "source_url": "https://archive.org/details/historicalaccoun01olav/page/n366/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/downpatrick-patricks-grave-notice.jpg",
+     "caption": "1900 · Ulster Journal, p. 59",
+     "license": "Public domain",
+     "author": "F. J. Bigger, Ulster Journal of Archaeology",
+     "source_url": "https://archive.org/details/ulsterjournalofa06ulst/page/n64/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/downpatrick-patricks-grave-patric.jpg",
+     "caption": "1900 · Ulster Journal, p. 62",
+     "license": "Public domain",
+     "author": "F. J. Bigger, The Grave of St. Patrick, Ulster Journal of Archaeology",
+     "source_url": "https://archive.org/details/ulsterjournalofa06ulst/page/n67/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/downpatrick-patricks-grave-monument.jpg",
+     "caption": "1900 · The stone in place",
+     "license": "Public domain",
+     "author": "W. J. Fennell, in the Ulster Journal of Archaeology",
+     "source_url": "https://archive.org/details/ulsterjournalofa06ulst/page/n66/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook, the boulder. Ulster Journal of Archaeology, April 1900, p. 61 (F. J. Bigger)",
+     "url": "https://archive.org/details/ulsterjournalofa06ulst/page/n66/mode/1up"
+    },
+    {
+     "title": "Beat 1, tradition. O'Laverty 1878, p. 288, quoting the couplet",
+     "url": "https://rte.ie/brainstorm/2026/0309/1035725-csi-st-patrick-just-where-is-the-saints-body/"
+    },
+    {
+     "title": "Beat 2, emigrants. O'Laverty 1878, p. 285",
+     "url": "https://archive.org/details/historicalaccoun01olav/page/n366/mode/1up"
+    },
+    {
+     "title": "Beat 3, the sexton. J. J. Marshall, Popular Rhymes and Sayings of Ireland (1924)",
+     "url": "https://libraryireland.com/social-history/popular-rhymes/st-patricks-grave.php"
+    },
+    {
+     "title": "Beat 4, 1900 and Bigger. UJA, January 1900, p. 59",
+     "url": "https://archive.org/details/ulsterjournalofa06ulst/page/n64/mode/1up"
+    },
+    {
+     "title": "Beat 5, the move. UJA, April 1900, p. 62",
+     "url": "https://archive.org/details/ulsterjournalofa06ulst/page/n67/mode/1up"
+    },
+    {
+     "title": "Beat 7 and close, the nun. Irish Times, 10 Nov 1997, on Robert Bryans, Ulster",
+     "url": "https://www.irishtimes.com/opinion/millions-for-saint-patrick-1.124894"
     }
    ],
    "featured": false,
@@ -11140,6 +11531,106 @@
    "booking_url": null
   },
   {
+   "id": "eureka-lalor-laois",
+   "title": "Eureka Lalor Laois",
+   "hook": "This Laois man has £200 on his head.",
+   "summary": "This Laois man has £200 on his head. Raheen's Peter Lalor was digging gold at Ballarat, Australia, in 1854.",
+   "body": "Raheen's Peter Lalor was digging gold at Ballarat, Australia, in 1854. But police hunted any digger without a licence.\n\nThe diggers needed a leader. Nobody came forward, so Lalor did. Under their Southern Cross flag, they swore to stand together.\n\nDays later, soldiers stormed their stockade and shot him in the arm. His men hid him under timber slabs, but he lost the arm.\n\nWhile he hid, posters offered £200 each for him and another man. Nobody claimed it. Within a year, Ballarat elected Lalor. He later became Speaker of parliament. The colony that put a price on his head now paid his salary.",
+   "series": "Irish Stories",
+   "county": "Laois",
+   "region": "East & Midlands",
+   "category": "History",
+   "lat": 52.9653,
+   "lon": -7.3698,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Lalor_by_Ludwig_Becker.jpg?width=500",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Lalor_by_Ludwig_Becker.jpg?width=500",
+     "caption": "1856 · Peter Lalor",
+     "license": "Public domain",
+     "author": "Ludwig Becker (1808-1861), lithograph",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Lalor_by_Ludwig_Becker.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Eureka_Stockade_Gold_License.jpg?width=1280",
+     "caption": "1854 · Gold licence",
+     "license": "Public domain",
+     "author": "Colony of Victoria licence no. 134, printed in Carboni Raffaello's The Eureka Stockade",
+     "source_url": "https://commons.wikimedia.org/wiki/File:The_Eureka_Stockade_Gold_License.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Doudiet_Swearing_allegiance_to_the_Southern_Cross.jpg?width=1280",
+     "caption": "1854 · The Southern Cross",
+     "license": "Public domain",
+     "author": "Charles Doudiet, watercolour",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Doudiet_Swearing_allegiance_to_the_Southern_Cross.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eureka_stockade_battle.jpg?width=1280",
+     "caption": "1854 · Eureka Stockade",
+     "license": "Public domain",
+     "author": "John Black Henderson (1827-1918), watercolour",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Eureka_stockade_battle.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/eureka-lalor-laois-wounded.jpg",
+     "caption": "1855 · Lalor's list",
+     "license": "Public domain",
+     "author": "Carboni Raffaello, The Eureka Stockade (Melbourne, 1855), p. 99",
+     "source_url": "https://archive.org/details/eurekastockadeco00raffuoft/page/n108/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/eureka-lalor-laois-reward.jpg",
+     "caption": "1854 · Reward poster",
+     "license": "Public domain",
+     "author": "Colony of Victoria poster, December 1854, reproduced in Withers, The History of Ballarat (1887)",
+     "source_url": "https://archive.org/details/historyofballara00with/page/n190/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Lalor_as_Speaker.jpg?width=500",
+     "caption": "1893 · Portrait as Speaker",
+     "license": "Public domain",
+     "author": "Annie C. H. Thunder, 1893",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Lalor_as_Speaker.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook, beat 7",
+     "url": "https://archive.org/details/historyofballara00with/page/n190/mode/1up"
+    },
+    {
+     "title": "Hook, beat 1",
+     "url": "https://adb.anu.edu.au/biography/lalor-peter-3980"
+    },
+    {
+     "title": "Beat 2",
+     "url": "https://www.irishtimes.com/opinion/eureka-moment-an-irishman-s-diary-on-peter-lalor-australia-s-outlaw-rebel-turned-parliamentarian-1.4447613"
+    },
+    {
+     "title": "Beat 3",
+     "url": "https://archive.org/details/eurekastockadeco00raffuoft"
+    },
+    {
+     "title": "Beat 4",
+     "url": "https://gutenberg.net.au/ebooks13/1304971h.html"
+    },
+    {
+     "title": "Beat 7",
+     "url": "https://ergo.slv.vic.gov.au/explore-history/rebels-outlaws/law-enforcement/peter-lalor"
+    },
+    {
+     "title": "Close",
+     "url": "https://archive.org/details/irishinaustralia00hogarich"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "eurovision-ireland",
    "title": "Ireland's Eurovision dynasty",
    "hook": "Only one country won Eurovision three times running.",
@@ -11708,6 +12199,109 @@
     {
      "title": "Beat 9. Lady Wilde, pp. 81-82",
      "url": "https://archive.org/details/gpl_2116123_1/page/n103/mode/1up"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "fionn-slieve-gullion",
+   "title": "Fionn Slieve Gullion",
+   "hook": "This Armagh lake turns hair grey, they say.",
+   "summary": "This Armagh lake turns hair grey, they say. In the tale, two sisters loved Fionn mac Cumhaill.",
+   "body": "In the tale, two sisters loved Fionn mac Cumhaill. One swore she would never marry a grey-haired man.\n\nSo her jealous sister conjured a lake on Slieve Gullion, to turn swimmers grey. There, a weeping woman asked Fionn to find her ring.\n\nHe dived and found it, but stepped ashore withered and old. His men dug three days into the sister's hill, until she brought a cure.\n\nHis youth returned. She offered to mend his hair, but he chose grey. An 1879 book noted a lingering local belief in the lake's power. The lake is still there, if you fancy going grey.",
+   "series": "Irish Stories",
+   "county": "Armagh",
+   "region": "North",
+   "category": "History",
+   "lat": 54.1333,
+   "lon": -6.4333,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ordnance_Survey_One-Inch_Sheet_11_The_Mourne_Mountains,_Published_1958.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ordnance_Survey_One-Inch_Sheet_11_The_Mourne_Mountains,_Published_1958.jpg?width=1280",
+     "caption": "1958 · OS map, Slieve Gullion",
+     "license": "Public domain",
+     "author": "Ordnance Survey of Northern Ireland, One-Inch Popular Map, Sheet 11 (1958)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Ordnance_Survey_One-Inch_Sheet_11_The_Mourne_Mountains,_Published_1958.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/fionn-slieve-gullion-finn.jpg",
+     "caption": "1911 · Finn and Saba, Reid",
+     "license": "Public domain",
+     "author": "Stephen Reid (1873-1948), 'I am Saba, O Finn', facing p. 266 in T. W. Rolleston, Myths and Legends of the Celtic Race (1911",
+     "source_url": "https://archive.org/details/mythslegendsofce01roll/page/n358/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/fionn-slieve-gullion-title.jpg",
+     "caption": "1879 · Joyce, p. 351",
+     "license": "Public domain",
+     "author": "P. W. Joyce, Old Celtic Romances (1879), p. 351",
+     "source_url": "https://archive.org/details/oldcelticromance00joycuoft/page/n374/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_County_of_Ardmagh_-_btv1b530564491.jpg?width=1280",
+     "caption": "1685 · Petty's Armagh map",
+     "license": "Public domain",
+     "author": "Sir William Petty (1623-1687), Hiberniae Delineatio, 1685",
+     "source_url": "https://commons.wikimedia.org/wiki/File:The_County_of_Ardmagh_-_btv1b530564491.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/fionn-slieve-gullion-verse.jpg",
+     "caption": "1861 · Ossianic Society, p. 7",
+     "license": "Public domain",
+     "author": "'The Chase of Sliabh Guilleann', Transactions of the Ossianic Society, vol. VI (1861), p. 7",
+     "source_url": "https://archive.org/details/transactionsofos06ossiuoft/page/n26/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Slieve_Gullion.jpg?width=1280",
+     "caption": "c. 2007 · Slieve Gullion",
+     "license": "Public domain",
+     "author": "Deathpool4 (English Wikipedia user), released to the public domain",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Slieve_Gullion.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/fionn-slieve-gullion-cure.jpg",
+     "caption": "1879 · Joyce, p. 360",
+     "license": "Public domain",
+     "author": "P. W. Joyce, Old Celtic Romances (1879), p. 360",
+     "source_url": "https://archive.org/details/oldcelticromance00joycuoft/page/n383/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/fionn-slieve-gullion-note.jpg",
+     "caption": "1879 · Joyce's footnote",
+     "license": "Public domain",
+     "author": "P. W. Joyce, Old Celtic Romances (1879), p. 352",
+     "source_url": "https://archive.org/details/oldcelticromance00joycuoft/page/n375/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beats 1-2. Joyce 1879, p. 351",
+     "url": "https://archive.org/details/oldcelticromance00joycuoft/page/n374/mode/1up"
+    },
+    {
+     "title": "Beats 1-3 and 7, second printed version. Charlotte Brooke, Reliques of Irish Poetry (1789), note…",
+     "url": "https://archive.org/details/reliquesofirishp00broo"
+    },
+    {
+     "title": "Beat 3. Joyce p. 352",
+     "url": "https://archive.org/details/oldcelticromance00joycuoft/page/n375/mode/1up"
+    },
+    {
+     "title": "Beats 4-5. Joyce pp. 353-355",
+     "url": "https://archive.org/details/transactionsofos06ossiuoft/page/n26/mode/1up"
+    },
+    {
+     "title": "Beat 6. Joyce pp. 356-360",
+     "url": "https://archive.org/details/oldcelticromance00joycuoft/page/n383/mode/1up"
+    },
+    {
+     "title": "Close. The lake is on the 1958 Ordnance Survey sheet as 'Calliagh Berras L.', near the summit, an…",
+     "url": "https://www.visitmournegullionstrangford.com/things-to-do/cailleach-bearas-lough-p814531"
     }
    ],
    "featured": false,
@@ -13258,6 +13852,94 @@
    "booking_url": null
   },
   {
+   "id": "gobbins-cliff-path",
+   "title": "Gobbins Cliff Path",
+   "hook": "This Antrim railway bridge never carried a train.",
+   "summary": "This Antrim railway bridge never carried a train. It was a footbridge above the sea at the Gobbins cliffs, Islandmagee.",
+   "body": "It was a footbridge above the sea at the Gobbins cliffs, Islandmagee. Engineer Berkeley Deane Wise planned a cliff walk to help fill the trains.\n\nBut parts of the cliffs rose sheer from deep water. So he cut a path into the rock. Where the sea broke through, he used bridges. This one was towed there and hoisted up.\n\nThe first stretch opened in August 1902. That September, a special train ran with 60 places. People asked for them more than three times over. Guests had tea in a sea cave. The bridge never carried a train. But it helped fill one.",
+   "series": "Irish Stories",
+   "county": "Antrim",
+   "region": "North",
+   "category": "History",
+   "lat": 54.801,
+   "lon": -5.69,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berkeley_Deane_Wise_at_the_Gobbins.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berkeley_Deane_Wise_at_the_Gobbins.jpg?width=1280",
+     "caption": "Early 1900s · Tubular Bridge",
+     "license": "Public domain",
+     "author": "Unknown",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Berkeley_Deane_Wise_at_the_Gobbins.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/gobbins-cliff-path-thrill.jpg",
+     "caption": "1902 · The Sketch, London",
+     "license": "Public domain",
+     "author": "R. J. Welch, The Sketch",
+     "source_url": "https://archive.org/details/the-sketch-1893-1899/1902/The%20Sketch%20%230516v040%20%281902-12-17%29%20%28BNA%29/page/n15/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrush_Rly_Station,_1890s.jpg?width=1280",
+     "caption": "1890s · Portrush station",
+     "license": "Public domain",
+     "author": "Robert French, Lawrence Collection, National Library of Ireland",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Portrush_Rly_Station,_1890s.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/gobbins-cliff-path-welch.jpg",
+     "caption": "1902 · The Irish Naturalist",
+     "license": "Public domain",
+     "author": "R. J. Welch, The Gobbins Cliffs and Caves, Co. Antrim",
+     "source_url": "https://archive.org/details/irishnaturalist11roya/page/n237/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/gobbins-cliff-path-tube.jpg",
+     "caption": "1902 · Inside the bridge",
+     "license": "Public domain",
+     "author": "R. J. Welch, The Sketch",
+     "source_url": "https://archive.org/details/the-sketch-1893-1899/1902/The%20Sketch%20%230516v040%20%281902-12-17%29%20%28BNA%29/page/n16/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/gobbins-cliff-path-general.jpg",
+     "caption": "1902 · The Gobbins path",
+     "license": "Public domain",
+     "author": "R. J. Welch, The Sketch",
+     "source_url": "https://archive.org/details/the-sketch-1893-1899/1902/The%20Sketch%20%230516v040%20%281902-12-17%29%20%28BNA%29/page/n16/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/gobbins-cliff-path-tea.jpg",
+     "caption": "1902 · Report of the outing",
+     "license": "Public domain",
+     "author": "The Irish Naturalist, The British Association in Belfast",
+     "source_url": "https://archive.org/details/irishnaturalist11roya/page/n325/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beat 1, a railway company's footbridge. The Irish Naturalist, Sept 1902, p. 214 (R. J. Welch)",
+     "url": "https://archive.org/details/irishnaturalist11roya/page/n237/mode/1up"
+    },
+    {
+     "title": "Beat 2, Wise and the motive. In Your Pocket",
+     "url": "https://www.inyourpocket.com/northern-ireland/belfast/articles/8-things-you-need-to-know-about-the-gobbins"
+    },
+    {
+     "title": "Beat 5, opening. thegobbinscliffpath.com",
+     "url": "https://thegobbinscliffpath.com/the-gobbins-story"
+    },
+    {
+     "title": "Beats 5 and 6, the outing. The Irish Naturalist, Nov 1902, p. 300, on Thursday 18 September",
+     "url": "https://archive.org/details/irishnaturalist11roya/page/n325/mode/1up"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "gordon-bennett-1903",
    "title": "The 1903 Gordon Bennett Cup",
    "hook": "British racing green may have begun at a Kildare motor race.",
@@ -13822,6 +14504,94 @@
     {
      "title": "Coordinator decision, 27 Oct 2026",
      "url": "https://catalogue.nli.ie/"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "gregg-shorthand-monaghan",
+   "title": "Gregg Shorthand Monaghan",
+   "hook": "A Monaghan man taught America to write faster.",
+   "summary": "A Monaghan man taught America to write faster. At five, he started school in Rockcorry. His biographer says a teacher knocked his head against a classmate's.",
+   "body": "At five, he started school in Rockcorry. His biographer says a teacher knocked his head against a classmate's. It damaged his hearing. John Robert Gregg was taken for slow. His siblings were taught shorthand, but not him.\n\nOne by one, they gave up. He learned a different system alone, from a book. In 1888, in Liverpool, he published his own. Its curves flowed like handwriting.\n\nFive years later, he sailed for Boston and opened a tiny school. A 1918 survey recorded shorthand at 809 American business schools. Nearly two-thirds taught Gregg. The pupil taken for slow was teaching America to write faster.",
+   "series": "Irish Stories",
+   "county": "Monaghan",
+   "region": "North",
+   "category": "History",
+   "lat": 54.1167,
+   "lon": -7.0167,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Robert_Gregg_LOC_33970.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Robert_Gregg_LOC_33970.jpg?width=1280",
+     "caption": "Undated · John Robert Gregg",
+     "license": "Public domain",
+     "author": "Bain News Service, George Grantham Bain Collection, Library of Congress",
+     "source_url": "https://commons.wikimedia.org/wiki/File:John_Robert_Gregg_LOC_33970.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/(Map_of_Ulster_County,_Ireland)._LOC_2005625224.jpg?width=1280",
+     "caption": "1880s · Monaghan, map of Ulster",
+     "license": "Public domain",
+     "author": "Unknown author, Library of Congress",
+     "source_url": "https://commons.wikimedia.org/wiki/File:(Map_of_Ulster_County,_Ireland)._LOC_2005625224.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/gregg-shorthand-monaghan-ten.jpg",
+     "caption": "1913 · Gregg at ten, in print",
+     "license": "Public domain",
+     "author": "The Gregg Writer, June 1913, p. 513",
+     "source_url": "https://archive.org/details/sim_todays-secretary_1913-06_14_10/page/n4/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/gregg-shorthand-monaghan-taylor.jpg",
+     "caption": "1826 · Taylor's shorthand",
+     "license": "Public domain",
+     "author": "Samuel Taylor",
+     "source_url": "https://archive.org/details/essayintendedtoe00tayl/page/n2/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/gregg-shorthand-monaghan-twenty.jpg",
+     "caption": "1913 · Gregg at 20, in print",
+     "license": "Public domain",
+     "author": "The Gregg Writer, June 1913, p. 514",
+     "source_url": "https://archive.org/details/sim_todays-secretary_1913-06_14_10/page/n5/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/111-SC-9704_-_Enlisted_specialists_school,_clerical_class,_Fortress_Monroe,_Va._Instruction_in_typewriting_and_stenography._-_NARA_-_55179739.jpg?width=1280",
+     "caption": "1918 · Stenography class, Virginia",
+     "license": "Public domain",
+     "author": "Lieut. Wm. Fox, US Army Signal Corps",
+     "source_url": "https://commons.wikimedia.org/wiki/File:111-SC-9704_-_Enlisted_specialists_school,_clerical_class,_Fortress_Monroe,_Va._Instruction_in_typewriting_and_stenography._-_NARA_-_55179739.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/gregg-shorthand-monaghan-alphabet.jpg",
+     "caption": "1916 edition · Gregg's alphabet",
+     "license": "Public domain",
+     "author": "John Robert Gregg, 'Gregg Shorthand', New and Revised Edition, p. xvi",
+     "source_url": "https://archive.org/details/greggsshorthandl00greg/page/n19/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook, Monaghan and America. Wild Geese",
+     "url": "https://thewildgeese.irish/profiles/blogs/john-robert-gregg-triumph-against-all-odds"
+    },
+    {
+     "title": "Beat 1, Rockcorry school at five. Wikipedia, citing Cowan p. 11",
+     "url": "https://en.wikipedia.org/wiki/John_Robert_Gregg"
+    },
+    {
+     "title": "Beats 1 and 2, the heads and the hearing (attributed",
+     "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/john-robert-gregg"
+    },
+    {
+     "title": "Beat 6, the survey. H. R. Bonner, 'Shorthand Systems Taught', School Life (US Bureau of Education), 1 Aug 1920",
+     "url": "https://archive.org/details/sim_school-life_1920-08-01_5_3"
     }
    ],
    "featured": false,
@@ -27781,6 +28551,95 @@
    "booking_url": null
   },
   {
+   "id": "scotia-grave-kerry",
+   "title": "Scotia Grave Kerry",
+   "hook": "A pharaoh's daughter, legend says, lies in Kerry.",
+   "summary": "A pharaoh's daughter, legend says, lies in Kerry. In the medieval Book of Invasions, she is Scota, who married Míl of Spain.",
+   "body": "In the medieval Book of Invasions, she is Scota, who married Míl of Spain. After he died, Keating wrote, she sailed for Ireland with their sons.\n\nThree days after landing, they went into battle on Slieve Mish, near Tralee. Her sons won, but Scota fell. The book says she gave her name to a grave between the mountain and the sea.\n\nIn 1841, locals told the Ordnance Survey that her grave was in their glen. It was over 30 feet long and, the surveyors noted, apparently solid rock. Yet a 1960 map gives a pharaoh's daughter her place in Kerry: Scota's Grave.",
+   "series": "Irish Stories",
+   "county": "Kerry",
+   "region": "South",
+   "category": "History",
+   "lat": 52.2283,
+   "lon": -9.7043,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Admiralty_Chart_No_2739_Tralee_and_Brandon_Bays,_Published_1860.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/scotia-grave-kerry-queen.jpg",
+     "caption": "1883 · Queen Scota",
+     "license": "Public domain",
+     "author": "John Fergus O'Hea, engraved by C. M. Grey, in A. M. Sullivan, 'The Story of Ireland' (1883 printing)",
+     "source_url": "https://archive.org/details/storyofirelandna00sull/page/n28/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/scotia-grave-kerry-book.jpg",
+     "caption": "1916 · Book of Conquests",
+     "license": "Public domain",
+     "author": "'Leabhar Gabhála: The Book of Conquests of Ireland', ed. Macalister and MacNeill (1916), p. 269",
+     "source_url": "https://archive.org/details/leabhargabhlab01cluoft/page/n274/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/scotia-grave-kerry-ships.jpg",
+     "caption": "1883 · Sighting Ireland",
+     "license": "Public domain",
+     "author": "A. M. Sullivan, 'The Story of Ireland' (1883 printing), p. 11, engraving 'The Milesians sighting the Promised Isle'",
+     "source_url": "https://archive.org/details/storyofirelandna00sull/page/n22/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/scotia-grave-kerry-keating.jpg",
+     "caption": "1857 · Keating, p. 201",
+     "license": "Public domain",
+     "author": "Geoffrey Keating, 'The History of Ireland', tr. John O'Mahony (1857), p. 201",
+     "source_url": "https://archive.org/details/historyofireland00keat/page/n224/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Admiralty_Chart_No_2739_Tralee_and_Brandon_Bays,_Published_1860.jpg?width=1280",
+     "caption": "Surveyed 1855 · Slieve Mish",
+     "license": "Public domain",
+     "author": "Admiralty Chart 2739, surveyed by Commander R. B. Beechey (1855), published 1860, with later corrections",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_2739_Tralee_and_Brandon_Bays,_Published_1860.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ordnance_Survey_Ireland_Half-inch_Sheet_21_Killarney,_Published_1960.jpg?width=1280",
+     "caption": "1960 · Ordnance Survey",
+     "license": "Public domain",
+     "author": "Ordnance Survey of Ireland, Half-Inch Sheet 21, Killarney (Dublin, 1960)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Ordnance_Survey_Ireland_Half-inch_Sheet_21_Killarney,_Published_1960.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook, legend of a pharaoh's daughter buried in Kerry (attributed",
+     "url": "https://archive.org/details/leabhargabhlab01cluoft/page/n274/mode/1up"
+    },
+    {
+     "title": "Beat 2, WHICH SCOTA. There are two in the Book of Invasions. (a) Daughter of Pharaoh Cingcris, wi…",
+     "url": "https://archive.org/details/leabhargabhlab01cluoft/page/n234/mode/1up"
+    },
+    {
+     "title": "Beat 3, widowed and sailing (attributed",
+     "url": "https://archive.org/details/historyofireland00keat/page/n218/mode/1up"
+    },
+    {
+     "title": "Beat 4, the battle. Keating, tr. O'Mahony (1857), p. 201",
+     "url": "https://archive.org/details/historyofireland00keat/page/n224/mode/1up"
+    },
+    {
+     "title": "Beats 6 and 7, 1841. Logainm (Placenames Database of Ireland), Feart Scota / Scota's Grave, quoti…",
+     "url": "https://www.logainm.ie/en/1415138"
+    },
+    {
+     "title": "Close, the name on the map. Ordnance Survey of Ireland, Half-Inch Sheet 21, Killarney, 1960, prin…",
+     "url": "https://commons.wikimedia.org/wiki/File:Ordnance_Survey_Ireland_Half-inch_Sheet_21_Killarney,_Published_1960.jpg"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "shackleton-kilkea",
    "title": "Shackleton Kilkea",
    "hook": "Endurance was named for a Kildare family motto.",
@@ -30022,6 +30881,87 @@
    ],
    "featured": false,
    "is_free_preview": true,
+   "booking_url": null
+  },
+  {
+   "id": "st-valentine-whitefriar-street",
+   "title": "St Valentine Whitefriar Street",
+   "hook": "Under this Dublin altar is a sealed box.",
+   "summary": "Under this Dublin altar is a sealed box. It is there because a Dublin friar impressed a pope.",
+   "body": "It is there because a Dublin friar impressed a pope. John Spratt drew crowds preaching in Rome. The Pope gave him a gift.\n\nIt was a wooden case, tied with red silk ribbon and sealed. The letter with it said the body inside was St Valentine's. A procession brought it to Whitefriar Street in November 1836.\n\nInterest faded, especially after Spratt died. Some say the box was lost, but 1906 newspapers covered it. Churches in Rome, Terni and Glasgow claim St Valentine's relics too. So who is under the Dublin altar? The letter names Valentine, and the seal, they say, is unbroken.",
+   "series": "Irish Stories",
+   "county": "Dublin",
+   "region": "Dublin",
+   "category": "History",
+   "lat": 53.3399,
+   "lon": -6.267,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dublino,_nostra_signora_del_monte_carmelo,_interno,_altare_di_san_valentino_01.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dublino,_nostra_signora_del_monte_carmelo,_interno,_altare_di_san_valentino_01.jpg?width=1280",
+     "caption": "2020 · St Valentine altar",
+     "license": "CC BY 3.0",
+     "author": "Sailko, own work, 30 Jan 2020, via Wikimedia Commons",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Dublino,_nostra_signora_del_monte_carmelo,_interno,_altare_di_san_valentino_01.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DUBLIN(1837)_p055_THE_CHURCH_OF_THE_CARMELITE_FRIARY,_YORK_ROAD.jpg?width=1280",
+     "caption": "1837 · Carmelite church, Dublin",
+     "license": "Public domain",
+     "author": "Thomas Barber after George Petrie",
+     "source_url": "https://commons.wikimedia.org/wiki/File:DUBLIN(1837)_p055_THE_CHURCH_OF_THE_CARMELITE_FRIARY,_YORK_ROAD.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Delaroche_-_Gr%C3%A9goire_XVI,_pape_(1765-1846)_-_MV_4835_-_Museum_of_the_History_of_France.jpg?width=1280",
+     "caption": "1844 · Pope Gregory XVI",
+     "license": "Public domain",
+     "author": "Paul Delaroche (1797-1856), oil painting, 1844",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Delaroche_-_Gr%C3%A9goire_XVI,_pape_(1765-1846)_-_MV_4835_-_Museum_of_the_History_of_France.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dublino,_nostra_signora_del_monte_carmelo,_interno,_altare_di_san_valentino_03.jpg?width=1280",
+     "caption": "2020 · Casket, Whitefriar St",
+     "license": "CC BY 3.0",
+     "author": "Sailko, own work, 30 Jan 2020, via Wikimedia Commons",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Dublino,_nostra_signora_del_monte_carmelo,_interno,_altare_di_san_valentino_03.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1836_map_of_Dublin.jpg?width=1280",
+     "caption": "1836 · Map of Dublin",
+     "license": "Public domain",
+     "author": "Drawn by W. B. Clarke, engraved by E. Turrell, Society for the Diffusion of Useful Knowledge, 1836",
+     "source_url": "https://commons.wikimedia.org/wiki/File:1836_map_of_Dublin.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Interior_of_the_Carmelite_Church,_Dublin,_1832_(IA_jstor-30002928)_(cropped).jpg?width=1280",
+     "caption": "1832 · Inside the church",
+     "license": "Public domain",
+     "author": "The Dublin Penny Journal, vol. 1 (1832)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Carmelite_Church,_Dublin,_1832_(IA_jstor-30002928)_(cropped).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook + close (sealed box)",
+     "url": "https://irishheritagenews.ie/relics-of-st-valentine-in-dublin/"
+    },
+    {
+     "title": "Hook + close, second source",
+     "url": "https://thewildgeese.irish/profiles/blogs/saint-valentine-in-ireland"
+    },
+    {
+     "title": "Beats 2-3, second source (reprints the Dictionary of Irish Biography life of Spratt, doi 10.3318/…",
+     "url": "https://irishamerica.com/2025/02/the-friar-and-the-saint-how-st-valentine-came-to-dublin"
+    },
+    {
+     "title": "Beat 6, the popular version",
+     "url": "https://www.irishcentral.com/roots/history/saint-valentine-dublin"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
    "booking_url": null
   },
   {
