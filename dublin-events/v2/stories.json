@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T10:42:30.404901+00:00",
- "count": 367,
+ "generated_at": "2026-12-29T14:23:03.034495+00:00",
+ "count": 377,
  "stories": [
   {
    "id": "abbey-theatre",
@@ -673,7 +673,7 @@
      "source_url": "https://commons.wikimedia.org/wiki/File:Tyrone._Drawn_by_R._Creighton._Engraved_by_I._Dower,_Pentonville_London._(to_accompany)_Lewis%27s_Atlas_comprising_the_counties_of_(IA_dr_tyrone-drawn-by-r-creighton-engraved-by-i-dower-pentonville-london-t-13536032).jpg"
     },
     {
-     "url": "https://dublinevents-75714.web.app/img/archive/annie-maunder-strabane-heliograph.jpg",
+     "url": "https://dublinevents-75714.web.app/img/archive/annie-maunder-strabane-heliograph-upright.jpg",
      "caption": "1908 · Greenwich heliograph",
      "license": "Public domain",
      "author": "'Photo-heliograph for photographing the Sun, 1908', Plate XVII fig. 2, The Heavens and Their Story (1908)",
@@ -687,7 +687,7 @@
      "source_url": "https://archive.org/details/heavenstheirstor00maunrich/page/n10/mode/1up"
     },
     {
-     "url": "https://dublinevents-75714.web.app/img/archive/annie-maunder-strabane-plate24.jpg",
+     "url": "https://dublinevents-75714.web.app/img/archive/annie-maunder-strabane-plate24-upright.jpg",
      "caption": "1908 · The diagram, reprinted",
      "license": "Public domain",
      "author": "Plate XXIV, 'Distribution of spot-centres in latitude, rotation by rotation, 1877-1902', The Heavens and Their Story (1908)",
@@ -1346,7 +1346,7 @@
      "source_url": "https://archive.org/details/journalofroyalso2555roya/page/297/mode/1up"
     },
     {
-     "url": "https://dublinevents-75714.web.app/img/archive/athenry-town-walls-grose.jpg",
+     "url": "https://dublinevents-75714.web.app/img/archive/athenry-town-walls-grose-upright.jpg",
      "caption": "1792 · Athenry Abbey",
      "license": "Public domain",
      "author": "Sparrow (engraver) after Angelo Maria Bigari, 'Athenry Abbey, Co. Galway', in Francis Grose, The Antiquities of Ireland, vol. 1 (pub. S.…",
@@ -2780,7 +2780,7 @@
    "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Castle_or_traffic_obstruction_-_Clonmels_dilemma%3F_(27689791759).jpg?width=1280",
    "gallery": [
     {
-     "url": "https://dublinevents-75714.web.app/img/archive/bianconi-coaches-longcar.jpg",
+     "url": "https://dublinevents-75714.web.app/img/archive/bianconi-coaches-longcar-upright.jpg",
      "caption": "1878 · A long car, M. A. Hayes",
      "license": "Public domain",
      "author": "Michael Angelo Hayes, in Mrs Morgan John O'Connell, Charles Bianconi: a biography (1878), plate facing p. 134",
@@ -3270,6 +3270,102 @@
    ],
    "featured": true,
    "is_free_preview": true,
+   "booking_url": null
+  },
+  {
+   "id": "boann-boyne",
+   "title": "Boann Boyne",
+   "hook": "The name Boyne is over 1,800 years old.",
+   "summary": "The name Boyne is over 1,800 years old. Ptolemy, a Greek geographer, put the river on his map of Ireland.",
+   "body": "Ptolemy, a Greek geographer, put the river on his map of Ireland. A copy printed in 1486 spells it Bubinda.\n\nBut whose name is it? A medieval poem gives the river 15 names. From source to sea, though, it is Boann, after a woman.\n\nThat woman's husband had a secret well. Tradition puts it at Carbury, in Kildare. Boann came to test its power. She walked around it three times. Three waves burst out and maimed her.\n\nShe ran for the sea to hide her wounds. The water followed, and she died. That water, the poem says, is the Boyne. The name on the map, scholars think, is hers.",
+   "series": "Irish Stories",
+   "county": "Kildare",
+   "region": "East & Midlands",
+   "category": "History",
+   "lat": 53.367,
+   "lon": -6.967,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prima_Europe_tabula.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prima_Europe_tabula.jpg?width=1280",
+     "caption": "1486 · Printed at Ulm",
+     "license": "Public domain",
+     "author": "After Ptolemy, Ulm edition",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Prima_Europe_tabula.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Map_after_Ptolemy%27s_Geographia_(Burney_MS_111,_f.15r).jpeg?width=1280",
+     "caption": "c. 1420 · Greek copy",
+     "license": "Public domain",
+     "author": "After Ptolemy",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Map_after_Ptolemy%27s_Geographia_(Burney_MS_111,_f.15r).jpeg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/boann-boyne-poem27.jpg",
+     "caption": "1913 · Boand poem, p. 27",
+     "license": "Public domain",
+     "author": "Edward Gwynn (ed. and tr.), The Metrical Dindshenchas, Part III (1913)",
+     "source_url": "https://archive.org/details/toddlectureserie10royauoft/page/27/"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/boann-boyne-poem29.jpg",
+     "caption": "1913 · Boand poem, p. 29",
+     "license": "Public domain",
+     "author": "Edward Gwynn (ed. and tr.), The Metrical Dindshenchas, Part III (1913)",
+     "source_url": "https://archive.org/details/toddlectureserie10royauoft/page/29/"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/boann-boyne-carbury.jpg",
+     "caption": "1849 · Carbury Castle, Kildare",
+     "license": "Public domain",
+     "author": "Wood engraving signed Hanlon, in W. R. Wilde, The Beauties of the Boyne, and its Tributary, the Blackwater (1849)",
+     "source_url": "https://archive.org/details/beautiesofboyne00wild/page/27/"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/boann-boyne-poem31.jpg",
+     "caption": "1913 · Boand poem, p. 31",
+     "license": "Public domain",
+     "author": "Edward Gwynn (ed. and tr.), The Metrical Dindshenchas, Part III (1913)",
+     "source_url": "https://archive.org/details/toddlectureserie10royauoft/page/31/"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/River_boyne_newgrange_2024-06-02.jpg?width=1280",
+     "caption": "2023 · The Boyne, Co Meath",
+     "license": "CC BY 4.0",
+     "author": "Z thomas · Wikimedia Commons",
+     "source_url": "https://commons.wikimedia.org/wiki/File:River_boyne_newgrange_2024-06-02.jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Beat 0 (hook), a name over 1,800 years old. Darcy and Flynn, Irish Geography 41",
+     "url": "https://ihst.nw.ru/Files/News/201_/Geography/Darcy_Flynn_Ptolemy_Ireland_2008.pdf"
+    },
+    {
+     "title": "Beat 2, a copy printed in 1486 spells it Bubinda. The object itself",
+     "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Periods/Roman/_Texts/Ptolemy/2/1*.html"
+    },
+    {
+     "title": "Beat 3, a medieval poem gives fifteen names, even the Tiber (attributed to the poem). Gwynn p. 27",
+     "url": "https://archive.org/details/toddlectureserie10royauoft/page/27/"
+    },
+    {
+     "title": "Beat 4, from source to sea the river is Boann, after a woman (attributed to the poem). Metrical D…",
+     "url": "https://archive.org/details/toddlectureserie10royauoft/page/29/"
+    },
+    {
+     "title": "Beat 5, her husband's secret well; tradition at Carbury (attributed). Gwynn p. 29",
+     "url": "https://archive.org/details/beautiesofboynei00wild/page/24/"
+    },
+    {
+     "title": "Beat 6 (solemn), three times round, three waves. Gwynn p. 31",
+     "url": "https://archive.org/details/toddlectureserie10royauoft/page/31/"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
    "booking_url": null
   },
   {
@@ -6147,7 +6243,7 @@
      "source_url": "https://commons.wikimedia.org/wiki/File:Annan,_Thomas_-_Gallowgate_(Zeno_Fotografie).jpg"
     },
     {
-     "url": "https://dublinevents-75714.web.app/img/archive/celtic-fc-walfrid-ballymote-ballymote.jpg",
+     "url": "https://dublinevents-75714.web.app/img/archive/celtic-fc-walfrid-ballymote-ballymote-upright.jpg",
      "caption": "1792 · Ballymote Castle",
      "license": "Public domain",
      "author": "Thomas Medland (engraver) after T. Cocking, 'Ballymote Castle Pl.2. Co. Sligo', in Francis Grose, The Antiquities of Ireland, vol. 1 (pub.…",
@@ -7698,7 +7794,7 @@
      "source_url": "https://commons.wikimedia.org/wiki/File:Iona_Cathedral,_Iona,_Scotland,_ca._1899.jpg"
     },
     {
-     "url": "https://dublinevents-75714.web.app/img/archive/colmcille-battle-of-the-books-shrine.jpg",
+     "url": "https://dublinevents-75714.web.app/img/archive/colmcille-battle-of-the-books-shrine-upright.jpg",
      "caption": "1916 · The Cathach's shrine",
      "license": "Public domain",
      "author": "Plate XXXV, 'Lid of the Shrine of the Cathach', in Lawlor, PRIA 33 C (1916)",
@@ -9719,7 +9815,7 @@
      "source_url": "https://commons.wikimedia.org/w/index.php?title=File:Revue_celtique_Tome_3,_1876-1878.djvu&page=361"
     },
     {
-     "url": "https://dublinevents-75714.web.app/img/archive/dream-of-aengus-swans.jpg",
+     "url": "https://dublinevents-75714.web.app/img/archive/dream-of-aengus-swans-upright.jpg",
      "caption": "1885-97 · Bewick's swans",
      "license": "Public domain",
      "author": "Archibald Thorburn (1860-1935), 'Bewick's Swan', in Lord Lilford, Coloured Figures of the Birds of the British Islands, vol. 7 (1885-97)",
@@ -15822,7 +15918,7 @@
    "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KildareDistanceAllen.JPG?width=1280",
    "gallery": [
     {
-     "url": "https://dublinevents-75714.web.app/img/archive/hill-of-allen-fionn-mcgann.jpg",
+     "url": "https://dublinevents-75714.web.app/img/archive/hill-of-allen-fionn-mcgann-upright.jpg",
      "caption": "c. 1905 · The Hill of Allen",
      "license": "Public domain",
      "author": "Professor McGann, of the College, Newbridge (photograph)",
@@ -16072,7 +16168,7 @@
    "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Old_Man_of_the_Holy_Well_(24793844162).jpg?width=1280",
    "gallery": [
     {
-     "url": "https://dublinevents-75714.web.app/img/archive/holy-wells-rag-trees-rags.jpg",
+     "url": "https://dublinevents-75714.web.app/img/archive/holy-wells-rag-trees-rags-upright.jpg",
      "caption": "1900 · Rags, Tobernalt, Sligo",
      "license": "Public domain",
      "author": "Photo. by T. Kilgannon, Sligo (taken November 1900), Fig. 27 in W. G. Wood-Martin, Traces of the Elder Faiths of Ireland, vol. II (1901)",
@@ -17277,21 +17373,21 @@
      "source_url": "https://archive.org/details/thejournaloftheroyahistoireland4s7/page/n240/mode/1up"
     },
     {
-     "url": "https://dublinevents-75714.web.app/img/archive/inishmurray-wall.jpg",
+     "url": "https://dublinevents-75714.web.app/img/archive/inishmurray-wall-upright.jpg",
      "caption": "1887 · The cashel wall",
      "license": "Public domain",
      "author": "W. F. Wakeman, 'Inis Muiredaich, now Inismurray, and its Antiquities', JRHAAI 4th ser. vol. 7 (1887)",
      "source_url": "https://archive.org/details/thejournaloftheroyahistoireland4s7/page/n254/mode/1up"
     },
     {
-     "url": "https://dublinevents-75714.web.app/img/archive/inishmurray-ruins.jpg",
+     "url": "https://dublinevents-75714.web.app/img/archive/inishmurray-ruins-upright.jpg",
      "caption": "1879 · Inside the cashel",
      "license": "Public domain",
      "author": "W. F. Wakeman (drawing signed and dated 1879), printed in JRHAAI 4th ser. vol. 7 (1887)",
      "source_url": "https://archive.org/details/thejournaloftheroyahistoireland4s7/page/n256/mode/1up"
     },
     {
-     "url": "https://dublinevents-75714.web.app/img/archive/inishmurray-plan.jpg",
+     "url": "https://dublinevents-75714.web.app/img/archive/inishmurray-plan-upright.jpg",
      "caption": "1887 · Plan of the cashel",
      "license": "Public domain",
      "author": "W. F. Wakeman, 'Inis Muiredaich, now Inismurray, and its Antiquities', JRHAAI 4th ser. vol. 7 (1887)",
@@ -18363,6 +18459,100 @@
     {
      "title": "Photo 'fire",
      "url": "https://commons.wikimedia.org/wiki/File:Whiskey_Fire_Dublin.png"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "jealous-wall-belvedere",
+   "title": "Jealous Wall Belvedere",
+   "hook": "Why did a Westmeath earl build a ruin?",
+   "summary": "Why did a Westmeath earl build a ruin? Robert Rochfort was the Earl of Belvedere, with a fine villa above Lough Ennell.",
+   "body": "Robert Rochfort was the Earl of Belvedere, with a fine villa above Lough Ennell. But his brother George lived next door, in a far bigger house.\n\nThe story goes that Robert could not stand the sight of it. So around 1760 he hid it behind a three-storey wall.\n\nIt was built as a wrecked castle, with some windows already broken. Within thirty years, a guidebook was listing it as the ruins of a castle.\n\nThen, in the 1950s, George's great house was gutted and left without a roof. So today the Jealous Wall is a fake ruin, hiding a real one.",
+   "series": "Irish Stories",
+   "county": "Westmeath",
+   "region": "East & Midlands",
+   "category": "History",
+   "lat": 53.477,
+   "lon": -7.368,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jealous_Wall_Belvedere_House,_Mullingar_-_panoramio.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jealous_Wall_Belvedere_House,_Mullingar_-_panoramio.jpg?width=1280",
+     "caption": "2010 · The Jealous Wall",
+     "license": "CC BY 3.0",
+     "author": "Robin Pollard · Panoramio, via Wikimedia Commons",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Jealous_Wall_Belvedere_House,_Mullingar_-_panoramio.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Belvedere_House.jpg?width=1280",
+     "caption": "2006 · Belvedere House",
+     "license": "CC BY 2.0",
+     "author": "Liam Hughes · Flickr, via Wikimedia Commons",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Belvedere_House.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/jealous-wall-belvedere-map.jpg",
+     "caption": "1783 · Road map, plate 250",
+     "license": "Public domain",
+     "author": "George Taylor and Andrew Skinner",
+     "source_url": "https://archive.org/details/taylorskinnersma00tayl/page/n281/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Robert_Rochfort,_1st_Earl_of_Belvedere_(1708-1774)_by_Robert_Hunter.jpg?width=1280",
+     "caption": "18th century · Lord Belvedere",
+     "license": "Public domain",
+     "author": "Robert Hunter (18th century)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Robert_Rochfort,_1st_Earl_of_Belvedere_(1708-1774)_by_Robert_Hunter.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/jealous-wall-belvedere-guide.jpg",
+     "caption": "1786 · Post-Chaise Companion",
+     "license": "Public domain",
+     "author": "William Wilson",
+     "source_url": "https://archive.org/details/postchaisecompan00wils/page/n260/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beat 5. NIAH, Reg. No. 15402614",
+     "url": "https://www.buildingsofireland.ie/buildings-search/building/15402614/the-jealous-wall-westmeath"
+    },
+    {
+     "title": "Beats 1 and 4, second source. Irish Times, 5 Feb 2000",
+     "url": "https://www.irishtimes.com/news/folly-me-up-1.242063"
+    },
+    {
+     "title": "Beat 1, 'above Lough Ennell'. Arthur Young, A Tour in Ireland, 5 July 1776",
+     "url": "https://www.gutenberg.org/ebooks/22387"
+    },
+    {
+     "title": "Beat 6, check on the 1786 entry. Samuel Lewis, A Topographical Dictionary of Ireland (1837), Moylisker",
+     "url": "https://archive.org/details/topographicaldic02inlewi"
+    },
+    {
+     "title": "Beat 2. NIAH, Tudenham Park, Reg. No. 15402617",
+     "url": "https://www.buildingsofireland.ie/buildings-search/building/15402617/tudenham-park-rochfort-demesne-westmeath"
+    },
+    {
+     "title": "Beat 3, the motive, as tradition only. NIAH",
+     "url": "https://archive.org/details/ancientmodernske00wood/page/n36/mode/1up"
+    },
+    {
+     "title": "Beats 4, 5 and close. Damian Murphy (NIAH), History Ireland, March/April 2025",
+     "url": "https://historyireland.com/?p=35665"
+    },
+    {
+     "title": "Beat 6. The Post-Chaise Companion (Dublin, 1786)",
+     "url": "https://archive.org/details/postchaisecompan00wils/page/n260/mode/1up"
+    },
+    {
+     "title": "Beat 7 and close. NIAH, Tudenham Park",
+     "url": "https://www.westmeathexaminer.ie/?p=128101"
     }
    ],
    "featured": false,
@@ -20017,7 +20207,7 @@
      "source_url": "https://commons.wikimedia.org/wiki/File:Dublin_Penny_Journal_1835-12-26_Dublin_%26_Kingstown_Railway_Second_Class_Carriage_by_E._Heyden.png"
     },
     {
-     "url": "https://dublinevents-75714.web.app/img/archive/kingstown-railway-1834-kingstown.jpg",
+     "url": "https://dublinevents-75714.web.app/img/archive/kingstown-railway-1834-kingstown-upright.jpg",
      "caption": "1834 · Kingstown Harbour",
      "license": "Public domain",
      "author": "A. Nicholl (drawn), R. Clayton (engraved), Dublin Penny Journal vol. III, 25 Oct 1834, p. 136",
@@ -20278,7 +20468,7 @@
    "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Knocknarea.jpg?width=1280",
    "gallery": [
     {
-     "url": "https://dublinevents-75714.web.app/img/archive/knocknarea-maeve-cairn-carn.jpg",
+     "url": "https://dublinevents-75714.web.app/img/archive/knocknarea-maeve-cairn-carn-upright.jpg",
      "caption": "1895 · Cairn on Knocknarea",
      "license": "Public domain",
      "author": "W. G. Wood-Martin, Pagan Ireland (1895), fig. 83, after Robert Welch",
@@ -20926,6 +21116,192 @@
     {
      "title": "James Hoban was an Irish-American architect, best known for designing the White House; both the C…",
      "url": "https://en.wikipedia.org/wiki/James_Hoban"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "leitrim-shortest-coast",
+   "title": "Leitrim Shortest Coast",
+   "hook": "Leitrim only just touches the sea.",
+   "summary": "Leitrim only just touches the sea. Its coast, at Tullaghan, runs about five kilometres. No coastal county has less.",
+   "body": "Its coast, at Tullaghan, runs about five kilometres. No coastal county has less. So why does it have one at all? Start with a chief named MacClancy.\n\nHe held the mountains here in the 1580s, and the shore below them. But MacClancy answered to a greater lord inland, O'Rourke.\n\nThen the Crown turned O'Rourke's country into a new county, Leitrim. And MacClancy's land came with it, all the way to the sea.\n\nNeither lord lasted long. MacClancy was killed in 1590, and O'Rourke was hanged the next year. But the county kept MacClancy's shore. And Leitrim still touches the sea, only just.",
+   "series": "Irish Stories",
+   "county": "Leitrim",
+   "region": "West Coast",
+   "category": "History",
+   "lat": 54.4683,
+   "lon": -8.3311,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baronies_of_Leitrim.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baronies_of_Leitrim.jpg?width=1280",
+     "caption": "1900 · County of Leitrim",
+     "license": "Public domain",
+     "author": "P. W. Joyce, Atlas and Cyclopedia of Ireland",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Baronies_of_Leitrim.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Admiralty_Chart_No_2702_Donegal_Bay,_Published_1959.jpg?width=1280",
+     "caption": "c. 1974 · Donegal Bay chart",
+     "license": "Public domain",
+     "author": "UK Hydrographic Office",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_2702_Donegal_Bay,_Published_1959.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/leitrim-shortest-coast-map1609.jpg",
+     "caption": "1897 · Copy of a 1609 map",
+     "license": "Public domain",
+     "author": "Map in Hugh Allingham, Captain Cuellar's Adventures in Connacht and Ulster",
+     "source_url": "https://archive.org/details/captaincuellarsa00alli/page/n11/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/leitrim-shortest-coast-baronies.jpg",
+     "caption": "1885 · State Papers, Ireland",
+     "license": "Public domain",
+     "author": "Calendar of State Papers, Ireland, 1588-1592 (ed. H. C. Hamilton, 1885), p. 464",
+     "source_url": "https://archive.org/details/calendarofstatep04greauoft/page/464/"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/leitrim-shortest-coast-erected.jpg",
+     "caption": "1878 · Ireland in 1598, p.147",
+     "license": "Public domain",
+     "author": "The Description of Ireland in 1598, ed. Edmund Hogan, p. 147",
+     "source_url": "https://archive.org/details/descriptionofire00hogauoft/page/147/"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/leitrim-shortest-coast-bundras.jpg",
+     "caption": "1878 · Ireland in 1598, p.148",
+     "license": "Public domain",
+     "author": "The Description of Ireland in 1598, ed. Edmund Hogan, p. 148",
+     "source_url": "https://archive.org/details/descriptionofire00hogauoft/page/148/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beat 1, the length and the claim. Heritage Council, 'Irish Coastal Habitats",
+     "url": "https://www.heritagecouncil.ie/content/files/irish_coastal_habitats_impacts_conservation_areas_1998_2mb.pdf"
+    },
+    {
+     "title": "Beat 1, where it is. Printed on Admiralty Chart 2702, Donegal Bay (surveyed 1852)",
+     "url": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_2702_Donegal_Bay,_Published_1959.jpg"
+    },
+    {
+     "title": "Beats 2 and 3, MacClancy, his mountains and his shore. Hugh Allingham, 'Captain Cuellar's Adventu…",
+     "url": "https://archive.org/details/captaincuellarsa00alli/page/15/"
+    },
+    {
+     "title": "Beat 4, he answered to O'Rourke. Calendar of the State Papers, Ireland, 1588-1592 (1885), p. 464,…",
+     "url": "https://archive.org/details/calendarofstatep04greauoft/page/464/"
+    },
+    {
+     "title": "Beat 5, the new county. 'The Description of Ireland ... in anno 1598', ed. Edmund Hogan (1878), p. 147",
+     "url": "https://archive.org/details/descriptionofire00hogauoft/page/147/"
+    },
+    {
+     "title": "Beat 6 and close, his land came with it, to the sea. The 1598 Description, pp. 147-148, goes on w…",
+     "url": "https://archive.org/details/descriptionofire00hogauoft/page/148/"
+    },
+    {
+     "title": "Beat 7, the two deaths (solemn). MacClancy",
+     "url": "https://archive.org/details/calendarofstatep04greauoft/page/333/"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "leopardstown-name",
+   "title": "Leopardstown Name",
+   "hook": "Dublin's Leopardstown was never named after leopards.",
+   "summary": "Dublin's Leopardstown was never named after leopards. Its old name was Leperstown. In Irish, Baile na Lobhar, town of the lepers.",
+   "body": "Its old name was Leperstown. In Irish, Baile na Lobhar, town of the lepers. They belonged to St Stephen's hospital, outside Dublin's walls.\n\nAn old city rule kept people with leprosy out. But they had land. In 1230, the master and the lepers rented out half.\n\nGeoffrey and Sara Tyrel owed them two marks a year. The people outside the walls were landlords. That, one historian says, gave the place its name. Yet he found no proof they lived there.\n\nCenturies later, the name slipped. An 1801 survey prints Leopardstown. Take away the leopard, and you find the owners: people the city shut out.",
+   "series": "Irish Stories",
+   "county": "Dublin",
+   "region": "Dublin",
+   "category": "History",
+   "lat": 53.27,
+   "lon": -6.205,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luipaard_(Panthera_pardus)_Lupaerd._Panthera._Leopard._(titel_op_object),_RP-T-BR-2017-1-1-94.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luipaard_(Panthera_pardus)_Lupaerd._Panthera._Leopard._(titel_op_object),_RP-T-BR-2017-1-1-94.jpg?width=1280",
+     "caption": "c. 1600 · Leopard drawing",
+     "license": "CC0",
+     "author": "Rijksmuseum RP-T-BR-2017-1-1-94, album of animal drawings, 1596-1610",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Luipaard_(Panthera_pardus)_Lupaerd._Panthera._Leopard._(titel_op_object),_RP-T-BR-2017-1-1-94.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/leopardstown-name-roll.jpg",
+     "caption": "1578 entry · Dublin records",
+     "license": "Public domain",
+     "author": "Calendar of Ancient Records of Dublin, vol. II, p. 129 (ed. J. T. Gilbert)",
+     "source_url": "https://archive.org/details/calendarofancien02dubl/page/n160/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_of_%27Remains_of_St._Mary%27s_Abbey,_Dublin._Their_explorations_and_researches,_A.D._1886%27_(11189945763).jpg?width=1280",
+     "caption": "1610 · Speed's map of Dublin",
+     "license": "No known copyright restrictions",
+     "author": "After John Speed, 1610",
+     "source_url": "https://commons.wikimedia.org/wiki/File:10_of_%27Remains_of_St._Mary%27s_Abbey,_Dublin._Their_explorations_and_researches,_A.D._1886%27_(11189945763).jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/leopardstown-name-deed.jpg",
+     "caption": "1230 deed · Dublin records",
+     "license": "Public domain",
+     "author": "Calendar of Ancient Records of Dublin, vol. I, p. 168 (ed. J. T. Gilbert, 1889)",
+     "source_url": "https://archive.org/details/calendarofancien01dubl/page/n193/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_environs_of_Dublin._Drawn_%26_engraved_by_B.R._Davies,_16_George_Street,_Euston_Square._Published_under_the_superintendence_of_(IA_dr_the-environs-of-dublin-drawn-engraved-by-br-davies-16-george-street-00534103).jpg?width=1280",
+     "caption": "c. 1837 · South of Dublin",
+     "license": "Public domain",
+     "author": "B. R. Davies for the Society for the Diffusion of Useful Knowledge",
+     "source_url": "https://commons.wikimedia.org/wiki/File:The_environs_of_Dublin._Drawn_%26_engraved_by_B.R._Davies,_16_George_Street,_Euston_Square._Published_under_the_superintendence_of_(IA_dr_the-environs-of-dublin-drawn-engraved-by-br-davies-16-george-street-00534103).jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/leopardstown-name-survey.jpg",
+     "caption": "1801 · Survey of Co. Dublin",
+     "license": "Public domain",
+     "author": "Joseph Archer, Statistical Survey of the County Dublin (1801), p. 105",
+     "source_url": "https://archive.org/details/statisticalsurv00archgoog/page/n133/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook and beat 1, the name. Placenames researchers at sraidainm.ie / logainm.ie, note on Leopardst…",
+     "url": "https://www.sraidainm.ie/en/themes/80"
+    },
+    {
+     "title": "Hook and beat 1, second source. P. W. Joyce, The Origin and History of Irish Names of Places, vol. II, p. 82",
+     "url": "https://archive.org/details/originhistoryofi02joycuoft/page/n93/mode/1up"
+    },
+    {
+     "title": "Beat 2, St Stephen's. F. Elrington Ball, A History of the County Dublin, part I (1902), p. 109",
+     "url": "https://archive.org/details/historyofcountyd01ball/page/n126/mode/1up"
+    },
+    {
+     "title": "Beat 2, second source. PLOS ONE (2018), 'Leprosy at the edge of Europe",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0209495"
+    },
+    {
+     "title": "Beat 3, the rule. Calendar of Ancient Records of Dublin, vol. I, p. 220, ordinances by the common…",
+     "url": "https://archive.org/details/calendarofancien01dubl/page/n247/mode/1up"
+    },
+    {
+     "title": "Beats 4 and 5, the deed. Calendar of Ancient Records of Dublin, vol. I, pp. 168-169, White Book no. 145",
+     "url": "https://archive.org/details/calendarofancien01dubl/page/n193/mode/1up"
+    },
+    {
+     "title": "Beat 7. Ball (1902), p. 109",
+     "url": "https://archive.org/details/statisticalsurv00archgoog/page/n133/mode/1up"
     }
    ],
    "featured": false,
@@ -22210,6 +22586,95 @@
     {
      "title": "Photo note",
      "url": "https://commons.wikimedia.org/wiki/File:Winter_(11461868566).jpg"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "marble-arch-caves-martel",
+   "title": "Marble Arch Caves Martel",
+   "hook": "A folding boat slips under a Fermanagh hill.",
+   "summary": "A folding boat slips under a Fermanagh hill. French caver Édouard Martel brings it in 1895.",
+   "body": "French caver Édouard Martel brings it in 1895. With naturalist Lyster Jameson, he enters Marble Arch Caves.\n\nThey paddle a tunnel he calls unknown to man. Inside is a wooden box. Four days earlier, it fell into another cave, Cradle Hole.\n\nMartel's plan marks a \"supposed\" link. They lie down flat to slip under three rock walls.\n\nAt the fourth, the gap is 10 inches. Jameson wants to go on. The river may rise. Martel turns back.\n\nForty years on, cavers float a candle in Cradle Hole. From Martel's tunnel, they see its light. The boat never got through. The light did.",
+   "series": "Irish Stories",
+   "county": "Fermanagh",
+   "region": "North",
+   "category": "History",
+   "lat": 54.2584,
+   "lon": -7.8143,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard_Alfred_Martel_-_btv1b8453520v_(1_of_2).jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/marble-arch-caves-martel-river.jpg",
+     "caption": "1897 · Boat, Marble Arch",
+     "license": "Public domain",
+     "author": "A. Slom after a sketch by E.-A. Martel, in Martel, 'British Caves and Speleology', The Geographical Journal (Nov. 1897)",
+     "source_url": "https://archive.org/details/b22473075/page/n4/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard_Alfred_Martel_-_btv1b8453520v_(1_of_2).jpg?width=1280",
+     "caption": "1895 · Édouard Martel",
+     "license": "Public domain",
+     "author": "Photographer unknown",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Edouard_Alfred_Martel_-_btv1b8453520v_(1_of_2).jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/marble-arch-caves-martel-arch.jpg",
+     "caption": "1896 · The Marble Arch",
+     "license": "Public domain",
+     "author": "A. Slom after a photograph, in E.-A. Martel, 'Sous terre', Annuaire du Club Alpin Français 1895, p. 173",
+     "source_url": "https://archive.org/details/AnnuaireClubAlpinFrancais1895/page/n193/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/marble-arch-caves-martel-article.jpg",
+     "caption": "1897 · Martel's report",
+     "license": "Public domain",
+     "author": "E.-A. Martel, 'British Caves and Speleology', The Geographical Journal (Nov. 1897), p. 502",
+     "source_url": "https://archive.org/details/b22473075/page/n3/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/marble-arch-caves-martel-plan.jpg",
+     "caption": "1895 · Martel's cave plan",
+     "license": "Public domain",
+     "author": "E.-A. Martel (survey), Ch. Bonnesseur (drawing), Annuaire du Club Alpin Français 1895, p. 177",
+     "source_url": "https://archive.org/details/AnnuaireClubAlpinFrancais1895/page/n197/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/marble-arch-caves-martel-section.jpg",
+     "caption": "1896 · Under the rock walls",
+     "license": "Public domain",
+     "author": "E.-A. Martel, 'Fond de Marble Arch, coupe verticale', Annuaire du Club Alpin Français 1895, p. 185",
+     "source_url": "https://archive.org/details/AnnuaireClubAlpinFrancais1895/page/n205/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook. Martel, 'British Caves and Speleology', Geographical Journal, Nov. 1897, p. 502",
+     "url": "https://archive.org/details/b22473075/page/n3/mode/1up"
+    },
+    {
+     "title": "Beats 1 and 2. Martel, 'British Caves and Speleology', Geographical Journal, Nov. 1897, p. 501",
+     "url": "https://archive.org/details/irishnaturalist05roya/page/n114/mode/1up"
+    },
+    {
+     "title": "Beat 4. Martel, 'Sous terre', Annuaire du Club Alpin Français 1895 (Paris 1896), plan on p. 177,…",
+     "url": "https://archive.org/details/AnnuaireClubAlpinFrancais1895"
+    },
+    {
+     "title": "Beat 5. Same plan",
+     "url": "https://archive.org/details/b22473075/page/n5/mode/1up"
+    },
+    {
+     "title": "Beat 9 and close. G. S. Gowing, 'The Underground Course of the Monastir River', Yorkshire Rambler…",
+     "url": "https://www.yrc.org.uk/journal-and-image-archive/journal-selector/yrc-journal-1936-vol-6-no-22/journal-v6n22p320/"
+    },
+    {
+     "title": "Close, same spot. H. Brodrick, 'The Florence Court Caves', Yorkshire Ramblers' Club Journal, vol.…",
+     "url": "https://www.yrc.org.uk/journal-and-image-archive/journal-selector/yrc-journal-1909-vol-3-no-9/journal-v3n9p49/"
     }
    ],
    "featured": false,
@@ -24207,6 +24672,102 @@
    "booking_url": null
   },
   {
+   "id": "myles-keogh-little-bighorn",
+   "title": "Myles Keogh Little Bighorn",
+   "hook": "No one may ride this Carlow man's horse.",
+   "summary": "No one may ride this Carlow man's horse. Myles Keogh of Leighlinbridge fought for the Pope, then the Union.",
+   "body": "Myles Keogh of Leighlinbridge fought for the Pope, then the Union. In Custer's cavalry, his horse was called Comanche.\n\nIn June 1876, his regiment attacked a village on the Little Bighorn. Chief Red Horse saw the dust rise. Lakota and Cheyenne fought back.\n\nKeogh was killed among his men. Two days later, soldiers found Comanche alive, with at least seven wounds.\n\nSome called him the only survivor. But warriors took other army horses. Comanche healed. In 1878, his colonel ordered that no person whatsoever ride him. On parade he would be led, saddled, in mourning. Nobody would ride in the Carlow man's place.",
+   "series": "Irish Stories",
+   "county": "Carlow",
+   "region": "East & Midlands",
+   "category": "History",
+   "lat": 52.7368,
+   "lon": -6.9725,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Comanche_with_Saddle_and_Bridle_held_by_a_Soldier_(6f267958c2424632b7d27b98c07db11d).tif?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Comanche_with_Saddle_and_Bridle_held_by_a_Soldier_(6f267958c2424632b7d27b98c07db11d).tif?width=1280",
+     "caption": "c. 1878 · Comanche",
+     "license": "Public domain",
+     "author": "David F. Barry, cabinet card, c. 1878",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Comanche_with_Saddle_and_Bridle_held_by_a_Soldier_(6f267958c2424632b7d27b98c07db11d).tif"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leighlinbridge3836.jpg?width=1280",
+     "caption": "2007 · Leighlinbridge, Carlow",
+     "license": "Public domain",
+     "author": "Sarah777, own work, Wikimedia Commons",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Leighlinbridge3836.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/myles-keogh-little-bighorn-camp.jpg",
+     "caption": "1881 · Drawn by Red Horse",
+     "license": "Public domain",
+     "author": "Red Horse (Lakota), drawn 1881",
+     "source_url": "https://archive.org/details/annualreportofbu1018881889smit/page/n687/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Myles_Keogh_1872.jpg?width=960",
+     "caption": "1870s · Myles Keogh",
+     "license": "Public domain",
+     "author": "Credited to David F. Barry",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Myles_Keogh_1872.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Comanche_with_tents_in_the_background_(0efd9825666c46c1b2f1626d1ee5afb6).tif?width=1280",
+     "caption": "c. 1890 · Comanche",
+     "license": "Public domain",
+     "author": "Unknown photographer",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Comanche_with_tents_in_the_background_(0efd9825666c46c1b2f1626d1ee5afb6).tif"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Annual_report_of_the_Bureau_of_Ethnology_to_the_Secretary_of_the_Smithsonian_Institution_(1888)_(19363409875).jpg?width=1280",
+     "caption": "1881 · Drawn by Red Horse",
+     "license": "No known copyright restrictions",
+     "author": "Red Horse (Lakota), drawn 1881",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Annual_report_of_the_Bureau_of_Ethnology_to_the_Secretary_of_the_Smithsonian_Institution_(1888)_(19363409875).jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/myles-keogh-little-bighorn-order.jpg",
+     "caption": "1899 · The 1878 order, in print",
+     "license": "Public domain",
+     "author": "Annie D. Tallent, The Black Hills (1899), p. 635, printing General Orders No. 7 of 10 April 1878",
+     "source_url": "https://archive.org/details/blackhillsorlast00tallrich/page/n752/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook, beat 8 and close",
+     "url": "https://archive.org/details/blackhillsorlast00tallrich/page/n752/mode/1up"
+    },
+    {
+     "title": "Hook, beat 8 and close, second source. University of Kansas, KU History",
+     "url": "https://kuhistory.ku.edu/horse-comanche"
+    },
+    {
+     "title": "Hook and beat 1",
+     "url": "https://www.echolive.ie/nationalnews/arid-41664803.html"
+    },
+    {
+     "title": "Beat 1, second source. NPS, Capt. Myles Keogh",
+     "url": "https://www.nps.gov/libi/learn/historyculture/capt-myles-keogh.htm"
+    },
+    {
+     "title": "Beats 3 and 4",
+     "url": "https://archive.org/details/annualreportofbu1018881889smit/page/n685/mode/1up"
+    },
+    {
+     "title": "Beat 7. ICT (Indian Country Today), 2001",
+     "url": "https://ictnews.org/archive/comanche-survivor-of-the-little-bighorn-battle/"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "national-gallery",
    "title": "National Gallery of Ireland",
    "hook": "Dublin Jesuits dined beneath a lost Caravaggio.",
@@ -24321,7 +24882,7 @@
    "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Admiralty_Chart_No_2679_Ireland_Kerry_Head_to_Valentia,_Published_1859.jpg?width=1280",
    "gallery": [
     {
-     "url": "https://dublinevents-75714.web.app/img/archive/natterjack-toad-plate.jpg",
+     "url": "https://dublinevents-75714.web.app/img/archive/natterjack-toad-plate-upright.jpg",
      "caption": "1898 · The natterjack, Pl. XIII",
      "license": "Public domain",
      "author": "G. A. Boulenger, The Tailless Batrachians of Europe (1897-98), Pl. XIII 'Bufo calamita'",
@@ -25583,6 +26144,103 @@
     {
      "title": "Beats 7-8, the private agreement (attributed to the Chief Secretary's diary; quote card)",
      "url": "https://archive.org/details/diarycorresponde01abbo/page/n320/mode/1up"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "parsons-turbinia",
+   "title": "Parsons Turbinia",
+   "hook": "A Birr engineer's little boat outruns the Navy.",
+   "summary": "A Birr engineer's little boat outruns the Navy. Charles Parsons grew up at Birr Castle. His tutor found him always making machines.",
+   "body": "Charles Parsons grew up at Birr Castle. His tutor found him always making machines. Later he built a little boat to prove his steam turbine.\n\nAt a royal review in June 1897, she raced past warships at over 30 knots. A Navy boat tried to stop her. By one account, its officer prepared to swim.\n\nCritics called it a disregard of authority. But an MP aboard said the admiral had requested it. Either way, within a year the Navy ordered a turbine ship. In 1907, Parsons' design drove the giant Mauretania. Beside her sat the little boat that outran the Navy.",
+   "series": "Irish Stories",
+   "county": "Offaly",
+   "region": "East & Midlands",
+   "category": "History",
+   "lat": 53.0958,
+   "lon": -7.9148,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Turbinia_At_Speed.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Turbinia_At_Speed.jpg?width=1280",
+     "caption": "c. 1897 · Turbinia at speed",
+     "license": "Public domain",
+     "author": "Alfred John West (1857-1937)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Turbinia_At_Speed.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/parsons-turbinia-ball.jpg",
+     "caption": "1915 · His tutor's memoir, p. 67",
+     "license": "Public domain",
+     "author": "Sir Robert Ball, Reminiscences and Letters (1915)",
+     "source_url": "https://archive.org/details/reminiscenceslet00ballrich/page/67/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hon._Sir_Chas._A._Parsons_LCCN2014709686.jpg?width=1280",
+     "caption": "1915 · Sir Charles Parsons",
+     "license": "Public domain",
+     "author": "Bain News Service, Library of Congress",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Hon._Sir_Chas._A._Parsons_LCCN2014709686.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%27In_Honour_of_our_Queen%27-_Queen_Victoria%27s_Diamond_Jubilee_Review_at_Spithead,_26_June_1897_RMG_BHC0645.tiff?width=1280",
+     "caption": "1898 · The 1897 fleet review",
+     "license": "Public domain",
+     "author": "Charles Dixon (1872-1934), Royal Museums Greenwich BHC0645",
+     "source_url": "https://commons.wikimedia.org/wiki/File:%27In_Honour_of_our_Queen%27-_Queen_Victoria%27s_Diamond_Jubilee_Review_at_Spithead,_26_June_1897_RMG_BHC0645.tiff"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/parsons-turbinia-table.jpg",
+     "caption": "1911 · Parsons' own table",
+     "license": "Public domain",
+     "author": "Sir Charles Parsons, The Steam Turbine, Rede Lecture (1911)",
+     "source_url": "https://archive.org/details/steamturbinerede00parsrich/page/37/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/parsons-turbinia-mauretania.jpg",
+     "caption": "1907 · Turbinia and Mauretania",
+     "license": "Public domain",
+     "author": "Plate in Sir Charles Parsons, The Steam Turbine (1911)",
+     "source_url": "https://archive.org/details/steamturbinerede00parsrich/page/n11/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook, the boat that outran the Navy. ASME landmark booklet on Turbinia",
+     "url": "https://www.imarest.org/resource/history-reliving-the-first-turbine-powered-destroyers.html"
+    },
+    {
+     "title": "Beat 1, raised at Birr. Obituary on Grace's Guide",
+     "url": "https://www.gracesguide.co.uk/Charles_Algernon_Parsons"
+    },
+    {
+     "title": "Beat 1, the little den. Sir Robert Ball, his tutor at Birr 1865-67, Reminiscences and Letters (19…",
+     "url": "https://archive.org/details/reminiscenceslet00ballrich/page/67/mode/1up"
+    },
+    {
+     "title": "Beat 2, turbine and boat. ASME booklet",
+     "url": "https://www.asme.org/wwwasmeorg/media/ResourceFiles/AboutASME/Who%20We%20Are/Engineering%20History/Landmarks/73-Turbinia-1897.pdf"
+    },
+    {
+     "title": "Beat 3, the review and the speed. parsonstown.info",
+     "url": "http://parsonstown.info/engineering/ships"
+    },
+    {
+     "title": "Beat 4, the boat that tried to stop her. North East Museums",
+     "url": "https://www.northeastmuseums.org.uk/collections/stories/turbinia-at-speed-but-who-s-on-the-conning-tower/"
+    },
+    {
+     "title": "Close, Mauretania. Parsons' own Table II, 'Performance of Notable Ships of Different Epochs with…",
+     "url": "https://archive.org/details/steamturbinerede00parsrich/page/37/mode/1up"
+    },
+    {
+     "title": "Label 'HMS Renown' and the royal yacht on the painting. RMG object 12137 (C. Dixon, 1898)",
+     "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-12137"
     }
    ],
    "featured": false,
@@ -30988,7 +31646,7 @@
      "source_url": "https://commons.wikimedia.org/wiki/File:Staigue_Fort_aerial_view.jpg"
     },
     {
-     "url": "https://dublinevents-75714.web.app/img/archive/staigue-fort-map.jpg",
+     "url": "https://dublinevents-75714.web.app/img/archive/staigue-fort-map-upright.jpg",
      "caption": "1825 · Bland's map, Kenmare",
      "license": "Public domain",
      "author": "Map engraved for F. C. Bland's paper (signed J. Taylor), Trans. RIA vol. XIV (1825)",
@@ -31016,7 +31674,7 @@
      "source_url": "https://archive.org/details/jstor-30079117/page/n2/mode/1up"
     },
     {
-     "url": "https://dublinevents-75714.web.app/img/archive/staigue-fort-dunraven.jpg",
+     "url": "https://dublinevents-75714.web.app/img/archive/staigue-fort-dunraven-upright.jpg",
      "caption": "1875 · Staigue, inside",
      "license": "Public domain",
      "author": "Earl of Dunraven, Notes on Irish Architecture (1875), Pl. XV, 'Staigue Fort, interior'",
@@ -32650,6 +33308,202 @@
    "booking_url": null
   },
   {
+   "id": "tullyhogue-oneill-stone",
+   "title": "Tullyhogue Oneill Stone",
+   "hook": "Why was a chair smashed in County Tyrone?",
+   "summary": "Why was a chair smashed in County Tyrone? That stone chair, at Tullyhogue, made a man the O'Neill.",
+   "body": "That stone chair, at Tullyhogue, made a man the O'Neill. A mapmaker of the time drew the rite: a man holds a shoe over the chief's head.\n\nHugh O'Neill took the name there, while at war with the Crown. But by 1602 he was losing, and Lord Mountjoy's army reached Tullyhogue.\n\nMountjoy's secretary recorded five days there: corn spoiled, the chair broken. Hugh would be the last O'Neill that chair ever made.\n\nYet in 1610, a printed map of Ulster still marked the spot. It reads: the stone where O'Neill is chosen. They smashed the chair, not the name.",
+   "series": "Irish Stories",
+   "county": "Tyrone",
+   "region": "North",
+   "category": "History",
+   "lat": 54.61,
+   "lon": -6.7231,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/O%27Neill_inauguration_Richard_Bartlett_detail.jpg?width=500",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/O%27Neill_inauguration_Richard_Bartlett_detail.jpg?width=500",
+     "caption": "c. 1601 · Map of east Ulster",
+     "license": "Public domain",
+     "author": "Anonymous, probably copied from the maps of Richard Bartlett (d. by 1609)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:O%27Neill_inauguration_Richard_Bartlett_detail.jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/East_part_of_Ulster_RMG_F2016.tiff?width=1280",
+     "caption": "c. 1601 · Map of east Ulster",
+     "license": "Public domain",
+     "author": "Anonymous, probably copied from the maps of Richard Bartlett (d. by 1609)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:East_part_of_Ulster_RMG_F2016.tiff"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/tullyhogue-oneill-stone-stone.jpg",
+     "caption": "1857 · Ulster Journal, p.230",
+     "license": "Public domain",
+     "author": "Herbert F. Hore, 'Inauguration of Irish Chiefs', Ulster Journal of Archaeology, vol. 5 (1857), p. 230",
+     "source_url": "https://archive.org/details/ulsterjournalofa1857ulstiala/page/n247/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/tullyhogue-oneill-stone-fort.jpg",
+     "caption": "1857 · Plan of Tullaghog fort",
+     "license": "Public domain",
+     "author": "Arthur Quigley, surveyor (1849)",
+     "source_url": "https://archive.org/details/ulsterjournalofa1857ulstiala/page/n256/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/tullyhogue-oneill-stone-moryson.jpg",
+     "caption": "1617 · Moryson, 1908 ed.",
+     "license": "Public domain",
+     "author": "Fynes Moryson, An Itinerary (1617), 1908 reprint, vol. 3, p. 205",
+     "source_url": "https://archive.org/details/fynesmorysons03moryuoft/page/n222/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Province_Ulster_described_-_Performed_by_John_Speede_-_btv1b530569973_(1_of_2).jpg?width=1280",
+     "caption": "1610 · Speed's map of Ulster",
+     "license": "Public domain",
+     "author": "John Speed (1552-1629)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:The_Province_Ulster_described_-_Performed_by_John_Speede_-_btv1b530569973_(1_of_2).jpg"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook, the smashed chair in a Tyrone field. Fynes Moryson, Itinerary (1617), 1908 reprint, vol. 3,…",
+     "url": "https://archive.org/details/fynesmorysons03moryuoft/page/n222/mode/1up"
+    },
+    {
+     "title": "Beat 1, the stone chair made a man the O'Neill. Moryson as above. History Ireland, 'Gaelic lordsh…",
+     "url": "https://historyireland.com/?p=3823"
+    },
+    {
+     "title": "Beat 2, the drawing. History Ireland 9",
+     "url": "https://historyireland.com/an-tulach-tinoil/"
+    },
+    {
+     "title": "Beat 2, the shoe",
+     "url": "https://archive.org/details/ulsterjournalofa1857ulstiala/page/n238/mode/1up"
+    },
+    {
+     "title": "Beat 3, Hugh O'Neill took the name there, at war. Hore (1857), p. 230",
+     "url": "https://archive.org/details/ulsterjournalofa1857ulstiala/page/n247/mode/1up"
+    },
+    {
+     "title": "Beat 6, the last O'Neill that chair made. Hore, p. 231, as at beat 3",
+     "url": "https://en.wikipedia.org/wiki/Tullyhogue_Fort"
+    },
+    {
+     "title": "Beat 7 and close, the map line. John Speed, The Province Ulster described, imprint 'An. 1610', we…",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Province_Ulster_described_-_Performed_by_John_Speede_-_btv1b530569973_(1_of_2).jpg"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
+   "id": "una-bhan-lough-key",
+   "title": "Una Bhan Lough Key",
+   "hook": "Lough Key holds two lovers, the story goes.",
+   "summary": "Lough Key holds two lovers, the story goes. In 1600s Roscommon, Úna MacDermott loved Tomás Costello.",
+   "body": "In 1600s Roscommon, Úna MacDermott loved Tomás Costello. Her father forbade it, but let him visit her sickbed.\n\nShe slept, holding his hand. Ashamed to linger, he rode away. He swore not to return, unless called before crossing the river.\n\nHe waited half an hour in the water, then crossed. Moments later, her messenger came. Tomás kept his oath.\n\nÚna died of grief, and was buried on a lake island. Three nights, they say, he swam to her grave.\n\nThere, tradition says, he made the song Úna Bhán. He was later buried there. One river parted them. One lake keeps them together.",
+   "series": "Irish Stories",
+   "county": "Roscommon",
+   "region": "West Coast",
+   "category": "History",
+   "lat": 54.0,
+   "lon": -8.25,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/McDermott%27s_Castle,_County_Roscommon,_Ireland.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/McDermott%27s_Castle,_County_Roscommon,_Ireland.jpg?width=1280",
+     "caption": "2019 · Castle Island, Lough Key",
+     "license": "CC BY 2.0",
+     "author": "Carlo Cretaro",
+     "source_url": "https://commons.wikimedia.org/wiki/File:McDermott%27s_Castle,_County_Roscommon,_Ireland.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/una-bhan-lough-key-map.jpg",
+     "caption": "1832 · Map of Roscommon",
+     "license": "Public domain",
+     "author": "Map to illustrate the Statistical Survey of the County of Roscommon, engraved by J. Kirkwood, Dublin (1832)",
+     "source_url": "https://archive.org/details/WCWdb_31137"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/una-bhan-lough-key-grose.jpg",
+     "caption": "1792 · MacDermott's Castle",
+     "license": "Public domain",
+     "author": "'McDermont's Castle', engraved by Sparrow, published by S. Hooper, in Francis Grose, The Antiquities of Ireland, vol. I",
+     "source_url": "https://archive.org/details/GroseFTheAntiquitiesOfIrelandVol11791/page/n413/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/una-bhan-lough-key-visit.jpg",
+     "caption": "1893 · Love Songs, p. 53",
+     "license": "Public domain",
+     "author": "Douglas Hyde, Abhráin Grádh Chúige Connacht, or Love Songs of Connacht (1893), p. 53",
+     "source_url": "https://archive.org/details/abhringrdhchigec00hyde/page/n66/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/una-bhan-lough-key-ford.jpg",
+     "caption": "1893 · Love Songs, p. 55",
+     "license": "Public domain",
+     "author": "Douglas Hyde, Abhráin Grádh Chúige Connacht, or Love Songs of Connacht (1893), p. 55",
+     "source_url": "https://archive.org/details/abhringrdhchigec00hyde/page/n68/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boat_Harbour_at_Rockingham_(6452712049).jpg?width=1280",
+     "caption": "c. 1900 · Lough Key",
+     "license": "No known copyright restrictions",
+     "author": "Robert French, Lawrence Collection, National Library of Ireland (L_CAB_07854)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Boat_Harbour_at_Rockingham_(6452712049).jpg"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LoughKee1736.jpg?width=1280",
+     "caption": "2007 · Lough Key",
+     "license": "Public domain",
+     "author": "Sarah777 (English Wikipedia user), released to the public domain",
+     "source_url": "https://commons.wikimedia.org/wiki/File:LoughKee1736.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/una-bhan-lough-key-song.jpg",
+     "caption": "1893 · Love Songs, p. 59",
+     "license": "Public domain",
+     "author": "Douglas Hyde, Abhráin Grádh Chúige Connacht, or Love Songs of Connacht (1893), p. 59",
+     "source_url": "https://archive.org/details/abhringrdhchigec00hyde/page/n72/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook, beat 1 and the framing. Hyde 1893, p. 47",
+     "url": "https://archive.org/details/abhringrdhchigec00hyde/page/n64/mode/1up"
+    },
+    {
+     "title": "Beat 1, date, and beats 4-7 and 9, second source. Royal Irish Academy, Doegen Records, commentary…",
+     "url": "https://doegen.ie/LA_1120d2"
+    },
+    {
+     "title": "Beat 2. Hyde p. 51",
+     "url": "https://archive.org/details/abhringrdhchigec00hyde/page/n66/mode/1up"
+    },
+    {
+     "title": "Beats 4-6. Hyde p. 55",
+     "url": "https://archive.org/details/abhringrdhchigec00hyde/page/n68/mode/1up"
+    },
+    {
+     "title": "Beats 7 and 10, the island. Wikipedia, 'Holy Trinity Abbey, Lough Key",
+     "url": "https://en.wikipedia.org/wiki/Holy_Trinity_Abbey,_Lough_Key"
+    },
+    {
+     "title": "Beats 9-10 and close. Hyde p. 57",
+     "url": "https://archive.org/details/abhringrdhchigec00hyde/page/n72/mode/1up"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "valentia-cable",
    "title": "The Valentia transatlantic cable",
    "hook": "The first transatlantic telegram went through Kerry.",
@@ -33222,6 +34076,83 @@
    "booking_url": null
   },
   {
+   "id": "west-clare-railway-percy-french",
+   "title": "West Clare Railway Percy French",
+   "hook": "A late train in Clare ends in court.",
+   "summary": "A late train in Clare ends in court. In August 1896, entertainer Percy French set out for a concert in Kilkee.",
+   "body": "In August 1896, entertainer Percy French set out for a concert in Kilkee. At Ennis, he boarded the West Clare with hours to spare.\n\nBut at Ennistymon, the railway said, weeds got into the boiler. The engine failed at Miltown Malbay, and he waited hours.\n\nAt the hall, most of the audience had gone home. So he sued the railway for £10, and won.\n\nThe railway appealed. “Had French written a song?” asked the judge. French quoted some lines. The appeal failed. The finished song is Are Ye Right There, Michael? In it, that Clare train is still late.",
+   "series": "Irish Stories",
+   "county": "Clare",
+   "region": "West Coast",
+   "category": "History",
+   "lat": 52.679,
+   "lon": -9.647,
+   "geo_precision": "place",
+   "estimated_read_min": 1,
+   "hero_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/WCR_Slieve_Callan_at_Moyasta.jpg?width=1280",
+   "gallery": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/WCR_Slieve_Callan_at_Moyasta.jpg?width=1280",
+     "caption": "2009 · West Clare engine, 1892",
+     "license": "CC BY 3.0",
+     "author": "Herbert Ortner",
+     "source_url": "https://commons.wikimedia.org/wiki/File:WCR_Slieve_Callan_at_Moyasta.jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/west-clare-railway-percy-french-french.jpg",
+     "caption": "1908 · Percy French",
+     "license": "Public domain",
+     "author": "Ernest H. Mills, plate facing p. 66 in W. A. Houston Collisson, Dr. Collisson in and on Ireland (1908)",
+     "source_url": "https://archive.org/details/drcollissoninoni00collrich/page/n86/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/west-clare-railway-percy-french-routes.jpg",
+     "caption": "1891 · Routes to Kilkee",
+     "license": "Public domain",
+     "author": "H. B. H. (Harris), Holiday Haunts on the West Coast of Clare (1891), 'Instructions to Tourists and Others'",
+     "source_url": "https://archive.org/details/holidayhauntsonw00harr/page/n105/mode/1up"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/west-clare-railway-percy-french-map.jpg",
+     "caption": "1891 · West Clare Railway map",
+     "license": "Public domain",
+     "author": "George Philip & Son, 'Map of the West Clare Railway', in H. B. H. (Harris), Holiday Haunts on the West Coast of Clare (1891)",
+     "source_url": "https://archive.org/details/holidayhauntsonw00harr/page/n11/mode/1up"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stella_Maris_Hotel,_Kilkee,_Co._Clare,_late_19th_century_(7368081294).jpg?width=1280",
+     "caption": "Late 1800s · Kilkee",
+     "license": "No known copyright restrictions",
+     "author": "Probably Robert French, Lawrence Collection, National Library of Ireland",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Stella_Maris_Hotel,_Kilkee,_Co._Clare,_late_19th_century_(7368081294).jpg"
+    },
+    {
+     "url": "https://dublinevents-75714.web.app/img/archive/west-clare-railway-percy-french-songs.jpg",
+     "caption": "1908 · Percy French songs",
+     "license": "Public domain",
+     "author": "Song list in W. A. Houston Collisson, Dr. Collisson in and on Ireland (1908)",
+     "source_url": "https://archive.org/details/drcollissoninoni00collrich/page/n137/mode/1up"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hook (a late Clare train ends up in court). T. Henry Maxwell, Digest of Cases ... Ireland (Dublin…",
+     "url": "https://archive.org/details/cu31924017818943/page/n1485/mode/1up"
+    },
+    {
+     "title": "Beat 1 (August 1896, entertainer Percy French, concert in Kilkee). Clare County Library, as quote…",
+     "url": "https://kinglaoghaire.com/lyrics/are-ye-right-there-michael/"
+    },
+    {
+     "title": "Beat 7 (the railway appealed; the judge asked if French had written a song). The Irish Times, An…",
+     "url": "https://www.irishtimes.com/opinion/an-irishman-s-diary-1.983975"
+    }
+   ],
+   "featured": false,
+   "is_free_preview": false,
+   "booking_url": null
+  },
+  {
    "id": "wexford-yellowbellies",
    "title": "Wexford Yellowbellies",
    "hook": "Who first called Wexford people Yellowbellies?",
@@ -33645,7 +34576,7 @@
      "source_url": "https://archive.org/details/heroic-romances-of-ireland-vol-1-ah-leahy"
     },
     {
-     "url": "https://dublinevents-75714.web.app/img/archive/wooing-of-etain-swan.jpg",
+     "url": "https://dublinevents-75714.web.app/img/archive/wooing-of-etain-swan-upright.jpg",
      "caption": "1885-97 · Whooper swan",
      "license": "Public domain",
      "author": "Archibald Thorburn (1860-1935), 'Common Wild Swan or Whooper', in Lord Lilford, Coloured Figures of the Birds of the British Islands, vol.…",
